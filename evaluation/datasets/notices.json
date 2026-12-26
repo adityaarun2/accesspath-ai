@@ -1,0 +1,387 @@
+[
+ {
+  "id": "kent-lift-0",
+  "family": "kent-lift",
+  "text": "Kent Hall elevator out of service. The elevator in Kent Hall is out of service. Technicians are on site.",
+  "synthetic": true,
+  "published": "2026-12-27T08:00:00-05:00"
+ },
+ {
+  "id": "pupin-lift-0",
+  "family": "pupin-lift",
+  "text": "Heads up: the lift in Pupin is not working. We are waiting for a part and will write again when it arrives.",
+  "synthetic": true,
+  "published": "2026-12-26T08:00:00-05:00"
+ },
+ {
+  "id": "mudd-lift-0",
+  "family": "mudd-lift",
+  "text": "Mudd: passenger elevator down. The passenger elevator serving Mudd is currently inoperable. Expected completion: Wednesday, December 30.",
+  "synthetic": true,
+  "published": "2026-12-28T08:00:00-05:00"
+ },
+ {
+  "id": "avery-door-0",
+  "family": "avery-door",
+  "text": "The automatic door at the main entrance of Avery Hall is broken. Staff can open it by hand if you call ahead.",
+  "synthetic": true,
+  "published": "2026-12-25T08:00:00-05:00"
+ },
+ {
+  "id": "butler-ramp-0",
+  "family": "butler-ramp",
+  "text": "Ramp closure at Butler Library. The ramp at Butler Library is closed for resurfacing through Saturday, January 2. Please use the staffed side entrance.",
+  "synthetic": true,
+  "published": "2026-12-24T08:00:00-05:00"
+ },
+ {
+  "id": "wallach-lift-0",
+  "family": "wallach-lift",
+  "text": "Residents of Wallach Hall: elevator service is suspended until Jan 1 while the motor is replaced.",
+  "synthetic": true,
+  "published": "2026-12-27T08:00:00-05:00"
+ },
+ {
+  "id": "lewisohn-entry-0",
+  "family": "lewisohn-entry",
+  "text": "Entrance closed at Lewisohn Hall. Because of falling plaster, the front entrance is blocked off until further notice.",
+  "synthetic": true,
+  "published": "2026-12-26T08:00:00-05:00"
+ },
+ {
+  "id": "havemeyer-lift-0",
+  "family": "havemeyer-lift",
+  "text": "Elevator outage, Havemeyer. The elevator has been offline since 12/23. Repairs should finish by 1/3.",
+  "synthetic": true,
+  "published": "2026-12-23T08:00:00-05:00"
+ },
+ {
+  "id": "uris-path-0",
+  "family": "uris-path",
+  "text": "Walkway beside Uris Hall closed. The walkway beside Uris Hall is closed for utility work from Saturday, December 26 through Tuesday, January 5.",
+  "synthetic": true,
+  "published": "2026-12-26T08:00:00-05:00"
+ },
+ {
+  "id": "jj-lift-0",
+  "family": "jj-lift",
+  "text": "John Jay: both lifts unavailable. Neither lift at John Jay is available today. Dining deliveries are being rerouted.",
+  "synthetic": true,
+  "published": "2026-12-27T08:00:00-05:00"
+ },
+ {
+  "id": "fayer-building-0",
+  "family": "fayer-building",
+  "text": "Fayerweather Hall is closed. Fayerweather Hall is closed because of a burst pipe. Classes have been moved; check with your instructor.",
+  "synthetic": true,
+  "published": "2026-12-27T08:00:00-05:00"
+ },
+ {
+  "id": "hartley-ramp-0",
+  "family": "hartley-ramp",
+  "text": "Hartley Hall ramp blocked. A delivery container is blocking the ramp at Hartley Hall. Removal is planned for Thursday, December 31.",
+  "synthetic": true,
+  "published": "2026-12-25T08:00:00-05:00"
+ },
+ {
+  "id": "wien-planned-0",
+  "family": "wien-planned",
+  "text": "Planned maintenance at Wien Hall. The Wien Hall elevator will be out of service from Sunday, January 3 through Tuesday, January 5.",
+  "synthetic": true,
+  "published": "2026-12-27T08:00:00-05:00"
+ },
+ {
+  "id": "philosophy-planned-0",
+  "family": "philosophy-planned",
+  "text": "The entrance to Philosophy Hall will be closed on Friday, January 1 until Saturday, January 2 for floor refinishing.",
+  "synthetic": true,
+  "published": "2026-12-22T08:00:00-05:00"
+ },
+ {
+  "id": "schermerhorn-planned-0",
+  "family": "schermerhorn-planned",
+  "text": "Schermerhorn elevator inspection. Annual inspection takes the elevator out of service starting Jan 6 through Jan 7.",
+  "synthetic": true,
+  "published": "2026-12-26T08:00:00-05:00"
+ },
+ {
+  "id": "nwc-planned-0",
+  "family": "nwc-planned",
+  "text": "NWC elevator modernization begins Saturday, January 9. The elevator will be unavailable from Saturday, January 9 through Saturday, February 6.",
+  "synthetic": true,
+  "published": "2026-12-25T08:00:00-05:00"
+ },
+ {
+  "id": "carman-planned-0",
+  "family": "carman-planned",
+  "text": "Carman Hall residents: elevator shutdown from 12/31 to 1/2 for cable replacement.",
+  "synthetic": true,
+  "published": "2026-12-27T08:00:00-05:00"
+ },
+ {
+  "id": "math-planned-0",
+  "family": "math-planned",
+  "text": "Scaffold work next to the Mathematics building. The pathway will be closed from Monday, January 4 until Wednesday, January 6.",
+  "synthetic": true,
+  "published": "2026-12-24T08:00:00-05:00"
+ },
+ {
+  "id": "lerner-fixed-0",
+  "family": "lerner-fixed",
+  "text": "Lerner Hall elevator out of service. The Lerner Hall elevator is out of service.",
+  "synthetic": true,
+  "published": "2026-12-19T08:00:00-05:00"
+ },
+ {
+  "id": "lerner-fixed-1",
+  "family": "lerner-fixed",
+  "text": "Lerner Hall elevator restored. The elevator in Lerner Hall is back in service.",
+  "synthetic": true,
+  "published": "2026-12-22T08:00:00-05:00"
+ },
+ {
+  "id": "furnald-fixed-0",
+  "family": "furnald-fixed",
+  "text": "The elevator at Furnald is down for repairs.",
+  "synthetic": true,
+  "published": "2026-12-23T08:00:00-05:00"
+ },
+ {
+  "id": "furnald-fixed-1",
+  "family": "furnald-fixed",
+  "text": "Furnald update: repairs are complete and the elevator has reopened.",
+  "synthetic": true,
+  "published": "2026-12-27T08:00:00-05:00"
+ },
+ {
+  "id": "chapel-fixed-0",
+  "family": "chapel-fixed",
+  "text": "The ramp at St. Paul's Chapel is closed due to ice damage.",
+  "synthetic": true,
+  "published": "2026-12-16T08:00:00-05:00"
+ },
+ {
+  "id": "chapel-fixed-1",
+  "family": "chapel-fixed",
+  "text": "The ramp at St. Paul's Chapel has been repaired and is now open.",
+  "synthetic": true,
+  "published": "2026-12-20T08:00:00-05:00"
+ },
+ {
+  "id": "buell-past-0",
+  "family": "buell-past",
+  "text": "Buell Hall entrance closed from Wednesday, December 16 through Friday, December 18 for painting.",
+  "synthetic": true,
+  "published": "2026-12-14T08:00:00-05:00"
+ },
+ {
+  "id": "casa-past-0",
+  "family": "casa-past",
+  "text": "Casa Italiana: elevator out of service from Dec 10 through Dec 13.",
+  "synthetic": true,
+  "published": "2026-12-08T08:00:00-05:00"
+ },
+ {
+  "id": "earl-fixed-0",
+  "family": "earl-fixed",
+  "text": "The side entrance of Earl Hall is closed while the lock is replaced.",
+  "synthetic": true,
+  "published": "2026-12-21T08:00:00-05:00"
+ },
+ {
+  "id": "earl-fixed-1",
+  "family": "earl-fixed",
+  "text": "Earl Hall: the side entrance is open again; the issue has been resolved.",
+  "synthetic": true,
+  "published": "2026-12-25T08:00:00-05:00"
+ },
+ {
+  "id": "fairchild-extended-0",
+  "family": "fairchild-extended",
+  "text": "Fairchild elevator out of service from Tuesday, December 22 through Sunday, December 27.",
+  "synthetic": true,
+  "published": "2026-12-22T08:00:00-05:00"
+ },
+ {
+  "id": "fairchild-extended-1",
+  "family": "fairchild-extended",
+  "text": "Fairchild elevator work extended. The elevator remains out of service from Tuesday, December 22 through Sunday, January 3.",
+  "synthetic": true,
+  "published": "2026-12-26T08:00:00-05:00"
+ },
+ {
+  "id": "chandler-shortened-0",
+  "family": "chandler-shortened",
+  "text": "Chandler elevator closed from Sunday, December 20 through Thursday, January 7.",
+  "synthetic": true,
+  "published": "2026-12-20T08:00:00-05:00"
+ },
+ {
+  "id": "chandler-shortened-1",
+  "family": "chandler-shortened",
+  "text": "Chandler elevator: work finished early and the elevator is back in operation.",
+  "synthetic": true,
+  "published": "2026-12-25T08:00:00-05:00"
+ },
+ {
+  "id": "greene-relapse-0",
+  "family": "greene-relapse",
+  "text": "Jerome Greene Hall elevator is out of service.",
+  "synthetic": true,
+  "published": "2026-12-18T08:00:00-05:00"
+ },
+ {
+  "id": "greene-relapse-1",
+  "family": "greene-relapse",
+  "text": "Jerome Greene Hall elevator restored to normal operation.",
+  "synthetic": true,
+  "published": "2026-12-21T08:00:00-05:00"
+ },
+ {
+  "id": "greene-relapse-2",
+  "family": "greene-relapse",
+  "text": "Jerome Greene Hall elevator is out of service again after a second fault.",
+  "synthetic": true,
+  "published": "2026-12-27T08:00:00-05:00"
+ },
+ {
+  "id": "faculty-delay-0",
+  "family": "faculty-delay",
+  "text": "Faculty House elevator is out of service. It is expected to be back in service soon.",
+  "synthetic": true,
+  "published": "2026-12-23T08:00:00-05:00"
+ },
+ {
+  "id": "faculty-delay-1",
+  "family": "faculty-delay",
+  "text": "Faculty House elevator is still not working. The repair has not been completed.",
+  "synthetic": true,
+  "published": "2026-12-27T08:00:00-05:00"
+ },
+ {
+  "id": "heyman-moved-0",
+  "family": "heyman-moved",
+  "text": "Heyman Center elevator closed from Tuesday, December 29 through Wednesday, December 30.",
+  "synthetic": true,
+  "published": "2026-12-19T08:00:00-05:00"
+ },
+ {
+  "id": "heyman-moved-1",
+  "family": "heyman-moved",
+  "text": "Rescheduled: the Heyman Center elevator will be closed from Tuesday, December 29 through Monday, January 11.",
+  "synthetic": true,
+  "published": "2026-12-26T08:00:00-05:00"
+ },
+ {
+  "id": "cs-wrong-lift-0",
+  "family": "cs-wrong-lift",
+  "text": "Computer Science building: freight elevator out of service.",
+  "synthetic": true,
+  "published": "2026-12-24T08:00:00-05:00"
+ },
+ {
+  "id": "cs-wrong-lift-1",
+  "family": "cs-wrong-lift",
+  "text": "Computer Science building: passenger elevator is back in service.",
+  "synthetic": true,
+  "published": "2026-12-27T08:00:00-05:00"
+ },
+ {
+  "id": "lenfest-old-0",
+  "family": "lenfest-old",
+  "text": "Lenfest Hall elevator out of service. We apologize for the inconvenience.",
+  "synthetic": true,
+  "published": "2026-10-14T08:00:00-04:00"
+ },
+ {
+  "id": "socialwork-old-0",
+  "family": "socialwork-old",
+  "text": "School of Social Work: the rear entrance is closed until further notice.",
+  "synthetic": true,
+  "published": "2026-08-30T08:00:00-04:00"
+ },
+ {
+  "id": "pulitzer-undated-0",
+  "family": "pulitzer-undated",
+  "text": "The ramp adjacent to Pulitzer Hall is closed for repairs.",
+  "synthetic": true,
+  "published": null
+ },
+ {
+  "id": "schapiro-conflict-0",
+  "family": "schapiro-conflict",
+  "text": "Schapiro CEPSR elevator out of service.",
+  "synthetic": true,
+  "published": "2026-12-27T08:00:00-05:00"
+ },
+ {
+  "id": "schapiro-conflict-1",
+  "family": "schapiro-conflict",
+  "text": "The elevator in Schapiro CEPSR has been restored.",
+  "synthetic": true,
+  "published": null
+ },
+ {
+  "id": "warren-old-0",
+  "family": "warren-old",
+  "text": "Warren Hall elevator is unavailable pending an inspection.",
+  "synthetic": true,
+  "published": "2026-11-18T08:00:00-05:00"
+ },
+ {
+  "id": "dodge-out-0",
+  "family": "dodge-out",
+  "text": "Dodge elevator on College Walk out of service. The Dodge elevator is out of service while a part is replaced.",
+  "synthetic": true,
+  "published": "2026-12-27T08:00:00-05:00"
+ },
+ {
+  "id": "dodge-planned-0",
+  "family": "dodge-planned",
+  "text": "Dodge elevator maintenance. The Dodge elevator on College Walk will be closed from Saturday, January 2 through Sunday, January 3.",
+  "synthetic": true,
+  "published": "2026-12-25T08:00:00-05:00"
+ },
+ {
+  "id": "dodge-fixed-0",
+  "family": "dodge-fixed",
+  "text": "The Dodge elevator is not working.",
+  "synthetic": true,
+  "published": "2026-12-20T08:00:00-05:00"
+ },
+ {
+  "id": "dodge-fixed-1",
+  "family": "dodge-fixed",
+  "text": "The Dodge elevator has been returned to service.",
+  "synthetic": true,
+  "published": "2026-12-23T08:00:00-05:00"
+ },
+ {
+  "id": "low-hours-0",
+  "family": "low-hours",
+  "text": "Low Library visitor hours. The Visitors Center in Low Library welcomes guests on weekdays.",
+  "synthetic": true,
+  "published": "2026-12-26T08:00:00-05:00"
+ },
+ {
+  "id": "hamilton-tour-0",
+  "family": "hamilton-tour",
+  "text": "Hamilton Hall tour. Tours of Hamilton Hall meet by the elevator on the ground floor.",
+  "synthetic": true,
+  "published": "2026-12-26T08:00:00-05:00"
+ },
+ {
+  "id": "noplace-lift-0",
+  "family": "noplace-lift",
+  "text": "Elevator out of service. The elevator in our building is out of service until further notice.",
+  "synthetic": true,
+  "published": "2026-12-27T08:00:00-05:00"
+ },
+ {
+  "id": "noplace-ramp-0",
+  "family": "noplace-ramp",
+  "text": "Ramp closed for repairs. The usual ramp is closed this week. Thank you for your patience.",
+  "synthetic": true,
+  "published": "2026-12-26T08:00:00-05:00"
+ }
+]

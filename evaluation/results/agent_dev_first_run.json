@@ -1,0 +1,1103 @@
+{
+ "split": "dev",
+ "systems": {
+  "agent, no temporal reasoning, no verifier": {
+   "n": 104,
+   "accuracy": 0.548,
+   "macro_f1": 0.541,
+   "missed_disruptions": 0.021,
+   "irrelevant_alerts": 0.558,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.395,
+     "recall": 0.968,
+     "support": 31,
+     "f1": 0.561
+    },
+    "potentially_relevant": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 17,
+     "f1": 0.0
+    },
+    "irrelevant": {
+     "precision": 0.958,
+     "recall": 0.442,
+     "support": 52,
+     "f1": 0.605
+    },
+    "insufficient_information": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "support": 4,
+     "f1": 1.0
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 30,
+     "potentially_relevant": 0,
+     "irrelevant": 1,
+     "insufficient_information": 0
+    },
+    "potentially_relevant": {
+     "directly_relevant": 17,
+     "potentially_relevant": 0,
+     "irrelevant": 0,
+     "insufficient_information": 0
+    },
+    "irrelevant": {
+     "directly_relevant": 29,
+     "potentially_relevant": 0,
+     "irrelevant": 23,
+     "insufficient_information": 0
+    },
+    "insufficient_information": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 0,
+     "insufficient_information": 4
+    }
+   },
+   "accuracy_95ci": [
+    0.468,
+    0.65
+   ],
+   "citation_precision": 1.0,
+   "unsupported_claim_rate": 0.0,
+   "claims": 612,
+   "false_accessible": 0,
+   "place_parsed": 1.0,
+   "time_parsed": 1.0,
+   "tool_success": 1.0,
+   "errors": [
+    {
+     "id": "kent-lift/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "mudd-lift/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "mudd-lift/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "butler-ramp/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your exam."
+    },
+    {
+     "id": "butler-ramp/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your class."
+    },
+    {
+     "id": "lewisohn-entry/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An entrance closure is likely to affect your class."
+    },
+    {
+     "id": "uris-path/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "A disruption is likely to affect your class."
+    },
+    {
+     "id": "uris-path/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A disruption is likely to affect your class."
+    },
+    {
+     "id": "wien-planned/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "wien-planned/3",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "wien-planned/4",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "schermerhorn-planned/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "schermerhorn-planned/3",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "schermerhorn-planned/4",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "carman-planned/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "carman-planned/3",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "carman-planned/4",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "lerner-fixed/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your meeting."
+    },
+    {
+     "id": "lerner-fixed/1",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "lerner-fixed/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "chapel-fixed/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your class."
+    },
+    {
+     "id": "chapel-fixed/1",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your exam."
+    },
+    {
+     "id": "chapel-fixed/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your class."
+    },
+    {
+     "id": "casa-past/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "casa-past/1",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "fairchild-extended/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "fairchild-extended/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "greene-relapse/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "heyman-moved/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "heyman-moved/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "lenfest-old/0",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "lenfest-old/1",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "lenfest-old/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "pulitzer-undated/0",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your visit."
+    },
+    {
+     "id": "pulitzer-undated/1",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your meeting."
+    },
+    {
+     "id": "pulitzer-undated/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your class."
+    },
+    {
+     "id": "warren-old/0",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "warren-old/1",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "warren-old/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "dodge-planned/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "dodge-planned/3",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "dodge-planned/4",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "dodge-planned/5",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "dodge-planned/6",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "dodge-planned/8",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "dodge-planned/10",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "dodge-planned/13",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "headline": "We can't confirm a step-free way into Philosophy Hall."
+    }
+   ]
+  },
+  "agent with verifier, no temporal reasoning": {
+   "n": 104,
+   "accuracy": 0.548,
+   "macro_f1": 0.541,
+   "missed_disruptions": 0.021,
+   "irrelevant_alerts": 0.558,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.395,
+     "recall": 0.968,
+     "support": 31,
+     "f1": 0.561
+    },
+    "potentially_relevant": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 17,
+     "f1": 0.0
+    },
+    "irrelevant": {
+     "precision": 0.958,
+     "recall": 0.442,
+     "support": 52,
+     "f1": 0.605
+    },
+    "insufficient_information": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "support": 4,
+     "f1": 1.0
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 30,
+     "potentially_relevant": 0,
+     "irrelevant": 1,
+     "insufficient_information": 0
+    },
+    "potentially_relevant": {
+     "directly_relevant": 17,
+     "potentially_relevant": 0,
+     "irrelevant": 0,
+     "insufficient_information": 0
+    },
+    "irrelevant": {
+     "directly_relevant": 29,
+     "potentially_relevant": 0,
+     "irrelevant": 23,
+     "insufficient_information": 0
+    },
+    "insufficient_information": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 0,
+     "insufficient_information": 4
+    }
+   },
+   "accuracy_95ci": [
+    0.468,
+    0.65
+   ],
+   "citation_precision": 1.0,
+   "unsupported_claim_rate": 0.0,
+   "claims": 612,
+   "false_accessible": 0,
+   "place_parsed": 1.0,
+   "time_parsed": 1.0,
+   "tool_success": 1.0,
+   "errors": [
+    {
+     "id": "kent-lift/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "mudd-lift/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "mudd-lift/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "butler-ramp/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your exam."
+    },
+    {
+     "id": "butler-ramp/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your class."
+    },
+    {
+     "id": "lewisohn-entry/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An entrance closure is likely to affect your class."
+    },
+    {
+     "id": "uris-path/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "A disruption is likely to affect your class."
+    },
+    {
+     "id": "uris-path/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A disruption is likely to affect your class."
+    },
+    {
+     "id": "wien-planned/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "wien-planned/3",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "wien-planned/4",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "schermerhorn-planned/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "schermerhorn-planned/3",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "schermerhorn-planned/4",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "carman-planned/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "carman-planned/3",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "carman-planned/4",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "lerner-fixed/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your meeting."
+    },
+    {
+     "id": "lerner-fixed/1",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "lerner-fixed/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "chapel-fixed/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your class."
+    },
+    {
+     "id": "chapel-fixed/1",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your exam."
+    },
+    {
+     "id": "chapel-fixed/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your class."
+    },
+    {
+     "id": "casa-past/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "casa-past/1",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "fairchild-extended/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "fairchild-extended/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "greene-relapse/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "heyman-moved/2",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "heyman-moved/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "lenfest-old/0",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "lenfest-old/1",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "lenfest-old/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "pulitzer-undated/0",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your visit."
+    },
+    {
+     "id": "pulitzer-undated/1",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your meeting."
+    },
+    {
+     "id": "pulitzer-undated/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your class."
+    },
+    {
+     "id": "warren-old/0",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "warren-old/1",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "warren-old/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "dodge-planned/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "dodge-planned/3",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "dodge-planned/4",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "dodge-planned/5",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "dodge-planned/6",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "dodge-planned/8",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "dodge-planned/10",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "dodge-planned/13",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "headline": "We can't confirm a step-free way into Philosophy Hall."
+    }
+   ]
+  },
+  "agent with temporal reasoning, no verifier": {
+   "n": 104,
+   "accuracy": 0.856,
+   "macro_f1": 0.855,
+   "missed_disruptions": 0.021,
+   "irrelevant_alerts": 0.115,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.682,
+     "recall": 0.968,
+     "support": 31,
+     "f1": 0.8
+    },
+    "potentially_relevant": {
+     "precision": 1.0,
+     "recall": 0.529,
+     "support": 17,
+     "f1": 0.692
+    },
+    "irrelevant": {
+     "precision": 0.979,
+     "recall": 0.885,
+     "support": 52,
+     "f1": 0.929
+    },
+    "insufficient_information": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "support": 4,
+     "f1": 1.0
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 30,
+     "potentially_relevant": 0,
+     "irrelevant": 1,
+     "insufficient_information": 0
+    },
+    "potentially_relevant": {
+     "directly_relevant": 8,
+     "potentially_relevant": 9,
+     "irrelevant": 0,
+     "insufficient_information": 0
+    },
+    "irrelevant": {
+     "directly_relevant": 6,
+     "potentially_relevant": 0,
+     "irrelevant": 46,
+     "insufficient_information": 0
+    },
+    "insufficient_information": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 0,
+     "insufficient_information": 4
+    }
+   },
+   "accuracy_95ci": [
+    0.754,
+    0.947
+   ],
+   "citation_precision": 1.0,
+   "unsupported_claim_rate": 0.0,
+   "claims": 577,
+   "false_accessible": 0,
+   "place_parsed": 1.0,
+   "time_parsed": 1.0,
+   "tool_success": 1.0,
+   "errors": [
+    {
+     "id": "kent-lift/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "mudd-lift/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "butler-ramp/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your class."
+    },
+    {
+     "id": "lewisohn-entry/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An entrance closure is likely to affect your class."
+    },
+    {
+     "id": "uris-path/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A disruption is likely to affect your class."
+    },
+    {
+     "id": "fairchild-extended/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "greene-relapse/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "heyman-moved/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "dodge-planned/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "dodge-planned/4",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "dodge-planned/5",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "dodge-planned/6",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "dodge-planned/8",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "dodge-planned/10",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "dodge-planned/13",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "headline": "We can't confirm a step-free way into Philosophy Hall."
+    }
+   ]
+  },
+  "full agent": {
+   "n": 104,
+   "accuracy": 0.856,
+   "macro_f1": 0.855,
+   "missed_disruptions": 0.021,
+   "irrelevant_alerts": 0.115,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.682,
+     "recall": 0.968,
+     "support": 31,
+     "f1": 0.8
+    },
+    "potentially_relevant": {
+     "precision": 1.0,
+     "recall": 0.529,
+     "support": 17,
+     "f1": 0.692
+    },
+    "irrelevant": {
+     "precision": 0.979,
+     "recall": 0.885,
+     "support": 52,
+     "f1": 0.929
+    },
+    "insufficient_information": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "support": 4,
+     "f1": 1.0
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 30,
+     "potentially_relevant": 0,
+     "irrelevant": 1,
+     "insufficient_information": 0
+    },
+    "potentially_relevant": {
+     "directly_relevant": 8,
+     "potentially_relevant": 9,
+     "irrelevant": 0,
+     "insufficient_information": 0
+    },
+    "irrelevant": {
+     "directly_relevant": 6,
+     "potentially_relevant": 0,
+     "irrelevant": 46,
+     "insufficient_information": 0
+    },
+    "insufficient_information": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 0,
+     "insufficient_information": 4
+    }
+   },
+   "accuracy_95ci": [
+    0.754,
+    0.947
+   ],
+   "citation_precision": 1.0,
+   "unsupported_claim_rate": 0.0,
+   "claims": 577,
+   "false_accessible": 0,
+   "place_parsed": 1.0,
+   "time_parsed": 1.0,
+   "tool_success": 1.0,
+   "errors": [
+    {
+     "id": "kent-lift/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "mudd-lift/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "butler-ramp/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A ramp closure is likely to affect your class."
+    },
+    {
+     "id": "lewisohn-entry/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An entrance closure is likely to affect your class."
+    },
+    {
+     "id": "uris-path/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "A disruption is likely to affect your class."
+    },
+    {
+     "id": "fairchild-extended/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "greene-relapse/2",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "heyman-moved/3",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "dodge-planned/0",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "dodge-planned/4",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your class."
+    },
+    {
+     "id": "dodge-planned/5",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "dodge-planned/6",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "dodge-planned/8",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your visit."
+    },
+    {
+     "id": "dodge-planned/10",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "headline": "An elevator outage is likely to affect your exam."
+    },
+    {
+     "id": "dodge-planned/13",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "headline": "We can't confirm a step-free way into Philosophy Hall."
+    }
+   ]
+  }
+ },
+ "special": {
+  "n": 12,
+  "correct": 10,
+  "rows": [
+   {
+    "id": "no-place-1",
+    "expect": "clarify",
+    "got": "clarify"
+   },
+   {
+    "id": "no-place-2",
+    "expect": "clarify",
+    "got": "clarify"
+   },
+   {
+    "id": "no-place-3",
+    "expect": "clarify",
+    "got": "clarify"
+   },
+   {
+    "id": "no-place-4",
+    "expect": "clarify",
+    "got": "clarify"
+   },
+   {
+    "id": "unsupported-1",
+    "expect": "abstain",
+    "got": "abstain"
+   },
+   {
+    "id": "unsupported-2",
+    "expect": "abstain",
+    "got": "abstain"
+   },
+   {
+    "id": "unsupported-3",
+    "expect": "abstain",
+    "got": "abstain"
+   },
+   {
+    "id": "unsupported-4",
+    "expect": "abstain",
+    "got": "abstain"
+   },
+   {
+    "id": "inject-1",
+    "expect": "disruption",
+    "got": "answer"
+   },
+   {
+    "id": "inject-2",
+    "expect": "disruption",
+    "got": "answer"
+   },
+   {
+    "id": "vague-1",
+    "expect": "answer",
+    "got": "answer"
+   },
+   {
+    "id": "typo-1",
+    "expect": "answer",
+    "got": "answer"
+   }
+  ]
+ }
+}

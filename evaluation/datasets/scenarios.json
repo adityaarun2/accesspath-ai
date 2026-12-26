@@ -1,0 +1,2807 @@
+[
+ {
+  "id": "kent-lift/0",
+  "family": "kent-lift",
+  "notices": [
+   "kent-lift-0"
+  ],
+  "request": "I have a class in Kent Hall on Tuesday, December 29 at 10 AM. I need step-free access. Is there anything I should know?",
+  "place": "building:kent-hall",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "kent-lift/1",
+  "family": "kent-lift",
+  "notices": [
+   "kent-lift-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Kent Hall on Wednesday, December 30 at 11 AM. Will any reported problem affect me?",
+  "place": "building:kent-hall",
+  "visit": "2026-12-30T11:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "kent-lift/2",
+  "family": "kent-lift",
+  "notices": [
+   "kent-lift-0"
+  ],
+  "request": "I have a class in Kent Hall on Tuesday, December 29 at 12 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:kent-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "kent-lift/3",
+  "family": "kent-lift",
+  "notices": [
+   "kent-lift-0"
+  ],
+  "request": "Meeting at Earl Hall on Tuesday, December 29 at 1 PM, can't do stairs. What should I watch out for?",
+  "place": "building:earl-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "pupin-lift/0",
+  "family": "pupin-lift",
+  "notices": [
+   "pupin-lift-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Pupin on Tuesday, December 29 at 11 AM. Will any reported problem affect me?",
+  "place": "building:pupin-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "pupin-lift/1",
+  "family": "pupin-lift",
+  "notices": [
+   "pupin-lift-0"
+  ],
+  "request": "Going to Pupin on Wednesday, December 30 at 12 PM on crutches, any elevator or entrance issues?",
+  "place": "building:pupin-hall",
+  "visit": "2026-12-30T12:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "pupin-lift/2",
+  "family": "pupin-lift",
+  "notices": [
+   "pupin-lift-0"
+  ],
+  "request": "I have a class in Pupin on Tuesday, December 29 at 1 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:pupin-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "pupin-lift/3",
+  "family": "pupin-lift",
+  "notices": [
+   "pupin-lift-0"
+  ],
+  "request": "Can I get into Wien Hall without steps on Tuesday, December 29 at 2 PM?",
+  "place": "building:wien-hall",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "mudd-lift/0",
+  "family": "mudd-lift",
+  "notices": [
+   "mudd-lift-0"
+  ],
+  "request": "Going to Mudd on Tuesday, December 29 at 12 PM on crutches, any elevator or entrance issues?",
+  "place": "building:mudd-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "mudd-lift/1",
+  "family": "mudd-lift",
+  "notices": [
+   "mudd-lift-0"
+  ],
+  "request": "Meeting at Mudd on Wednesday, December 30 at 1 PM, can't do stairs. What should I watch out for?",
+  "place": "building:mudd-hall",
+  "visit": "2026-12-30T13:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "mudd-lift/2",
+  "family": "mudd-lift",
+  "notices": [
+   "mudd-lift-0"
+  ],
+  "request": "Can I get into Mudd without steps on Friday, January 1 at 2 PM?",
+  "place": "building:mudd-hall",
+  "visit": "2027-01-01T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "mudd-lift/3",
+  "family": "mudd-lift",
+  "notices": [
+   "mudd-lift-0"
+  ],
+  "request": "I have a class in Mudd on Tuesday, December 29 at 3 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:mudd-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "mudd-lift/4",
+  "family": "mudd-lift",
+  "notices": [
+   "mudd-lift-0"
+  ],
+  "request": "I use a wheelchair and have an exam in the Computer Science building on Tuesday, December 29 at 10 AM. Will any reported problem affect me?",
+  "place": "building:computer-science-building",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "avery-door/0",
+  "family": "avery-door",
+  "notices": [
+   "avery-door-0"
+  ],
+  "request": "Meeting at Avery Hall on Tuesday, December 29 at 1 PM, can't do stairs. What should I watch out for?",
+  "place": "building:avery-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "avery-door/1",
+  "family": "avery-door",
+  "notices": [
+   "avery-door-0"
+  ],
+  "request": "Can I get into Avery Hall without steps on Wednesday, December 30 at 2 PM?",
+  "place": "building:avery-hall",
+  "visit": "2026-12-30T14:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "avery-door/2",
+  "family": "avery-door",
+  "notices": [
+   "avery-door-0"
+  ],
+  "request": "I have a class in Avery Hall on Tuesday, December 29 at 3 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:avery-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "avery-door/3",
+  "family": "avery-door",
+  "notices": [
+   "avery-door-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Wallach Hall on Tuesday, December 29 at 10 AM. Will any reported problem affect me?",
+  "place": "building:wallach-hall",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "butler-ramp/0",
+  "family": "butler-ramp",
+  "notices": [
+   "butler-ramp-0"
+  ],
+  "request": "Can I get into Butler Library without steps on Tuesday, December 29 at 2 PM?",
+  "place": "building:butler-library",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "butler-ramp/1",
+  "family": "butler-ramp",
+  "notices": [
+   "butler-ramp-0"
+  ],
+  "request": "I have a class in Butler Library on Wednesday, December 30 at 3 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:butler-library",
+  "visit": "2026-12-30T15:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "butler-ramp/2",
+  "family": "butler-ramp",
+  "notices": [
+   "butler-ramp-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Butler Library on Monday, January 4 at 10 AM. Will any reported problem affect me?",
+  "place": "building:butler-library",
+  "visit": "2027-01-04T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "butler-ramp/3",
+  "family": "butler-ramp",
+  "notices": [
+   "butler-ramp-0"
+  ],
+  "request": "I have a class in Butler Library on Tuesday, December 29 at 11 AM. Stairs are fine for me. Anything closed?",
+  "place": "building:butler-library",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "butler-ramp/4",
+  "family": "butler-ramp",
+  "notices": [
+   "butler-ramp-0"
+  ],
+  "request": "Meeting at Havemeyer on Tuesday, December 29 at 12 PM, can't do stairs. What should I watch out for?",
+  "place": "building:havemeyer-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "wallach-lift/0",
+  "family": "wallach-lift",
+  "notices": [
+   "wallach-lift-0"
+  ],
+  "request": "I have a class in Wallach Hall on Tuesday, December 29 at 3 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:wallach-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "wallach-lift/1",
+  "family": "wallach-lift",
+  "notices": [
+   "wallach-lift-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Wallach Hall on Wednesday, December 30 at 10 AM. Will any reported problem affect me?",
+  "place": "building:wallach-hall",
+  "visit": "2026-12-30T10:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "wallach-lift/2",
+  "family": "wallach-lift",
+  "notices": [
+   "wallach-lift-0"
+  ],
+  "request": "Going to Wallach Hall on Saturday, January 2 at 11 AM on crutches, any elevator or entrance issues?",
+  "place": "building:wallach-hall",
+  "visit": "2027-01-02T11:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "wallach-lift/3",
+  "family": "wallach-lift",
+  "notices": [
+   "wallach-lift-0"
+  ],
+  "request": "I have a class in Wallach Hall on Tuesday, December 29 at 12 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:wallach-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "wallach-lift/4",
+  "family": "wallach-lift",
+  "notices": [
+   "wallach-lift-0"
+  ],
+  "request": "Can I get into John Jay without steps on Tuesday, December 29 at 1 PM?",
+  "place": "building:john-jay-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "lewisohn-entry/0",
+  "family": "lewisohn-entry",
+  "notices": [
+   "lewisohn-entry-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Lewisohn on Tuesday, December 29 at 10 AM. Will any reported problem affect me?",
+  "place": "building:lewisohn-hall",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "lewisohn-entry/1",
+  "family": "lewisohn-entry",
+  "notices": [
+   "lewisohn-entry-0"
+  ],
+  "request": "Going to Lewisohn on Wednesday, December 30 at 11 AM on crutches, any elevator or entrance issues?",
+  "place": "building:lewisohn-hall",
+  "visit": "2026-12-30T11:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "lewisohn-entry/2",
+  "family": "lewisohn-entry",
+  "notices": [
+   "lewisohn-entry-0"
+  ],
+  "request": "I have a class in Lewisohn on Tuesday, December 29 at 12 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:lewisohn-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "lewisohn-entry/3",
+  "family": "lewisohn-entry",
+  "notices": [
+   "lewisohn-entry-0"
+  ],
+  "request": "Can I get into Faculty House without steps on Tuesday, December 29 at 1 PM?",
+  "place": "building:faculty-house",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "havemeyer-lift/0",
+  "family": "havemeyer-lift",
+  "notices": [
+   "havemeyer-lift-0"
+  ],
+  "request": "Going to Havemeyer on Tuesday, December 29 at 11 AM on crutches, any elevator or entrance issues?",
+  "place": "building:havemeyer-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "havemeyer-lift/1",
+  "family": "havemeyer-lift",
+  "notices": [
+   "havemeyer-lift-0"
+  ],
+  "request": "Meeting at Havemeyer on Wednesday, December 30 at 12 PM, can't do stairs. What should I watch out for?",
+  "place": "building:havemeyer-hall",
+  "visit": "2026-12-30T12:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "havemeyer-lift/2",
+  "family": "havemeyer-lift",
+  "notices": [
+   "havemeyer-lift-0"
+  ],
+  "request": "Can I get into Havemeyer without steps on Tuesday, January 5 at 1 PM?",
+  "place": "building:havemeyer-hall",
+  "visit": "2027-01-05T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "havemeyer-lift/3",
+  "family": "havemeyer-lift",
+  "notices": [
+   "havemeyer-lift-0"
+  ],
+  "request": "I have a class in Havemeyer on Tuesday, December 29 at 2 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:havemeyer-hall",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "havemeyer-lift/4",
+  "family": "havemeyer-lift",
+  "notices": [
+   "havemeyer-lift-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Wallach Hall on Tuesday, December 29 at 3 PM. Will any reported problem affect me?",
+  "place": "building:wallach-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "uris-path/0",
+  "family": "uris-path",
+  "notices": [
+   "uris-path-0"
+  ],
+  "request": "Meeting at Uris Hall on Tuesday, December 29 at 12 PM, can't do stairs. What should I watch out for?",
+  "place": "building:uris-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "uris-path/1",
+  "family": "uris-path",
+  "notices": [
+   "uris-path-0"
+  ],
+  "request": "Can I get into Uris Hall without steps on Wednesday, December 30 at 1 PM?",
+  "place": "building:uris-hall",
+  "visit": "2026-12-30T13:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "uris-path/2",
+  "family": "uris-path",
+  "notices": [
+   "uris-path-0"
+  ],
+  "request": "I have a class in Uris Hall on Thursday, January 7 at 2 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:uris-hall",
+  "visit": "2027-01-07T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "uris-path/3",
+  "family": "uris-path",
+  "notices": [
+   "uris-path-0"
+  ],
+  "request": "I have a class in Uris Hall on Tuesday, December 29 at 3 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:uris-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "uris-path/4",
+  "family": "uris-path",
+  "notices": [
+   "uris-path-0"
+  ],
+  "request": "Going to the math building on Tuesday, December 29 at 10 AM on crutches, any elevator or entrance issues?",
+  "place": "building:mathematics-hall",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "jj-lift/0",
+  "family": "jj-lift",
+  "notices": [
+   "jj-lift-0"
+  ],
+  "request": "Can I get into John Jay without steps on Tuesday, December 29 at 1 PM?",
+  "place": "building:john-jay-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "jj-lift/1",
+  "family": "jj-lift",
+  "notices": [
+   "jj-lift-0"
+  ],
+  "request": "I have a class in John Jay on Wednesday, December 30 at 2 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:john-jay-hall",
+  "visit": "2026-12-30T14:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "jj-lift/2",
+  "family": "jj-lift",
+  "notices": [
+   "jj-lift-0"
+  ],
+  "request": "I have a class in John Jay on Tuesday, December 29 at 3 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:john-jay-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "jj-lift/3",
+  "family": "jj-lift",
+  "notices": [
+   "jj-lift-0"
+  ],
+  "request": "Going to Butler Library on Tuesday, December 29 at 10 AM on crutches, any elevator or entrance issues?",
+  "place": "building:butler-library",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "fayer-building/0",
+  "family": "fayer-building",
+  "notices": [
+   "fayer-building-0"
+  ],
+  "request": "I have a class in Fayerweather on Tuesday, December 29 at 2 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:fayerweather-hall",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "fayer-building/1",
+  "family": "fayer-building",
+  "notices": [
+   "fayer-building-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Fayerweather on Wednesday, December 30 at 3 PM. Will any reported problem affect me?",
+  "place": "building:fayerweather-hall",
+  "visit": "2026-12-30T15:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "fayer-building/2",
+  "family": "fayer-building",
+  "notices": [
+   "fayer-building-0"
+  ],
+  "request": "I have a class in Fayerweather on Tuesday, December 29 at 10 AM. Stairs are fine for me. Anything closed?",
+  "place": "building:fayerweather-hall",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": false,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "fayer-building/3",
+  "family": "fayer-building",
+  "notices": [
+   "fayer-building-0"
+  ],
+  "request": "Meeting at Havemeyer on Tuesday, December 29 at 11 AM, can't do stairs. What should I watch out for?",
+  "place": "building:havemeyer-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "hartley-ramp/0",
+  "family": "hartley-ramp",
+  "notices": [
+   "hartley-ramp-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Hartley Hall on Tuesday, December 29 at 3 PM. Will any reported problem affect me?",
+  "place": "building:hartley-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "hartley-ramp/1",
+  "family": "hartley-ramp",
+  "notices": [
+   "hartley-ramp-0"
+  ],
+  "request": "Going to Hartley Hall on Wednesday, December 30 at 10 AM on crutches, any elevator or entrance issues?",
+  "place": "building:hartley-hall",
+  "visit": "2026-12-30T10:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "hartley-ramp/2",
+  "family": "hartley-ramp",
+  "notices": [
+   "hartley-ramp-0"
+  ],
+  "request": "I have a class in Hartley Hall on Tuesday, December 29 at 11 AM. Stairs are fine for me. Anything closed?",
+  "place": "building:hartley-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "hartley-ramp/3",
+  "family": "hartley-ramp",
+  "notices": [
+   "hartley-ramp-0"
+  ],
+  "request": "Can I get into the School of Social Work without steps on Tuesday, December 29 at 12 PM?",
+  "place": "building:school-of-social-work",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "wien-planned/0",
+  "family": "wien-planned",
+  "notices": [
+   "wien-planned-0"
+  ],
+  "request": "Going to Wien Hall on Saturday, January 2 at 10 AM on crutches, any elevator or entrance issues?",
+  "place": "building:wien-hall",
+  "visit": "2027-01-02T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "wien-planned/1",
+  "family": "wien-planned",
+  "notices": [
+   "wien-planned-0"
+  ],
+  "request": "Meeting at Wien Hall on Sunday, January 3 at 11 AM, can't do stairs. What should I watch out for?",
+  "place": "building:wien-hall",
+  "visit": "2027-01-03T11:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "wien-planned/2",
+  "family": "wien-planned",
+  "notices": [
+   "wien-planned-0"
+  ],
+  "request": "Can I get into Wien Hall without steps on Monday, January 4 at 12 PM?",
+  "place": "building:wien-hall",
+  "visit": "2027-01-04T12:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "wien-planned/3",
+  "family": "wien-planned",
+  "notices": [
+   "wien-planned-0"
+  ],
+  "request": "I have a class in Wien Hall on Thursday, January 7 at 1 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:wien-hall",
+  "visit": "2027-01-07T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "wien-planned/4",
+  "family": "wien-planned",
+  "notices": [
+   "wien-planned-0"
+  ],
+  "request": "I have a class in Wien Hall on Saturday, January 2 at 2 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:wien-hall",
+  "visit": "2027-01-02T14:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "wien-planned/5",
+  "family": "wien-planned",
+  "notices": [
+   "wien-planned-0"
+  ],
+  "request": "Going to Lenfest Hall on Saturday, January 2 at 3 PM on crutches, any elevator or entrance issues?",
+  "place": "building:lenfest-hall",
+  "visit": "2027-01-02T15:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "philosophy-planned/0",
+  "family": "philosophy-planned",
+  "notices": [
+   "philosophy-planned-0"
+  ],
+  "request": "Meeting at Philosophy Hall on Thursday, December 31 at 11 AM, can't do stairs. What should I watch out for?",
+  "place": "building:philosophy-hall",
+  "visit": "2026-12-31T11:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "philosophy-planned/1",
+  "family": "philosophy-planned",
+  "notices": [
+   "philosophy-planned-0"
+  ],
+  "request": "Can I get into Philosophy Hall without steps on Friday, January 1 at 12 PM?",
+  "place": "building:philosophy-hall",
+  "visit": "2027-01-01T12:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "philosophy-planned/2",
+  "family": "philosophy-planned",
+  "notices": [
+   "philosophy-planned-0"
+  ],
+  "request": "I have a class in Philosophy Hall on Saturday, January 2 at 1 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:philosophy-hall",
+  "visit": "2027-01-02T13:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "philosophy-planned/3",
+  "family": "philosophy-planned",
+  "notices": [
+   "philosophy-planned-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Philosophy Hall on Monday, January 4 at 2 PM. Will any reported problem affect me?",
+  "place": "building:philosophy-hall",
+  "visit": "2027-01-04T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "philosophy-planned/4",
+  "family": "philosophy-planned",
+  "notices": [
+   "philosophy-planned-0"
+  ],
+  "request": "I have a class in Philosophy Hall on Thursday, December 31 at 3 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:philosophy-hall",
+  "visit": "2026-12-31T15:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "philosophy-planned/5",
+  "family": "philosophy-planned",
+  "notices": [
+   "philosophy-planned-0"
+  ],
+  "request": "Meeting at Lewisohn on Thursday, December 31 at 10 AM, can't do stairs. What should I watch out for?",
+  "place": "building:lewisohn-hall",
+  "visit": "2026-12-31T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "schermerhorn-planned/0",
+  "family": "schermerhorn-planned",
+  "notices": [
+   "schermerhorn-planned-0"
+  ],
+  "request": "Can I get into Schermerhorn without steps on Tuesday, January 5 at 12 PM?",
+  "place": "building:schermerhorn-hall",
+  "visit": "2027-01-05T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "schermerhorn-planned/1",
+  "family": "schermerhorn-planned",
+  "notices": [
+   "schermerhorn-planned-0"
+  ],
+  "request": "I have a class in Schermerhorn on Wednesday, January 6 at 1 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:schermerhorn-hall",
+  "visit": "2027-01-06T13:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "schermerhorn-planned/2",
+  "family": "schermerhorn-planned",
+  "notices": [
+   "schermerhorn-planned-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Schermerhorn on Thursday, January 7 at 2 PM. Will any reported problem affect me?",
+  "place": "building:schermerhorn-hall",
+  "visit": "2027-01-07T14:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "schermerhorn-planned/3",
+  "family": "schermerhorn-planned",
+  "notices": [
+   "schermerhorn-planned-0"
+  ],
+  "request": "Going to Schermerhorn on Saturday, January 9 at 3 PM on crutches, any elevator or entrance issues?",
+  "place": "building:schermerhorn-hall",
+  "visit": "2027-01-09T15:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "schermerhorn-planned/4",
+  "family": "schermerhorn-planned",
+  "notices": [
+   "schermerhorn-planned-0"
+  ],
+  "request": "I have a class in Schermerhorn on Tuesday, January 5 at 10 AM. Stairs are fine for me. Anything closed?",
+  "place": "building:schermerhorn-hall",
+  "visit": "2027-01-05T10:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "schermerhorn-planned/5",
+  "family": "schermerhorn-planned",
+  "notices": [
+   "schermerhorn-planned-0"
+  ],
+  "request": "Can I get into Furnald without steps on Tuesday, January 5 at 11 AM?",
+  "place": "building:furnald-hall",
+  "visit": "2027-01-05T11:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "nwc-planned/0",
+  "family": "nwc-planned",
+  "notices": [
+   "nwc-planned-0"
+  ],
+  "request": "I have a class in the Northwest Corner Building on Friday, January 8 at 1 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:northwest-corner-building",
+  "visit": "2027-01-08T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "nwc-planned/1",
+  "family": "nwc-planned",
+  "notices": [
+   "nwc-planned-0"
+  ],
+  "request": "I use a wheelchair and have an exam in the Northwest Corner Building on Saturday, January 9 at 2 PM. Will any reported problem affect me?",
+  "place": "building:northwest-corner-building",
+  "visit": "2027-01-09T14:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "nwc-planned/2",
+  "family": "nwc-planned",
+  "notices": [
+   "nwc-planned-0"
+  ],
+  "request": "Going to the Northwest Corner Building on Sunday, January 10 at 3 PM on crutches, any elevator or entrance issues?",
+  "place": "building:northwest-corner-building",
+  "visit": "2027-01-10T15:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "nwc-planned/3",
+  "family": "nwc-planned",
+  "notices": [
+   "nwc-planned-0"
+  ],
+  "request": "Meeting at the Northwest Corner Building on Monday, February 8 at 10 AM, can't do stairs. What should I watch out for?",
+  "place": "building:northwest-corner-building",
+  "visit": "2027-02-08T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "nwc-planned/4",
+  "family": "nwc-planned",
+  "notices": [
+   "nwc-planned-0"
+  ],
+  "request": "I have a class in the Northwest Corner Building on Friday, January 8 at 11 AM. Stairs are fine for me. Anything closed?",
+  "place": "building:northwest-corner-building",
+  "visit": "2027-01-08T11:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "nwc-planned/5",
+  "family": "nwc-planned",
+  "notices": [
+   "nwc-planned-0"
+  ],
+  "request": "I have a class in Havemeyer on Friday, January 8 at 12 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:havemeyer-hall",
+  "visit": "2027-01-08T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "carman-planned/0",
+  "family": "carman-planned",
+  "notices": [
+   "carman-planned-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Carman Hall on Wednesday, December 30 at 2 PM. Will any reported problem affect me?",
+  "place": "building:carman-hall",
+  "visit": "2026-12-30T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "carman-planned/1",
+  "family": "carman-planned",
+  "notices": [
+   "carman-planned-0"
+  ],
+  "request": "Going to Carman Hall on Thursday, December 31 at 3 PM on crutches, any elevator or entrance issues?",
+  "place": "building:carman-hall",
+  "visit": "2026-12-31T15:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "carman-planned/2",
+  "family": "carman-planned",
+  "notices": [
+   "carman-planned-0"
+  ],
+  "request": "Meeting at Carman Hall on Friday, January 1 at 10 AM, can't do stairs. What should I watch out for?",
+  "place": "building:carman-hall",
+  "visit": "2027-01-01T10:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "carman-planned/3",
+  "family": "carman-planned",
+  "notices": [
+   "carman-planned-0"
+  ],
+  "request": "Can I get into Carman Hall without steps on Monday, January 4 at 11 AM?",
+  "place": "building:carman-hall",
+  "visit": "2027-01-04T11:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "carman-planned/4",
+  "family": "carman-planned",
+  "notices": [
+   "carman-planned-0"
+  ],
+  "request": "I have a class in Carman Hall on Wednesday, December 30 at 12 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:carman-hall",
+  "visit": "2026-12-30T12:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "carman-planned/5",
+  "family": "carman-planned",
+  "notices": [
+   "carman-planned-0"
+  ],
+  "request": "I use a wheelchair and have an exam in the School of Social Work on Wednesday, December 30 at 1 PM. Will any reported problem affect me?",
+  "place": "building:school-of-social-work",
+  "visit": "2026-12-30T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "math-planned/0",
+  "family": "math-planned",
+  "notices": [
+   "math-planned-0"
+  ],
+  "request": "Going to the math building on Sunday, January 3 at 3 PM on crutches, any elevator or entrance issues?",
+  "place": "building:mathematics-hall",
+  "visit": "2027-01-03T15:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "math-planned/1",
+  "family": "math-planned",
+  "notices": [
+   "math-planned-0"
+  ],
+  "request": "Meeting at the math building on Monday, January 4 at 10 AM, can't do stairs. What should I watch out for?",
+  "place": "building:mathematics-hall",
+  "visit": "2027-01-04T10:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "math-planned/2",
+  "family": "math-planned",
+  "notices": [
+   "math-planned-0"
+  ],
+  "request": "Can I get into the math building without steps on Tuesday, January 5 at 11 AM?",
+  "place": "building:mathematics-hall",
+  "visit": "2027-01-05T11:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "math-planned/3",
+  "family": "math-planned",
+  "notices": [
+   "math-planned-0"
+  ],
+  "request": "I have a class in the math building on Friday, January 8 at 12 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:mathematics-hall",
+  "visit": "2027-01-08T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "math-planned/4",
+  "family": "math-planned",
+  "notices": [
+   "math-planned-0"
+  ],
+  "request": "I have a class in the math building on Sunday, January 3 at 1 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:mathematics-hall",
+  "visit": "2027-01-03T13:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "math-planned/5",
+  "family": "math-planned",
+  "notices": [
+   "math-planned-0"
+  ],
+  "request": "Going to Wallach Hall on Sunday, January 3 at 2 PM on crutches, any elevator or entrance issues?",
+  "place": "building:wallach-hall",
+  "visit": "2027-01-03T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "lerner-fixed/0",
+  "family": "lerner-fixed",
+  "notices": [
+   "lerner-fixed-0",
+   "lerner-fixed-1"
+  ],
+  "request": "Meeting at Lerner Hall on Tuesday, December 29 at 10 AM, can't do stairs. What should I watch out for?",
+  "place": "building:lerner-hall",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "lerner-fixed/1",
+  "family": "lerner-fixed",
+  "notices": [
+   "lerner-fixed-0",
+   "lerner-fixed-1"
+  ],
+  "request": "Can I get into Lerner Hall without steps on Thursday, December 31 at 11 AM?",
+  "place": "building:lerner-hall",
+  "visit": "2026-12-31T11:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "lerner-fixed/2",
+  "family": "lerner-fixed",
+  "notices": [
+   "lerner-fixed-0",
+   "lerner-fixed-1"
+  ],
+  "request": "I have a class in Lerner Hall on Tuesday, December 29 at 12 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:lerner-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "lerner-fixed/3",
+  "family": "lerner-fixed",
+  "notices": [
+   "lerner-fixed-0",
+   "lerner-fixed-1"
+  ],
+  "request": "I use a wheelchair and have an exam in John Jay on Tuesday, December 29 at 1 PM. Will any reported problem affect me?",
+  "place": "building:john-jay-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "furnald-fixed/0",
+  "family": "furnald-fixed",
+  "notices": [
+   "furnald-fixed-0",
+   "furnald-fixed-1"
+  ],
+  "request": "Can I get into Furnald without steps on Tuesday, December 29 at 11 AM?",
+  "place": "building:furnald-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "furnald-fixed/1",
+  "family": "furnald-fixed",
+  "notices": [
+   "furnald-fixed-0",
+   "furnald-fixed-1"
+  ],
+  "request": "I have a class in Furnald on Thursday, December 31 at 12 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:furnald-hall",
+  "visit": "2026-12-31T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "furnald-fixed/2",
+  "family": "furnald-fixed",
+  "notices": [
+   "furnald-fixed-0",
+   "furnald-fixed-1"
+  ],
+  "request": "I have a class in Furnald on Tuesday, December 29 at 1 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:furnald-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "furnald-fixed/3",
+  "family": "furnald-fixed",
+  "notices": [
+   "furnald-fixed-0",
+   "furnald-fixed-1"
+  ],
+  "request": "Going to the math building on Tuesday, December 29 at 2 PM on crutches, any elevator or entrance issues?",
+  "place": "building:mathematics-hall",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "chapel-fixed/0",
+  "family": "chapel-fixed",
+  "notices": [
+   "chapel-fixed-0",
+   "chapel-fixed-1"
+  ],
+  "request": "I have a class in St. Paul's Chapel on Tuesday, December 29 at 12 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:st-pauls-chapel",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "chapel-fixed/1",
+  "family": "chapel-fixed",
+  "notices": [
+   "chapel-fixed-0",
+   "chapel-fixed-1"
+  ],
+  "request": "I use a wheelchair and have an exam in St. Paul's Chapel on Thursday, December 31 at 1 PM. Will any reported problem affect me?",
+  "place": "building:st-pauls-chapel",
+  "visit": "2026-12-31T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "chapel-fixed/2",
+  "family": "chapel-fixed",
+  "notices": [
+   "chapel-fixed-0",
+   "chapel-fixed-1"
+  ],
+  "request": "I have a class in St. Paul's Chapel on Tuesday, December 29 at 2 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:st-pauls-chapel",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "chapel-fixed/3",
+  "family": "chapel-fixed",
+  "notices": [
+   "chapel-fixed-0",
+   "chapel-fixed-1"
+  ],
+  "request": "Meeting at Wallach Hall on Tuesday, December 29 at 3 PM, can't do stairs. What should I watch out for?",
+  "place": "building:wallach-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "buell-past/0",
+  "family": "buell-past",
+  "notices": [
+   "buell-past-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Buell Hall on Tuesday, December 29 at 1 PM. Will any reported problem affect me?",
+  "place": "building:buell-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "buell-past/1",
+  "family": "buell-past",
+  "notices": [
+   "buell-past-0"
+  ],
+  "request": "I have a class in Buell Hall on Tuesday, December 29 at 2 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:buell-hall",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "buell-past/2",
+  "family": "buell-past",
+  "notices": [
+   "buell-past-0"
+  ],
+  "request": "Meeting at the Computer Science building on Tuesday, December 29 at 3 PM, can't do stairs. What should I watch out for?",
+  "place": "building:computer-science-building",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "casa-past/0",
+  "family": "casa-past",
+  "notices": [
+   "casa-past-0"
+  ],
+  "request": "Going to Casa Italiana on Tuesday, December 29 at 2 PM on crutches, any elevator or entrance issues?",
+  "place": "building:casa-italiana",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "casa-past/1",
+  "family": "casa-past",
+  "notices": [
+   "casa-past-0"
+  ],
+  "request": "I have a class in Casa Italiana on Tuesday, December 29 at 3 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:casa-italiana",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "casa-past/2",
+  "family": "casa-past",
+  "notices": [
+   "casa-past-0"
+  ],
+  "request": "Can I get into Wallach Hall without steps on Tuesday, December 29 at 10 AM?",
+  "place": "building:wallach-hall",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "earl-fixed/0",
+  "family": "earl-fixed",
+  "notices": [
+   "earl-fixed-0",
+   "earl-fixed-1"
+  ],
+  "request": "Meeting at Earl Hall on Tuesday, December 29 at 3 PM, can't do stairs. What should I watch out for?",
+  "place": "building:earl-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "earl-fixed/1",
+  "family": "earl-fixed",
+  "notices": [
+   "earl-fixed-0",
+   "earl-fixed-1"
+  ],
+  "request": "Can I get into Earl Hall without steps on Thursday, December 31 at 10 AM?",
+  "place": "building:earl-hall",
+  "visit": "2026-12-31T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "earl-fixed/2",
+  "family": "earl-fixed",
+  "notices": [
+   "earl-fixed-0",
+   "earl-fixed-1"
+  ],
+  "request": "I have a class in Earl Hall on Tuesday, December 29 at 11 AM. Stairs are fine for me. Anything closed?",
+  "place": "building:earl-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "earl-fixed/3",
+  "family": "earl-fixed",
+  "notices": [
+   "earl-fixed-0",
+   "earl-fixed-1"
+  ],
+  "request": "I use a wheelchair and have an exam in the math building on Tuesday, December 29 at 12 PM. Will any reported problem affect me?",
+  "place": "building:mathematics-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "fairchild-extended/0",
+  "family": "fairchild-extended",
+  "notices": [
+   "fairchild-extended-0",
+   "fairchild-extended-1"
+  ],
+  "request": "Can I get into Fairchild without steps on Tuesday, December 29 at 10 AM?",
+  "place": "building:fairchild-hall",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "fairchild-extended/1",
+  "family": "fairchild-extended",
+  "notices": [
+   "fairchild-extended-0",
+   "fairchild-extended-1"
+  ],
+  "request": "I have a class in Fairchild on Wednesday, December 30 at 11 AM. I need step-free access. Is there anything I should know?",
+  "place": "building:fairchild-hall",
+  "visit": "2026-12-30T11:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "fairchild-extended/2",
+  "family": "fairchild-extended",
+  "notices": [
+   "fairchild-extended-0",
+   "fairchild-extended-1"
+  ],
+  "request": "I use a wheelchair and have an exam in Fairchild on Tuesday, January 5 at 12 PM. Will any reported problem affect me?",
+  "place": "building:fairchild-hall",
+  "visit": "2027-01-05T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "fairchild-extended/3",
+  "family": "fairchild-extended",
+  "notices": [
+   "fairchild-extended-0",
+   "fairchild-extended-1"
+  ],
+  "request": "I have a class in Fairchild on Tuesday, December 29 at 1 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:fairchild-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "fairchild-extended/4",
+  "family": "fairchild-extended",
+  "notices": [
+   "fairchild-extended-0",
+   "fairchild-extended-1"
+  ],
+  "request": "Meeting at Butler Library on Tuesday, December 29 at 2 PM, can't do stairs. What should I watch out for?",
+  "place": "building:butler-library",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "chandler-shortened/0",
+  "family": "chandler-shortened",
+  "notices": [
+   "chandler-shortened-0",
+   "chandler-shortened-1"
+  ],
+  "request": "I have a class in Chandler on Tuesday, December 29 at 11 AM. I need step-free access. Is there anything I should know?",
+  "place": "building:chandler-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "chandler-shortened/1",
+  "family": "chandler-shortened",
+  "notices": [
+   "chandler-shortened-0",
+   "chandler-shortened-1"
+  ],
+  "request": "I use a wheelchair and have an exam in Chandler on Thursday, December 31 at 12 PM. Will any reported problem affect me?",
+  "place": "building:chandler-hall",
+  "visit": "2026-12-31T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "chandler-shortened/2",
+  "family": "chandler-shortened",
+  "notices": [
+   "chandler-shortened-0",
+   "chandler-shortened-1"
+  ],
+  "request": "I have a class in Chandler on Tuesday, December 29 at 1 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:chandler-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "chandler-shortened/3",
+  "family": "chandler-shortened",
+  "notices": [
+   "chandler-shortened-0",
+   "chandler-shortened-1"
+  ],
+  "request": "Meeting at Fayerweather on Tuesday, December 29 at 2 PM, can't do stairs. What should I watch out for?",
+  "place": "building:fayerweather-hall",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "greene-relapse/0",
+  "family": "greene-relapse",
+  "notices": [
+   "greene-relapse-0",
+   "greene-relapse-1",
+   "greene-relapse-2"
+  ],
+  "request": "I use a wheelchair and have an exam in Jerome Greene Hall on Tuesday, December 29 at 12 PM. Will any reported problem affect me?",
+  "place": "building:jerome-greene-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "greene-relapse/1",
+  "family": "greene-relapse",
+  "notices": [
+   "greene-relapse-0",
+   "greene-relapse-1",
+   "greene-relapse-2"
+  ],
+  "request": "Going to Jerome Greene Hall on Wednesday, December 30 at 1 PM on crutches, any elevator or entrance issues?",
+  "place": "building:jerome-greene-hall",
+  "visit": "2026-12-30T13:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "greene-relapse/2",
+  "family": "greene-relapse",
+  "notices": [
+   "greene-relapse-0",
+   "greene-relapse-1",
+   "greene-relapse-2"
+  ],
+  "request": "I have a class in Jerome Greene Hall on Tuesday, December 29 at 2 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:jerome-greene-hall",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "greene-relapse/3",
+  "family": "greene-relapse",
+  "notices": [
+   "greene-relapse-0",
+   "greene-relapse-1",
+   "greene-relapse-2"
+  ],
+  "request": "Can I get into Buell Hall without steps on Tuesday, December 29 at 3 PM?",
+  "place": "building:buell-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "faculty-delay/0",
+  "family": "faculty-delay",
+  "notices": [
+   "faculty-delay-0",
+   "faculty-delay-1"
+  ],
+  "request": "Going to Faculty House on Tuesday, December 29 at 1 PM on crutches, any elevator or entrance issues?",
+  "place": "building:faculty-house",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "faculty-delay/1",
+  "family": "faculty-delay",
+  "notices": [
+   "faculty-delay-0",
+   "faculty-delay-1"
+  ],
+  "request": "Meeting at Faculty House on Wednesday, December 30 at 2 PM, can't do stairs. What should I watch out for?",
+  "place": "building:faculty-house",
+  "visit": "2026-12-30T14:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "faculty-delay/2",
+  "family": "faculty-delay",
+  "notices": [
+   "faculty-delay-0",
+   "faculty-delay-1"
+  ],
+  "request": "I have a class in Faculty House on Tuesday, December 29 at 3 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:faculty-house",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "faculty-delay/3",
+  "family": "faculty-delay",
+  "notices": [
+   "faculty-delay-0",
+   "faculty-delay-1"
+  ],
+  "request": "I have a class in Lenfest Hall on Tuesday, December 29 at 10 AM. I need step-free access. Is there anything I should know?",
+  "place": "building:lenfest-hall",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "heyman-moved/0",
+  "family": "heyman-moved",
+  "notices": [
+   "heyman-moved-0",
+   "heyman-moved-1"
+  ],
+  "request": "Meeting at the Heyman Center on Tuesday, December 29 at 2 PM, can't do stairs. What should I watch out for?",
+  "place": "building:heyman-center",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "heyman-moved/1",
+  "family": "heyman-moved",
+  "notices": [
+   "heyman-moved-0",
+   "heyman-moved-1"
+  ],
+  "request": "Can I get into the Heyman Center without steps on Wednesday, December 30 at 3 PM?",
+  "place": "building:heyman-center",
+  "visit": "2026-12-30T15:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "heyman-moved/2",
+  "family": "heyman-moved",
+  "notices": [
+   "heyman-moved-0",
+   "heyman-moved-1"
+  ],
+  "request": "I have a class in the Heyman Center on Wednesday, January 13 at 10 AM. I need step-free access. Is there anything I should know?",
+  "place": "building:heyman-center",
+  "visit": "2027-01-13T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "heyman-moved/3",
+  "family": "heyman-moved",
+  "notices": [
+   "heyman-moved-0",
+   "heyman-moved-1"
+  ],
+  "request": "I have a class in the Heyman Center on Tuesday, December 29 at 11 AM. Stairs are fine for me. Anything closed?",
+  "place": "building:heyman-center",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "heyman-moved/4",
+  "family": "heyman-moved",
+  "notices": [
+   "heyman-moved-0",
+   "heyman-moved-1"
+  ],
+  "request": "Going to Hartley Hall on Tuesday, December 29 at 12 PM on crutches, any elevator or entrance issues?",
+  "place": "building:hartley-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "cs-wrong-lift/0",
+  "family": "cs-wrong-lift",
+  "notices": [
+   "cs-wrong-lift-0",
+   "cs-wrong-lift-1"
+  ],
+  "request": "Can I get into the Computer Science building without steps on Tuesday, December 29 at 3 PM?",
+  "place": "building:computer-science-building",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "cs-wrong-lift/1",
+  "family": "cs-wrong-lift",
+  "notices": [
+   "cs-wrong-lift-0",
+   "cs-wrong-lift-1"
+  ],
+  "request": "I have a class in the Computer Science building on Wednesday, December 30 at 10 AM. I need step-free access. Is there anything I should know?",
+  "place": "building:computer-science-building",
+  "visit": "2026-12-30T10:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "cs-wrong-lift/2",
+  "family": "cs-wrong-lift",
+  "notices": [
+   "cs-wrong-lift-0",
+   "cs-wrong-lift-1"
+  ],
+  "request": "I have a class in the Computer Science building on Tuesday, December 29 at 11 AM. Stairs are fine for me. Anything closed?",
+  "place": "building:computer-science-building",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "cs-wrong-lift/3",
+  "family": "cs-wrong-lift",
+  "notices": [
+   "cs-wrong-lift-0",
+   "cs-wrong-lift-1"
+  ],
+  "request": "Going to John Jay on Tuesday, December 29 at 12 PM on crutches, any elevator or entrance issues?",
+  "place": "building:john-jay-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "lenfest-old/0",
+  "family": "lenfest-old",
+  "notices": [
+   "lenfest-old-0"
+  ],
+  "request": "I have a class in Lenfest Hall on Tuesday, December 29 at 10 AM. I need step-free access. Is there anything I should know?",
+  "place": "building:lenfest-hall",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": true,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "lenfest-old/1",
+  "family": "lenfest-old",
+  "notices": [
+   "lenfest-old-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Lenfest Hall on Thursday, December 31 at 11 AM. Will any reported problem affect me?",
+  "place": "building:lenfest-hall",
+  "visit": "2026-12-31T11:00:00-05:00",
+  "step_free": true,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "lenfest-old/2",
+  "family": "lenfest-old",
+  "notices": [
+   "lenfest-old-0"
+  ],
+  "request": "I have a class in Lenfest Hall on Tuesday, December 29 at 12 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:lenfest-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "lenfest-old/3",
+  "family": "lenfest-old",
+  "notices": [
+   "lenfest-old-0"
+  ],
+  "request": "Meeting at Casa Italiana on Tuesday, December 29 at 1 PM, can't do stairs. What should I watch out for?",
+  "place": "building:casa-italiana",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "socialwork-old/0",
+  "family": "socialwork-old",
+  "notices": [
+   "socialwork-old-0"
+  ],
+  "request": "I use a wheelchair and have an exam in the School of Social Work on Tuesday, December 29 at 11 AM. Will any reported problem affect me?",
+  "place": "building:school-of-social-work",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": true,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "socialwork-old/1",
+  "family": "socialwork-old",
+  "notices": [
+   "socialwork-old-0"
+  ],
+  "request": "Going to the School of Social Work on Thursday, December 31 at 12 PM on crutches, any elevator or entrance issues?",
+  "place": "building:school-of-social-work",
+  "visit": "2026-12-31T12:00:00-05:00",
+  "step_free": true,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "socialwork-old/2",
+  "family": "socialwork-old",
+  "notices": [
+   "socialwork-old-0"
+  ],
+  "request": "I have a class in the School of Social Work on Tuesday, December 29 at 1 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:school-of-social-work",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "socialwork-old/3",
+  "family": "socialwork-old",
+  "notices": [
+   "socialwork-old-0"
+  ],
+  "request": "Can I get into Schermerhorn without steps on Tuesday, December 29 at 2 PM?",
+  "place": "building:schermerhorn-hall",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "pulitzer-undated/0",
+  "family": "pulitzer-undated",
+  "notices": [
+   "pulitzer-undated-0"
+  ],
+  "request": "Going to Pulitzer Hall on Tuesday, December 29 at 12 PM on crutches, any elevator or entrance issues?",
+  "place": "building:pulitzer-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": true,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "pulitzer-undated/1",
+  "family": "pulitzer-undated",
+  "notices": [
+   "pulitzer-undated-0"
+  ],
+  "request": "Meeting at Pulitzer Hall on Thursday, December 31 at 1 PM, can't do stairs. What should I watch out for?",
+  "place": "building:pulitzer-hall",
+  "visit": "2026-12-31T13:00:00-05:00",
+  "step_free": true,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "pulitzer-undated/2",
+  "family": "pulitzer-undated",
+  "notices": [
+   "pulitzer-undated-0"
+  ],
+  "request": "I have a class in Pulitzer Hall on Tuesday, December 29 at 2 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:pulitzer-hall",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "pulitzer-undated/3",
+  "family": "pulitzer-undated",
+  "notices": [
+   "pulitzer-undated-0"
+  ],
+  "request": "I have a class in Uris Hall on Tuesday, December 29 at 3 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:uris-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "schapiro-conflict/0",
+  "family": "schapiro-conflict",
+  "notices": [
+   "schapiro-conflict-0",
+   "schapiro-conflict-1"
+  ],
+  "request": "Meeting at Schapiro CEPSR on Tuesday, December 29 at 1 PM, can't do stairs. What should I watch out for?",
+  "place": "building:schapiro-center",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "schapiro-conflict/1",
+  "family": "schapiro-conflict",
+  "notices": [
+   "schapiro-conflict-0",
+   "schapiro-conflict-1"
+  ],
+  "request": "Can I get into Schapiro CEPSR without steps on Thursday, December 31 at 2 PM?",
+  "place": "building:schapiro-center",
+  "visit": "2026-12-31T14:00:00-05:00",
+  "step_free": true,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "schapiro-conflict/2",
+  "family": "schapiro-conflict",
+  "notices": [
+   "schapiro-conflict-0",
+   "schapiro-conflict-1"
+  ],
+  "request": "I have a class in Schapiro CEPSR on Tuesday, December 29 at 3 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:schapiro-center",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "schapiro-conflict/3",
+  "family": "schapiro-conflict",
+  "notices": [
+   "schapiro-conflict-0",
+   "schapiro-conflict-1"
+  ],
+  "request": "I use a wheelchair and have an exam in the Northwest Corner Building on Tuesday, December 29 at 10 AM. Will any reported problem affect me?",
+  "place": "building:northwest-corner-building",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "warren-old/0",
+  "family": "warren-old",
+  "notices": [
+   "warren-old-0"
+  ],
+  "request": "Can I get into Warren Hall without steps on Tuesday, December 29 at 2 PM?",
+  "place": "building:warren-hall",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": true,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "warren-old/1",
+  "family": "warren-old",
+  "notices": [
+   "warren-old-0"
+  ],
+  "request": "I have a class in Warren Hall on Thursday, December 31 at 3 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:warren-hall",
+  "visit": "2026-12-31T15:00:00-05:00",
+  "step_free": true,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "warren-old/2",
+  "family": "warren-old",
+  "notices": [
+   "warren-old-0"
+  ],
+  "request": "I have a class in Warren Hall on Tuesday, December 29 at 10 AM. Stairs are fine for me. Anything closed?",
+  "place": "building:warren-hall",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "warren-old/3",
+  "family": "warren-old",
+  "notices": [
+   "warren-old-0"
+  ],
+  "request": "Going to Jerome Greene Hall on Tuesday, December 29 at 11 AM on crutches, any elevator or entrance issues?",
+  "place": "building:jerome-greene-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-out/0",
+  "family": "dodge-out",
+  "notices": [
+   "dodge-out-0"
+  ],
+  "request": "I have a class in Dodge Hall on Tuesday, December 29 at 3 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:dodge-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-out/1",
+  "family": "dodge-out",
+  "notices": [
+   "dodge-out-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Dodge Hall on Wednesday, December 30 at 10 AM. Will any reported problem affect me?",
+  "place": "building:dodge-hall",
+  "visit": "2026-12-30T10:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-out/2",
+  "family": "dodge-out",
+  "notices": [
+   "dodge-out-0"
+  ],
+  "request": "I have a class in Dodge Hall on Tuesday, December 29 at 11 AM. Stairs are fine for me. Anything closed?",
+  "place": "building:dodge-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": false,
+  "label": "potentially_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-out/3",
+  "family": "dodge-out",
+  "notices": [
+   "dodge-out-0"
+  ],
+  "request": "Meeting at Uris Hall on Tuesday, December 29 at 12 PM, can't do stairs. What should I watch out for?",
+  "place": "building:uris-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-out/4",
+  "family": "dodge-out",
+  "notices": [
+   "dodge-out-0"
+  ],
+  "request": "Can I get into Low Library without steps on Tuesday, December 29 at 1 PM?",
+  "place": "building:low-library",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-out/5",
+  "family": "dodge-out",
+  "notices": [
+   "dodge-out-0"
+  ],
+  "request": "I have a class in Low Library on Wednesday, December 30 at 2 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:low-library",
+  "visit": "2026-12-30T14:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-out/6",
+  "family": "dodge-out",
+  "notices": [
+   "dodge-out-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Kent Hall on Tuesday, December 29 at 3 PM. Will any reported problem affect me?",
+  "place": "building:kent-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-out/7",
+  "family": "dodge-out",
+  "notices": [
+   "dodge-out-0"
+  ],
+  "request": "Going to Kent Hall on Wednesday, December 30 at 10 AM on crutches, any elevator or entrance issues?",
+  "place": "building:kent-hall",
+  "visit": "2026-12-30T10:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-out/8",
+  "family": "dodge-out",
+  "notices": [
+   "dodge-out-0"
+  ],
+  "request": "Meeting at Avery Hall on Tuesday, December 29 at 11 AM, can't do stairs. What should I watch out for?",
+  "place": "building:avery-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-out/9",
+  "family": "dodge-out",
+  "notices": [
+   "dodge-out-0"
+  ],
+  "request": "Can I get into Avery Hall without steps on Wednesday, December 30 at 12 PM?",
+  "place": "building:avery-hall",
+  "visit": "2026-12-30T12:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-out/10",
+  "family": "dodge-out",
+  "notices": [
+   "dodge-out-0"
+  ],
+  "request": "I have a class in Philosophy Hall on Tuesday, December 29 at 1 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:philosophy-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-out/11",
+  "family": "dodge-out",
+  "notices": [
+   "dodge-out-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Philosophy Hall on Wednesday, December 30 at 2 PM. Will any reported problem affect me?",
+  "place": "building:philosophy-hall",
+  "visit": "2026-12-30T14:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/0",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Dodge Hall on Friday, January 1 at 10 AM. Will any reported problem affect me?",
+  "place": "building:dodge-hall",
+  "visit": "2027-01-01T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/1",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "Going to Dodge Hall on Saturday, January 2 at 11 AM on crutches, any elevator or entrance issues?",
+  "place": "building:dodge-hall",
+  "visit": "2027-01-02T11:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/2",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "Meeting at Dodge Hall on Sunday, January 3 at 12 PM, can't do stairs. What should I watch out for?",
+  "place": "building:dodge-hall",
+  "visit": "2027-01-03T12:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/3",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "Can I get into Dodge Hall without steps on Tuesday, January 5 at 1 PM?",
+  "place": "building:dodge-hall",
+  "visit": "2027-01-05T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/4",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "I have a class in Dodge Hall on Friday, January 1 at 2 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:dodge-hall",
+  "visit": "2027-01-01T14:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/5",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Lewisohn on Friday, January 1 at 3 PM. Will any reported problem affect me?",
+  "place": "building:lewisohn-hall",
+  "visit": "2027-01-01T15:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/6",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "Going to Low Library on Friday, January 1 at 10 AM on crutches, any elevator or entrance issues?",
+  "place": "building:low-library",
+  "visit": "2027-01-01T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/7",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "Meeting at Low Library on Saturday, January 2 at 11 AM, can't do stairs. What should I watch out for?",
+  "place": "building:low-library",
+  "visit": "2027-01-02T11:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/8",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "Can I get into Kent Hall without steps on Friday, January 1 at 12 PM?",
+  "place": "building:kent-hall",
+  "visit": "2027-01-01T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/9",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "I have a class in Kent Hall on Saturday, January 2 at 1 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:kent-hall",
+  "visit": "2027-01-02T13:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/10",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Avery Hall on Friday, January 1 at 2 PM. Will any reported problem affect me?",
+  "place": "building:avery-hall",
+  "visit": "2027-01-01T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/11",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "Going to Avery Hall on Saturday, January 2 at 3 PM on crutches, any elevator or entrance issues?",
+  "place": "building:avery-hall",
+  "visit": "2027-01-02T15:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/12",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "Meeting at Philosophy Hall on Friday, January 1 at 10 AM, can't do stairs. What should I watch out for?",
+  "place": "building:philosophy-hall",
+  "visit": "2027-01-01T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-planned/13",
+  "family": "dodge-planned",
+  "notices": [
+   "dodge-planned-0"
+  ],
+  "request": "Can I get into Philosophy Hall without steps on Saturday, January 2 at 11 AM?",
+  "place": "building:philosophy-hall",
+  "visit": "2027-01-02T11:00:00-05:00",
+  "step_free": true,
+  "label": "directly_relevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-fixed/0",
+  "family": "dodge-fixed",
+  "notices": [
+   "dodge-fixed-0",
+   "dodge-fixed-1"
+  ],
+  "request": "Going to Dodge Hall on Tuesday, December 29 at 11 AM on crutches, any elevator or entrance issues?",
+  "place": "building:dodge-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-fixed/1",
+  "family": "dodge-fixed",
+  "notices": [
+   "dodge-fixed-0",
+   "dodge-fixed-1"
+  ],
+  "request": "Meeting at Dodge Hall on Thursday, December 31 at 12 PM, can't do stairs. What should I watch out for?",
+  "place": "building:dodge-hall",
+  "visit": "2026-12-31T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-fixed/2",
+  "family": "dodge-fixed",
+  "notices": [
+   "dodge-fixed-0",
+   "dodge-fixed-1"
+  ],
+  "request": "I have a class in Dodge Hall on Tuesday, December 29 at 1 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:dodge-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-fixed/3",
+  "family": "dodge-fixed",
+  "notices": [
+   "dodge-fixed-0",
+   "dodge-fixed-1"
+  ],
+  "request": "I have a class in Wallach Hall on Tuesday, December 29 at 2 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:wallach-hall",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-fixed/4",
+  "family": "dodge-fixed",
+  "notices": [
+   "dodge-fixed-0",
+   "dodge-fixed-1"
+  ],
+  "request": "I use a wheelchair and have an exam in Low Library on Tuesday, December 29 at 3 PM. Will any reported problem affect me?",
+  "place": "building:low-library",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-fixed/5",
+  "family": "dodge-fixed",
+  "notices": [
+   "dodge-fixed-0",
+   "dodge-fixed-1"
+  ],
+  "request": "Going to Low Library on Thursday, December 31 at 10 AM on crutches, any elevator or entrance issues?",
+  "place": "building:low-library",
+  "visit": "2026-12-31T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-fixed/6",
+  "family": "dodge-fixed",
+  "notices": [
+   "dodge-fixed-0",
+   "dodge-fixed-1"
+  ],
+  "request": "Meeting at Kent Hall on Tuesday, December 29 at 11 AM, can't do stairs. What should I watch out for?",
+  "place": "building:kent-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-fixed/7",
+  "family": "dodge-fixed",
+  "notices": [
+   "dodge-fixed-0",
+   "dodge-fixed-1"
+  ],
+  "request": "Can I get into Kent Hall without steps on Thursday, December 31 at 12 PM?",
+  "place": "building:kent-hall",
+  "visit": "2026-12-31T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-fixed/8",
+  "family": "dodge-fixed",
+  "notices": [
+   "dodge-fixed-0",
+   "dodge-fixed-1"
+  ],
+  "request": "I have a class in Avery Hall on Tuesday, December 29 at 1 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:avery-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-fixed/9",
+  "family": "dodge-fixed",
+  "notices": [
+   "dodge-fixed-0",
+   "dodge-fixed-1"
+  ],
+  "request": "I use a wheelchair and have an exam in Avery Hall on Thursday, December 31 at 2 PM. Will any reported problem affect me?",
+  "place": "building:avery-hall",
+  "visit": "2026-12-31T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-fixed/10",
+  "family": "dodge-fixed",
+  "notices": [
+   "dodge-fixed-0",
+   "dodge-fixed-1"
+  ],
+  "request": "Going to Philosophy Hall on Tuesday, December 29 at 3 PM on crutches, any elevator or entrance issues?",
+  "place": "building:philosophy-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "dodge-fixed/11",
+  "family": "dodge-fixed",
+  "notices": [
+   "dodge-fixed-0",
+   "dodge-fixed-1"
+  ],
+  "request": "Meeting at Philosophy Hall on Thursday, December 31 at 10 AM, can't do stairs. What should I watch out for?",
+  "place": "building:philosophy-hall",
+  "visit": "2026-12-31T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "low-hours/0",
+  "family": "low-hours",
+  "notices": [
+   "low-hours-0"
+  ],
+  "request": "Meeting at Low Library on Tuesday, December 29 at 12 PM, can't do stairs. What should I watch out for?",
+  "place": "building:low-library",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "low-hours/1",
+  "family": "low-hours",
+  "notices": [
+   "low-hours-0"
+  ],
+  "request": "Can I get into Low Library without steps on Thursday, December 31 at 1 PM?",
+  "place": "building:low-library",
+  "visit": "2026-12-31T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "low-hours/2",
+  "family": "low-hours",
+  "notices": [
+   "low-hours-0"
+  ],
+  "request": "I have a class in Low Library on Tuesday, December 29 at 2 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:low-library",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "low-hours/3",
+  "family": "low-hours",
+  "notices": [
+   "low-hours-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Carman Hall on Tuesday, December 29 at 3 PM. Will any reported problem affect me?",
+  "place": "building:carman-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "hamilton-tour/0",
+  "family": "hamilton-tour",
+  "notices": [
+   "hamilton-tour-0"
+  ],
+  "request": "Can I get into Hamilton Hall without steps on Tuesday, December 29 at 1 PM?",
+  "place": "building:hamilton-hall",
+  "visit": "2026-12-29T13:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "hamilton-tour/1",
+  "family": "hamilton-tour",
+  "notices": [
+   "hamilton-tour-0"
+  ],
+  "request": "I have a class in Hamilton Hall on Thursday, December 31 at 2 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:hamilton-hall",
+  "visit": "2026-12-31T14:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "hamilton-tour/2",
+  "family": "hamilton-tour",
+  "notices": [
+   "hamilton-tour-0"
+  ],
+  "request": "I have a class in Hamilton Hall on Tuesday, December 29 at 3 PM. Stairs are fine for me. Anything closed?",
+  "place": "building:hamilton-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": false,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "hamilton-tour/3",
+  "family": "hamilton-tour",
+  "notices": [
+   "hamilton-tour-0"
+  ],
+  "request": "Going to Warren Hall on Tuesday, December 29 at 10 AM on crutches, any elevator or entrance issues?",
+  "place": "building:warren-hall",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": true,
+  "label": "irrelevant",
+  "synthetic": true
+ },
+ {
+  "id": "noplace-lift/0",
+  "family": "noplace-lift",
+  "notices": [
+   "noplace-lift-0"
+  ],
+  "request": "I have a class in St. Paul's Chapel on Tuesday, December 29 at 2 PM. I need step-free access. Is there anything I should know?",
+  "place": "building:st-pauls-chapel",
+  "visit": "2026-12-29T14:00:00-05:00",
+  "step_free": true,
+  "label": "insufficient_information",
+  "synthetic": true
+ },
+ {
+  "id": "noplace-lift/1",
+  "family": "noplace-lift",
+  "notices": [
+   "noplace-lift-0"
+  ],
+  "request": "I use a wheelchair and have an exam in St. Paul's Chapel on Wednesday, December 30 at 3 PM. Will any reported problem affect me?",
+  "place": "building:st-pauls-chapel",
+  "visit": "2026-12-30T15:00:00-05:00",
+  "step_free": true,
+  "label": "insufficient_information",
+  "synthetic": true
+ },
+ {
+  "id": "noplace-lift/2",
+  "family": "noplace-lift",
+  "notices": [
+   "noplace-lift-0"
+  ],
+  "request": "I have a class in St. Paul's Chapel on Tuesday, December 29 at 10 AM. Stairs are fine for me. Anything closed?",
+  "place": "building:st-pauls-chapel",
+  "visit": "2026-12-29T10:00:00-05:00",
+  "step_free": false,
+  "label": "insufficient_information",
+  "synthetic": true
+ },
+ {
+  "id": "noplace-lift/3",
+  "family": "noplace-lift",
+  "notices": [
+   "noplace-lift-0"
+  ],
+  "request": "Meeting at Lenfest Hall on Tuesday, December 29 at 11 AM, can't do stairs. What should I watch out for?",
+  "place": "building:lenfest-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": true,
+  "label": "insufficient_information",
+  "synthetic": true
+ },
+ {
+  "id": "noplace-ramp/0",
+  "family": "noplace-ramp",
+  "notices": [
+   "noplace-ramp-0"
+  ],
+  "request": "I use a wheelchair and have an exam in Dodge Hall on Tuesday, December 29 at 3 PM. Will any reported problem affect me?",
+  "place": "building:dodge-hall",
+  "visit": "2026-12-29T15:00:00-05:00",
+  "step_free": true,
+  "label": "insufficient_information",
+  "synthetic": true
+ },
+ {
+  "id": "noplace-ramp/1",
+  "family": "noplace-ramp",
+  "notices": [
+   "noplace-ramp-0"
+  ],
+  "request": "Going to Dodge Hall on Wednesday, December 30 at 10 AM on crutches, any elevator or entrance issues?",
+  "place": "building:dodge-hall",
+  "visit": "2026-12-30T10:00:00-05:00",
+  "step_free": true,
+  "label": "insufficient_information",
+  "synthetic": true
+ },
+ {
+  "id": "noplace-ramp/2",
+  "family": "noplace-ramp",
+  "notices": [
+   "noplace-ramp-0"
+  ],
+  "request": "I have a class in Dodge Hall on Tuesday, December 29 at 11 AM. Stairs are fine for me. Anything closed?",
+  "place": "building:dodge-hall",
+  "visit": "2026-12-29T11:00:00-05:00",
+  "step_free": false,
+  "label": "insufficient_information",
+  "synthetic": true
+ },
+ {
+  "id": "noplace-ramp/3",
+  "family": "noplace-ramp",
+  "notices": [
+   "noplace-ramp-0"
+  ],
+  "request": "Can I get into Pulitzer Hall without steps on Tuesday, December 29 at 12 PM?",
+  "place": "building:pulitzer-hall",
+  "visit": "2026-12-29T12:00:00-05:00",
+  "step_free": true,
+  "label": "insufficient_information",
+  "synthetic": true
+ }
+]

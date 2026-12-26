@@ -1,0 +1,34 @@
+{
+ "clean_claims": 190,
+ "clean_withheld": 0,
+ "corruptions": {
+  "citation removed": {
+   "n": 190,
+   "caught": 1.0
+  },
+  "citation invented": {
+   "n": 190,
+   "caught": 1.0
+  },
+  "building swapped": {
+   "n": 95,
+   "caught": 1.0
+  },
+  "overclaim added": {
+   "n": 190,
+   "caught": 1.0
+  },
+  "wrong source cited": {
+   "n": 190,
+   "caught": 0.821
+  },
+  "distance changed": {
+   "n": 33,
+   "caught": 1.0
+  },
+  "date changed": {
+   "n": 27,
+   "caught": 0.963
+  }
+ }
+}

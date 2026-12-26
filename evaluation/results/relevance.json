@@ -1,0 +1,448 @@
+{
+ "n": 211,
+ "families": 42,
+ "protocol": "GroupKFold(5) by family",
+ "systems": {
+  "Majority class": {
+   "n": 211,
+   "accuracy": 0.512,
+   "macro_f1": 0.169,
+   "missed_disruptions": 1.0,
+   "irrelevant_alerts": 0.0,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 63,
+     "f1": 0.0
+    },
+    "potentially_relevant": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 32,
+     "f1": 0.0
+    },
+    "irrelevant": {
+     "precision": 0.512,
+     "recall": 1.0,
+     "support": 108,
+     "f1": 0.677
+    },
+    "insufficient_information": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 8,
+     "f1": 0.0
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 63,
+     "insufficient_information": 0
+    },
+    "potentially_relevant": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 32,
+     "insufficient_information": 0
+    },
+    "irrelevant": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 108,
+     "insufficient_information": 0
+    },
+    "insufficient_information": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 8,
+     "insufficient_information": 0
+    }
+   },
+   "accuracy_95ci": [
+    0.415,
+    0.619
+   ]
+  },
+  "Keyword match": {
+   "n": 211,
+   "accuracy": 0.46,
+   "macro_f1": 0.254,
+   "missed_disruptions": 0.263,
+   "irrelevant_alerts": 0.5,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.344,
+     "recall": 0.683,
+     "support": 63,
+     "f1": 0.457
+    },
+    "potentially_relevant": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 32,
+     "f1": 0.0
+    },
+    "irrelevant": {
+     "precision": 0.628,
+     "recall": 0.5,
+     "support": 108,
+     "f1": 0.557
+    },
+    "insufficient_information": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 8,
+     "f1": 0.0
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 43,
+     "potentially_relevant": 0,
+     "irrelevant": 20,
+     "insufficient_information": 0
+    },
+    "potentially_relevant": {
+     "directly_relevant": 27,
+     "potentially_relevant": 0,
+     "irrelevant": 5,
+     "insufficient_information": 0
+    },
+    "irrelevant": {
+     "directly_relevant": 54,
+     "potentially_relevant": 0,
+     "irrelevant": 54,
+     "insufficient_information": 0
+    },
+    "insufficient_information": {
+     "directly_relevant": 1,
+     "potentially_relevant": 0,
+     "irrelevant": 7,
+     "insufficient_information": 0
+    }
+   },
+   "accuracy_95ci": [
+    0.388,
+    0.539
+   ]
+  },
+  "TF-IDF + logistic regression": {
+   "n": 211,
+   "accuracy": 0.493,
+   "macro_f1": 0.383,
+   "missed_disruptions": 0.421,
+   "irrelevant_alerts": 0.509,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.397,
+     "recall": 0.46,
+     "support": 63,
+     "f1": 0.426
+    },
+    "potentially_relevant": {
+     "precision": 0.5,
+     "recall": 0.688,
+     "support": 32,
+     "f1": 0.579
+    },
+    "irrelevant": {
+     "precision": 0.564,
+     "recall": 0.491,
+     "support": 108,
+     "f1": 0.525
+    },
+    "insufficient_information": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 8,
+     "f1": 0.0
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 29,
+     "potentially_relevant": 2,
+     "irrelevant": 32,
+     "insufficient_information": 0
+    },
+    "potentially_relevant": {
+     "directly_relevant": 2,
+     "potentially_relevant": 22,
+     "irrelevant": 8,
+     "insufficient_information": 0
+    },
+    "irrelevant": {
+     "directly_relevant": 38,
+     "potentially_relevant": 17,
+     "irrelevant": 53,
+     "insufficient_information": 0
+    },
+    "insufficient_information": {
+     "directly_relevant": 4,
+     "potentially_relevant": 3,
+     "irrelevant": 1,
+     "insufficient_information": 0
+    }
+   },
+   "accuracy_95ci": [
+    0.415,
+    0.566
+   ]
+  },
+  "Embedding similarity + logistic regression": {
+   "n": 211,
+   "accuracy": 0.156,
+   "macro_f1": 0.154,
+   "missed_disruptions": 0.074,
+   "irrelevant_alerts": 0.417,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.133,
+     "recall": 0.063,
+     "support": 63,
+     "f1": 0.086
+    },
+    "potentially_relevant": {
+     "precision": 0.215,
+     "recall": 0.531,
+     "support": 32,
+     "f1": 0.306
+    },
+    "irrelevant": {
+     "precision": 0.417,
+     "recall": 0.046,
+     "support": 108,
+     "f1": 0.083
+    },
+    "insufficient_information": {
+     "precision": 0.078,
+     "recall": 0.875,
+     "support": 8,
+     "f1": 0.143
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 4,
+     "potentially_relevant": 34,
+     "irrelevant": 4,
+     "insufficient_information": 21
+    },
+    "potentially_relevant": {
+     "directly_relevant": 8,
+     "potentially_relevant": 17,
+     "irrelevant": 3,
+     "insufficient_information": 4
+    },
+    "irrelevant": {
+     "directly_relevant": 18,
+     "potentially_relevant": 27,
+     "irrelevant": 5,
+     "insufficient_information": 58
+    },
+    "insufficient_information": {
+     "directly_relevant": 0,
+     "potentially_relevant": 1,
+     "irrelevant": 0,
+     "insufficient_information": 7
+    }
+   },
+   "accuracy_95ci": [
+    0.098,
+    0.232
+   ]
+  },
+  "Embedding interaction + logistic regression": {
+   "n": 211,
+   "accuracy": 0.464,
+   "macro_f1": 0.373,
+   "missed_disruptions": 0.316,
+   "irrelevant_alerts": 0.583,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.375,
+     "recall": 0.524,
+     "support": 63,
+     "f1": 0.437
+    },
+    "potentially_relevant": {
+     "precision": 0.524,
+     "recall": 0.688,
+     "support": 32,
+     "f1": 0.595
+    },
+    "irrelevant": {
+     "precision": 0.544,
+     "recall": 0.398,
+     "support": 108,
+     "f1": 0.46
+    },
+    "insufficient_information": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 8,
+     "f1": 0.0
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 33,
+     "potentially_relevant": 1,
+     "irrelevant": 29,
+     "insufficient_information": 0
+    },
+    "potentially_relevant": {
+     "directly_relevant": 9,
+     "potentially_relevant": 22,
+     "irrelevant": 1,
+     "insufficient_information": 0
+    },
+    "irrelevant": {
+     "directly_relevant": 46,
+     "potentially_relevant": 17,
+     "irrelevant": 43,
+     "insufficient_information": 2
+    },
+    "insufficient_information": {
+     "directly_relevant": 0,
+     "potentially_relevant": 2,
+     "irrelevant": 6,
+     "insufficient_information": 0
+    }
+   },
+   "accuracy_95ci": [
+    0.375,
+    0.553
+   ]
+  },
+  "Extracted features + logistic regression": {
+   "n": 211,
+   "accuracy": 0.758,
+   "macro_f1": 0.806,
+   "missed_disruptions": 0.105,
+   "irrelevant_alerts": 0.324,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.659,
+     "recall": 0.857,
+     "support": 63,
+     "f1": 0.745
+    },
+    "potentially_relevant": {
+     "precision": 0.658,
+     "recall": 0.781,
+     "support": 32,
+     "f1": 0.714
+    },
+    "irrelevant": {
+     "precision": 0.88,
+     "recall": 0.676,
+     "support": 108,
+     "f1": 0.764
+    },
+    "insufficient_information": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "support": 8,
+     "f1": 1.0
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 54,
+     "potentially_relevant": 1,
+     "irrelevant": 8,
+     "insufficient_information": 0
+    },
+    "potentially_relevant": {
+     "directly_relevant": 5,
+     "potentially_relevant": 25,
+     "irrelevant": 2,
+     "insufficient_information": 0
+    },
+    "irrelevant": {
+     "directly_relevant": 23,
+     "potentially_relevant": 12,
+     "irrelevant": 73,
+     "insufficient_information": 0
+    },
+    "insufficient_information": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 0,
+     "insufficient_information": 8
+    }
+   },
+   "accuracy_95ci": [
+    0.685,
+    0.823
+   ]
+  },
+  "Extracted features + gradient boosting": {
+   "n": 211,
+   "accuracy": 0.858,
+   "macro_f1": 0.883,
+   "missed_disruptions": 0.158,
+   "irrelevant_alerts": 0.111,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.823,
+     "recall": 0.81,
+     "support": 63,
+     "f1": 0.816
+    },
+    "potentially_relevant": {
+     "precision": 0.867,
+     "recall": 0.812,
+     "support": 32,
+     "f1": 0.839
+    },
+    "irrelevant": {
+     "precision": 0.865,
+     "recall": 0.889,
+     "support": 108,
+     "f1": 0.877
+    },
+    "insufficient_information": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "support": 8,
+     "f1": 1.0
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 51,
+     "potentially_relevant": 1,
+     "irrelevant": 11,
+     "insufficient_information": 0
+    },
+    "potentially_relevant": {
+     "directly_relevant": 2,
+     "potentially_relevant": 26,
+     "irrelevant": 4,
+     "insufficient_information": 0
+    },
+    "irrelevant": {
+     "directly_relevant": 9,
+     "potentially_relevant": 3,
+     "irrelevant": 96,
+     "insufficient_information": 0
+    },
+    "insufficient_information": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 0,
+     "insufficient_information": 8
+    }
+   },
+   "accuracy_95ci": [
+    0.784,
+    0.925
+   ]
+  }
+ }
+}

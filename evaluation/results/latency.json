@@ -1,0 +1,40 @@
+{
+ "requests": 62,
+ "systems": {
+  "no caching: index, embeddings and graph rebuilt per request": {
+   "mean_ms": 50.06,
+   "p50_ms": 48.79,
+   "p95_ms": 57.3,
+   "tool_calls_per_task": 7.79,
+   "identical_answers": 1.0
+  },
+  "cached per snapshot (production)": {
+   "mean_ms": 5.46,
+   "p50_ms": 4.73,
+   "p95_ms": 12.95,
+   "tool_calls_per_task": 7.79,
+   "identical_answers": 1.0
+  },
+  "20 ms simulated I/O per tool, sequential": {
+   "mean_ms": 166.71,
+   "p50_ms": 169.73,
+   "p95_ms": 206.45,
+   "tool_calls_per_task": 7.79,
+   "identical_answers": 1.0
+  },
+  "20 ms simulated I/O per tool, parallel": {
+   "mean_ms": 124.89,
+   "p50_ms": 125.77,
+   "p95_ms": 142.06,
+   "tool_calls_per_task": 7.79,
+   "identical_answers": 1.0
+  },
+  "every tool called": {
+   "mean_ms": 170.98,
+   "p50_ms": 128.76,
+   "p95_ms": 283.86,
+   "tool_calls_per_task": 12.6,
+   "identical_answers": 0.032
+  }
+ }
+}
