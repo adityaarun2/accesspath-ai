@@ -28,7 +28,7 @@ from .notice_parser import parse_notice, split_notices
 from .places import all_places, campus, place_name, reference
 from .relevance import assess, closes_link
 from .retrieval import Hit, Index
-from .routing import GATES, dependents, route
+from .routing import GATES, dependents, feet, route
 from .snapshot import Snapshot
 from .temporal import resolve
 
@@ -204,7 +204,7 @@ async def find_alternative_access(s: State) -> Fact:
     for b, (usual, now) in s.facts.get("route", {}).items():
         if usual.found and now.found and (usual.uses != now.uses or usual.origin != now.origin):
             out.append(Claim(text=f"Our map has another step-free path to {place_name(b)}, about "
-                             f"{now.distance_m} metres from {now.origin}.", evidence=now.evidence))  # fmt: skip
+                             f"{feet(now.distance_m or 0)} feet from {now.origin}.", evidence=now.evidence))  # fmt: skip
     return out, f"Found {_count(len(out), 'documented alternative')}"
 
 

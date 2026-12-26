@@ -17,6 +17,7 @@ from .models import (
     Phase,  # fmt: skip
 )
 from .places import place_name
+from .routing import feet
 from .tools import State, station_doc_id
 
 
@@ -109,7 +110,8 @@ def compose(s: State) -> Answer:
     a.headline, a.status = _headline(s, direct, maybe, alternatives, failed)
     a.happening = [describe_state(x, s) for x in [*direct, *maybe, *other][:6]]
     a.effect = _effect(s, direct, maybe)
-    a.options = [*alternatives, *_access(s), *_transit(s), *_help(s)]
+    a.access = [*_access(s), *_transit(s)]
+    a.options = [*alternatives, *_help(s)]
     routes = s.facts.get("route", {})
     if len(routes) == 1:
         a.route = next(iter(routes.values()))[1]
@@ -203,7 +205,7 @@ def _access(s: State) -> list[Claim]:
             via = ", using the Dodge elevator" if now.uses else ""
             door = ("That entrance is marked wheelchair accessible." if now.entrance_confirmed
                     else "The map doesn't say whether the door itself has a step.")  # fmt: skip
-            out.append(fact(f"OpenStreetMap shows a step-free path of about {now.distance_m} metres from {now.origin} "
+            out.append(fact(f"OpenStreetMap shows a step-free path of about {feet(now.distance_m or 0)} feet from {now.origin} "
                             f"to {now.entrance} of {place_name(b)}{via}. {door}", *now.evidence))  # fmt: skip
         elif now and s.request.prefs.step_free and not now.found:
             out.append(limit(f"We have no step-free path mapped to {place_name(b)}. One may exist that isn't on our map.",
@@ -245,9 +247,7 @@ def _help(s: State) -> list[Claim]:
 def _checklist(s: State, a: Answer) -> dict[str, list[Claim]]:
     b = s.buildings[0]
     n = s.request.attendance
-    entrances = [
-        c for c in a.options if c.kind == "fact" and ("access map says" in c.text or "OpenStreetMap" in c.text)
-    ]
+    entrances = [c for c in a.access if c.kind == "fact" and ("access map says" in c.text or "OpenStreetMap" in c.text)]
     missing = [limit("Accessible restrooms, seating and hearing support are not in our sources.")]
     if not s.facts["building"][b]["documents"]:
         missing.insert(0, limit(f"We have no official statement about which entrance of {place_name(b)} is step-free."))
@@ -257,7 +257,7 @@ def _checklist(s: State, a: Answer) -> dict[str, list[Claim]]:
     return {
         "What is documented": entrances or [limit("Nothing we can cite.")],
         "Current disruptions": a.happening or [limit("None reported in the sources we can read.")],
-        "Possible concerns": [*concerns, *[c for c in a.options if "by subway" in c.text]],
+        "Possible concerns": [*concerns, *[c for c in a.access if "by subway" in c.text]],
         "Not known": missing,
         "Ask the venue": [
             advice("Which entrance is step-free, and will it be unlocked for the whole event?"),

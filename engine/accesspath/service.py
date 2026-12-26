@@ -97,3 +97,7 @@ async def browser_call(method: str, payload: str) -> str:
     else:
         raise ValueError(f"unknown method {method}")
     return json.dumps(result)
+
+
+def browser_feeds() -> str:
+    return json.dumps(Service.feeds())

@@ -174,6 +174,7 @@ class Answer(BaseModel):
     headline: str
     happening: list[Claim] = Field(default_factory=list)
     effect: list[Claim] = Field(default_factory=list)
+    access: list[Claim] = Field(default_factory=list)
     options: list[Claim] = Field(default_factory=list)
     checklist: dict[str, list[Claim]] | None = None
     clarification: str | None = None
@@ -189,4 +190,4 @@ class Answer(BaseModel):
 
     def claims(self) -> list[Claim]:
         extra = [c for group in (self.checklist or {}).values() for c in group]
-        return [*self.happening, *self.effect, *self.options, *extra]
+        return [*self.happening, *self.effect, *self.options, *self.access, *extra]

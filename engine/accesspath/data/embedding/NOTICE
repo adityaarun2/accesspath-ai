@@ -1,0 +1,2 @@
+embeddings.npy and vocab.txt come from minishlab/potion-base-2M (https://huggingface.co/minishlab/potion-base-2M),
+MIT licence, Copyright (c) Thomas van Dongen and Stephan Tulkens. Converted to 16-bit floats.

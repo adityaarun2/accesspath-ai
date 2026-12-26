@@ -12,6 +12,7 @@ from .clock import local, say, say_day, say_time
 from .models import AccessStatus, Answer, Claim, Impact, Notice, Phase
 from .places import all_places, find_places, normalise, place_name
 from .relevance import closes_link
+from .routing import feet
 
 OVERCLAIM = re.compile(
     r"\b(guarantee\w*|definitely|certainly|fully accessible|completely accessible|100%|"
@@ -68,7 +69,7 @@ def verify(answer: Answer, library: dict[str, Notice], fresh: bool) -> Answer:
     if req and req.window:
         context += f" {say(req.window.start)} {say(req.window.end)}"
     if answer.route:
-        context += f" {answer.route.distance_m} {answer.route.origin}"
+        context += f" {feet(answer.route.distance_m or 0)} {answer.route.origin}"
     phase = {e: d.phase for d in answer.disruptions for e in d.evidence}
 
     def keep(claims: list[Claim]) -> list[Claim]:
@@ -89,6 +90,7 @@ def verify(answer: Answer, library: dict[str, Notice], fresh: bool) -> Answer:
 
     answer.happening = keep(answer.happening)
     answer.effect = keep(answer.effect)
+    answer.access = keep(answer.access)
     answer.options = keep(answer.options)
     if answer.checklist:
         answer.checklist = {k: keep(v) for k, v in answer.checklist.items()}
@@ -105,6 +107,6 @@ def verify(answer: Answer, library: dict[str, Notice], fresh: bool) -> Answer:
     weak = [d for d in answer.disruptions if d.impact in {Impact.DIRECT, Impact.POTENTIAL}]
     if answer.status is AccessStatus.DOCUMENTED and (weak or not fresh or answer.withheld):
         answer.status = AccessStatus.VERIFY
-    cited = {e for c in answer.claims() for e in c.evidence}
-    answer.sources = [library[i] for i in library if i in cited]
+    order = [e for c in answer.claims() for e in c.evidence]
+    answer.sources = [library[i] for i in dict.fromkeys(order) if i in library]
     return answer

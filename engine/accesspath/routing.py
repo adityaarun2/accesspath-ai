@@ -35,13 +35,12 @@ class Link:
     label: str
     evidence: str
     low: tuple[float, float]
-    high: tuple[float, float]
     metres: float
 
 
 DOCUMENTED_LINKS = [
     Link("dodge-elevator", "the Dodge elevator on College Walk", "cu-map-dodge-elevator",
-         (40.80781, -73.96318), (40.80805, -73.96300), 30.0),
+         (40.80781, -73.96318), 30.0),
 ]  # fmt: skip
 
 
@@ -76,7 +75,7 @@ class CampusGraph:
         upper = [n for n in self.pos if n not in street
                  and any(e.kind not in STEPPED | CLOSED for e in self.adj[n])]  # fmt: skip
         # Skip isolated fragments: the top must open onto a sizeable step-free area.
-        for n in sorted(upper, key=lambda n: self._metres(self.pos[n], link.high)):
+        for n in sorted(upper, key=lambda n: self._metres(self.pos[n], self.pos[low])):
             if len(self.reachable(n, STEPPED | CLOSED)) > 50:
                 return low, n
         raise ValueError(f"no upper level near {link.feature}")
@@ -187,6 +186,11 @@ def route(
     )  # fmt: skip
 
 
+def feet(metres: float) -> int:
+    """Rounded for reading: the map is not precise enough for more."""
+    return max(50, round(metres * 3.281 / 50) * 50)
+
+
 def _door_name(door: dict) -> str:
     if door["wheelchair"] in {"yes", "designated"}:
         return "an entrance marked wheelchair accessible"
@@ -197,7 +201,7 @@ def _describe(origin: str, name: str, door: str, edges: list[Edge]) -> list[str]
     """Legs between landmarks. The data does not support turn-by-turn directions."""
 
     def leg(metres: float, to: str) -> str:
-        return f"Go about {max(10, round(metres / 10) * 10)} metres to {to}."
+        return f"Go about {feet(metres)} feet to {to}."
 
     out, run = [f"Start at {origin}."], 0.0
     for e in edges:
