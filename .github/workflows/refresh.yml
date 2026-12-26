@@ -1,0 +1,34 @@
+name: Refresh data
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -e ".[server]"
+      - name: Fetch the data branch, or start it
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch origin data --depth 1; then
+            git worktree add data -B data origin/data
+          else
+            git worktree add --orphan -b data data
+          fi
+      - run: python scripts/refresh_snapshot.py data/snapshot.json
+      - run: |
+          cd data
+          git add snapshot.json
+          git diff --cached --quiet || (git commit -m "Update snapshot" && git push origin data)

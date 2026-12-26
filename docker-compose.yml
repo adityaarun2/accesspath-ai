@@ -1,0 +1,22 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: accesspath
+      POSTGRES_PASSWORD: accesspath # local development only; the port is not published
+      POSTGRES_DB: accesspath
+    volumes: [db:/var/lib/postgresql/data]
+    healthcheck:
+      test: pg_isready -U accesspath
+      interval: 2s
+      retries: 20
+  api:
+    build: .
+    env_file: [{ path: .env, required: false }]
+    environment:
+      DATABASE_URL: postgresql://accesspath:accesspath@db/accesspath
+    ports: ["8000:8000"]
+    depends_on:
+      db: { condition: service_healthy }
+volumes:
+  db:

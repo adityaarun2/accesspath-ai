@@ -1,0 +1,83 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -e ".[server,dev]"
+      - run: ruff check . && ruff format --check .
+      - run: mypy
+      - run: pytest -q
+      - name: Migrations match the models
+        run: alembic -c server/alembic.ini upgrade head && alembic -c server/alembic.ini check
+        env: { DATABASE_URL: "sqlite:///./ci.db", PYTHONPATH: ".:engine" }
+
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - run: pip install pydantic numpy tzdata && python scripts/build_web_assets.py
+      - run: npm ci
+        working-directory: frontend
+      - run: npm run lint && npm run typecheck && npm run build
+        working-directory: frontend
+      - run: npx playwright install --with-deps chromium-headless-shell
+        working-directory: frontend
+      - run: npm test
+        working-directory: frontend
+      - name: Build for GitHub Pages
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        run: npm run build
+        working-directory: frontend
+        env: { NEXT_PUBLIC_BASE_PATH: "/${{ github.event.repository.name }}" }
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        with: { path: frontend/out }
+
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up --build -d --wait --wait-timeout 180
+      - name: Ask a question and save a plan against PostgreSQL
+        run: |
+          set -eo pipefail
+          api=http://localhost:8000
+          curl -sf $api/health | jq -e '.status == "ok"'
+          curl -sf $api/ask -H 'content-type: application/json' -d '{"text":"Class in Butler Library tomorrow at 10am"}' | jq -e '.sources | length > 0'
+          token=$(curl -sf -X POST $api/users | jq -r .token)
+          start=$(date -u -d '+2 days' +%Y-%m-%dT15:00:00Z)
+          curl -sf $api/plans -H "authorization: Bearer $token" -H 'content-type: application/json' -d "{\"place\":\"building:butler-library\",\"start\":\"$start\"}"
+          curl -sf $api/plans -H "authorization: Bearer $token" | jq -e 'length == 1'
+          curl -sf -X DELETE $api/me -H "authorization: Bearer $token"
+      - if: failure()
+        run: docker compose logs
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    needs: [python, web, container]
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
