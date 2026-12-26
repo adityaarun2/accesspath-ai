@@ -129,6 +129,14 @@ def test_no_outage_is_never_called_accessible(live):
     assert "Columbia's own alerts" in text(a)
 
 
+def test_event_checklist_admits_what_it_cannot_see(live):
+    a = ask(live, "I'm organizing an event for 80 people in Low Library on Jan 20 at 6pm")
+    assert any("Columbia's own alerts" in c.text for c in a.checklist["Not known"])
+    assert any("212-854-2222" in c.text for c in a.checklist["Ask the venue"])
+    cited = {e for group in a.checklist.values() for c in group for e in c.evidence}
+    assert {n.id for n in a.sources} == cited
+
+
 def test_missing_and_unsupported_places_get_a_question(live):
     assert ask(live, "I need step-free access tomorrow at 10").clarification
     assert ask(live, "Is Barnard Hall accessible?").status is AccessStatus.UNAVAILABLE

@@ -117,6 +117,8 @@ def compose(s: State) -> Answer:
         a.route = next(iter(routes.values()))[1]
     if "event" in s.request.intents and s.buildings:
         a.checklist = _checklist(s, a)
+        # The checklist now holds every statement; leaving copies would cite sources nobody sees.
+        a.happening, a.effect, a.options, a.access = [], [], [], []
     a.draft = s.facts.get("draft")
     a.actions = _actions(s, a)
     return a
@@ -170,7 +172,7 @@ def _effect(s: State, direct, maybe) -> list[Claim]:
     for sid, v in s.facts.get("stations", {}).items():
         doc = station_doc_id(sid)
         ada = v["station"]["ada"]
-        if ada == 1:
+        if ada == 1 and not direct:
             out.append(fact(f"{place_name(sid)} is listed as accessible.", doc))
         elif ada == 2:
             out.append(fact(f"{place_name(sid)} is listed as accessible in one direction only.", doc))
@@ -253,13 +255,16 @@ def _checklist(s: State, a: Answer) -> dict[str, list[Claim]]:
         missing.insert(0, limit(f"We have no official statement about which entrance of {place_name(b)} is step-free."))
     concerns = [advice(f"One elevator serves this route and {k} buildings depend on it. Plan for it being out.",
                        "cu-map-dodge-elevator") for f, k in s.facts.get("venue", {}).items() if f == "dodge-elevator"]  # fmt: skip
+    missing = [*[c for c in a.effect if c.kind == "limitation"], *missing]
+    current = [*a.happening, *[c for c in a.effect if c.kind == "fact"]]
     guests = f"for {n} guests" if n else "for your guests"
     return {
         "What is documented": entrances or [limit("Nothing we can cite.")],
-        "Current disruptions": a.happening or [limit("None reported in the sources we can read.")],
+        "Current disruptions": current or [limit("None reported in the sources we can read.")],
         "Possible concerns": [*concerns, *[c for c in a.access if "by subway" in c.text]],
         "Not known": missing,
         "Ask the venue": [
+            *a.options,
             advice("Which entrance is step-free, and will it be unlocked for the whole event?"),
             advice("Is there a backup if the elevator stops working, and who do we call?"),
             advice(f"How many wheelchair spaces fit in the room {guests}, and where?"),
