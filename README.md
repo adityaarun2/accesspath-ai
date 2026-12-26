@@ -49,6 +49,7 @@ For the optional server, run `docker compose up --build`.
 - **Columbia's own alerts are not connected.** Its site refuses automated access, so the app links to the alerts page and says when it cannot confirm something. Subway elevator outages and street work are live.
 - Campus access facts come from Columbia's 2019 map and were not re-checked.
 - The public site cannot alert you while it is closed, and uses no language model.
+- The first visit downloads about 15 MB, because the engine runs in the browser.
 - Not tested with people who use assistive technology.
 
 ## More

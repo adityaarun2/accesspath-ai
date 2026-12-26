@@ -6,6 +6,7 @@ Target: WCAG 2.2 AA. This has not been audited or certified.
 
 - axe-core (WCAG 2.0, 2.1 and 2.2, A and AA) on the home, answer, example, draft, plans, plan form, settings and about screens, at desktop and phone sizes. No violations. These run in CI.
 - Keyboard: submitting a question with Tab and Enter, and focus moving to the new answer.
+- Lighthouse 12 on the live homepage, one run each on 26 December 2026: accessibility 100 on phone and desktop, performance 98 and 100. It checks only part of WCAG.
 - No sideways scrolling at 320 px wide with text at 125%.
 
 ## Built in
@@ -19,6 +20,5 @@ Target: WCAG 2.2 AA. This has not been audited or certified.
 ## Not done
 
 - No testing with people who use assistive technology, or by hand with VoiceOver, NVDA or TalkBack.
-- Lighthouse was not run.
 - Text at 200% was not tested automatically.
-- The first check takes several seconds while the engine loads. It is announced, but it is slow on older phones.
+- The first visit downloads about 15 MB, because the engine runs in the browser. The first check takes several seconds. It is announced, but it is slow on older phones and costly on metered data.
