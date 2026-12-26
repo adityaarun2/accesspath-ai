@@ -1,0 +1,7726 @@
+{
+ "model": "Qwen2.5-1.5B-Instruct Q4_K_M, llama.cpp b13721, temperature 0, Apple M2",
+ "notices": 55,
+ "systems": {
+  "LLM alone": {
+   "n": 211,
+   "accuracy": 0.204,
+   "macro_f1": 0.116,
+   "missed_disruptions": 0.453,
+   "irrelevant_alerts": 0.0,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 63,
+     "f1": 0.0
+    },
+    "potentially_relevant": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 32,
+     "f1": 0.0
+    },
+    "irrelevant": {
+     "precision": 0.453,
+     "recall": 0.361,
+     "support": 108,
+     "f1": 0.402
+    },
+    "insufficient_information": {
+     "precision": 0.032,
+     "recall": 0.5,
+     "support": 8,
+     "f1": 0.06
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 21,
+     "insufficient_information": 42
+    },
+    "potentially_relevant": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 22,
+     "insufficient_information": 10
+    },
+    "irrelevant": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 39,
+     "insufficient_information": 69
+    },
+    "insufficient_information": {
+     "directly_relevant": 0,
+     "potentially_relevant": 0,
+     "irrelevant": 4,
+     "insufficient_information": 4
+    }
+   },
+   "accuracy_95ci": [
+    0.144,
+    0.269
+   ],
+   "test_split": {
+    "n": 107,
+    "accuracy": 0.206,
+    "macro_f1": 0.116,
+    "missed_disruptions": 0.426,
+    "irrelevant_alerts": 0.0,
+    "per_class": {
+     "directly_relevant": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 32,
+      "f1": 0.0
+     },
+     "potentially_relevant": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 15,
+      "f1": 0.0
+     },
+     "irrelevant": {
+      "precision": 0.476,
+      "recall": 0.357,
+      "support": 56,
+      "f1": 0.408
+     },
+     "insufficient_information": {
+      "precision": 0.031,
+      "recall": 0.5,
+      "support": 4,
+      "f1": 0.058
+     }
+    },
+    "confusion": {
+     "directly_relevant": {
+      "directly_relevant": 0,
+      "potentially_relevant": 0,
+      "irrelevant": 10,
+      "insufficient_information": 22
+     },
+     "potentially_relevant": {
+      "directly_relevant": 0,
+      "potentially_relevant": 0,
+      "irrelevant": 10,
+      "insufficient_information": 5
+     },
+     "irrelevant": {
+      "directly_relevant": 0,
+      "potentially_relevant": 0,
+      "irrelevant": 20,
+      "insufficient_information": 36
+     },
+     "insufficient_information": {
+      "directly_relevant": 0,
+      "potentially_relevant": 0,
+      "irrelevant": 2,
+      "insufficient_information": 2
+     }
+    }
+   },
+   "citation_precision": null,
+   "failed_calls": 0,
+   "latency_p50_ms": 769,
+   "latency_p95_ms": 832,
+   "tokens_in_per_request": 195,
+   "tokens_out_per_request": 21,
+   "rows": [
+    {
+     "id": "kent-lift/0",
+     "family": "kent-lift",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "kent-lift/1",
+     "family": "kent-lift",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "kent-lift/2",
+     "family": "kent-lift",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "kent-lift/3",
+     "family": "kent-lift",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pupin-lift/0",
+     "family": "pupin-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pupin-lift/1",
+     "family": "pupin-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pupin-lift/2",
+     "family": "pupin-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pupin-lift/3",
+     "family": "pupin-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/0",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/1",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/2",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/3",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/4",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "avery-door/0",
+     "family": "avery-door",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "avery-door/1",
+     "family": "avery-door",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "avery-door/2",
+     "family": "avery-door",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "avery-door/3",
+     "family": "avery-door",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/0",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/1",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/2",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/3",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/4",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/0",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/1",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/2",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/3",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/4",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lewisohn-entry/0",
+     "family": "lewisohn-entry",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lewisohn-entry/1",
+     "family": "lewisohn-entry",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lewisohn-entry/2",
+     "family": "lewisohn-entry",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lewisohn-entry/3",
+     "family": "lewisohn-entry",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/0",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/1",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/2",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/3",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/4",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "uris-path/0",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "uris-path/1",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "uris-path/2",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "uris-path/3",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "uris-path/4",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "jj-lift/0",
+     "family": "jj-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "jj-lift/1",
+     "family": "jj-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "jj-lift/2",
+     "family": "jj-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "jj-lift/3",
+     "family": "jj-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fayer-building/0",
+     "family": "fayer-building",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fayer-building/1",
+     "family": "fayer-building",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fayer-building/2",
+     "family": "fayer-building",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fayer-building/3",
+     "family": "fayer-building",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hartley-ramp/0",
+     "family": "hartley-ramp",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hartley-ramp/1",
+     "family": "hartley-ramp",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hartley-ramp/2",
+     "family": "hartley-ramp",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hartley-ramp/3",
+     "family": "hartley-ramp",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/0",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/1",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/2",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/3",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/4",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/5",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/0",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/1",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/2",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/3",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/4",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/5",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/0",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/1",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/2",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/3",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/4",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/5",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/0",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/1",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/2",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/3",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/4",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/5",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/0",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/1",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/2",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/3",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/4",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/5",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "math-planned/0",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "math-planned/1",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "math-planned/2",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "math-planned/3",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "math-planned/4",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "math-planned/5",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lerner-fixed/0",
+     "family": "lerner-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lerner-fixed/1",
+     "family": "lerner-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lerner-fixed/2",
+     "family": "lerner-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lerner-fixed/3",
+     "family": "lerner-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "furnald-fixed/0",
+     "family": "furnald-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "furnald-fixed/1",
+     "family": "furnald-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "furnald-fixed/2",
+     "family": "furnald-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "furnald-fixed/3",
+     "family": "furnald-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chapel-fixed/0",
+     "family": "chapel-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chapel-fixed/1",
+     "family": "chapel-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chapel-fixed/2",
+     "family": "chapel-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chapel-fixed/3",
+     "family": "chapel-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "buell-past/0",
+     "family": "buell-past",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "buell-past/1",
+     "family": "buell-past",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "buell-past/2",
+     "family": "buell-past",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "casa-past/0",
+     "family": "casa-past",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "casa-past/1",
+     "family": "casa-past",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "casa-past/2",
+     "family": "casa-past",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "earl-fixed/0",
+     "family": "earl-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "earl-fixed/1",
+     "family": "earl-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "earl-fixed/2",
+     "family": "earl-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "earl-fixed/3",
+     "family": "earl-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/0",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/1",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/2",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/3",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/4",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chandler-shortened/0",
+     "family": "chandler-shortened",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chandler-shortened/1",
+     "family": "chandler-shortened",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chandler-shortened/2",
+     "family": "chandler-shortened",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chandler-shortened/3",
+     "family": "chandler-shortened",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "greene-relapse/0",
+     "family": "greene-relapse",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "greene-relapse/1",
+     "family": "greene-relapse",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "greene-relapse/2",
+     "family": "greene-relapse",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "greene-relapse/3",
+     "family": "greene-relapse",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "faculty-delay/0",
+     "family": "faculty-delay",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "faculty-delay/1",
+     "family": "faculty-delay",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "faculty-delay/2",
+     "family": "faculty-delay",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "faculty-delay/3",
+     "family": "faculty-delay",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/0",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/1",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/2",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/3",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/4",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "cs-wrong-lift/0",
+     "family": "cs-wrong-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "cs-wrong-lift/1",
+     "family": "cs-wrong-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "cs-wrong-lift/2",
+     "family": "cs-wrong-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "cs-wrong-lift/3",
+     "family": "cs-wrong-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lenfest-old/0",
+     "family": "lenfest-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lenfest-old/1",
+     "family": "lenfest-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lenfest-old/2",
+     "family": "lenfest-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lenfest-old/3",
+     "family": "lenfest-old",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "socialwork-old/0",
+     "family": "socialwork-old",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "socialwork-old/1",
+     "family": "socialwork-old",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "socialwork-old/2",
+     "family": "socialwork-old",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "socialwork-old/3",
+     "family": "socialwork-old",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pulitzer-undated/0",
+     "family": "pulitzer-undated",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pulitzer-undated/1",
+     "family": "pulitzer-undated",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pulitzer-undated/2",
+     "family": "pulitzer-undated",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pulitzer-undated/3",
+     "family": "pulitzer-undated",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schapiro-conflict/0",
+     "family": "schapiro-conflict",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schapiro-conflict/1",
+     "family": "schapiro-conflict",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schapiro-conflict/2",
+     "family": "schapiro-conflict",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schapiro-conflict/3",
+     "family": "schapiro-conflict",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "warren-old/0",
+     "family": "warren-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "warren-old/1",
+     "family": "warren-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "warren-old/2",
+     "family": "warren-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "warren-old/3",
+     "family": "warren-old",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/0",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/1",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/2",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/3",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/4",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/5",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/6",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/7",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/8",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/9",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/10",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/11",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/0",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/1",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/2",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/3",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/4",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/5",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/6",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/7",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/8",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/9",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/10",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/11",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/12",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/13",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/0",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/1",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/2",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/3",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/4",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/5",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/6",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/7",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/8",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/9",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/10",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/11",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "low-hours/0",
+     "family": "low-hours",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "low-hours/1",
+     "family": "low-hours",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "low-hours/2",
+     "family": "low-hours",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "low-hours/3",
+     "family": "low-hours",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hamilton-tour/0",
+     "family": "hamilton-tour",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hamilton-tour/1",
+     "family": "hamilton-tour",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hamilton-tour/2",
+     "family": "hamilton-tour",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hamilton-tour/3",
+     "family": "hamilton-tour",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-lift/0",
+     "family": "noplace-lift",
+     "split": "dev",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-lift/1",
+     "family": "noplace-lift",
+     "split": "dev",
+     "gold": "insufficient_information",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-lift/2",
+     "family": "noplace-lift",
+     "split": "dev",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-lift/3",
+     "family": "noplace-lift",
+     "split": "dev",
+     "gold": "insufficient_information",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-ramp/0",
+     "family": "noplace-ramp",
+     "split": "test",
+     "gold": "insufficient_information",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-ramp/1",
+     "family": "noplace-ramp",
+     "split": "test",
+     "gold": "insufficient_information",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-ramp/2",
+     "family": "noplace-ramp",
+     "split": "test",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-ramp/3",
+     "family": "noplace-ramp",
+     "split": "test",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    }
+   ]
+  },
+  "LLM + standard RAG (top 5)": {
+   "n": 211,
+   "accuracy": 0.389,
+   "macro_f1": 0.229,
+   "missed_disruptions": 0.547,
+   "irrelevant_alerts": 0.5,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.346,
+     "recall": 0.429,
+     "support": 63,
+     "f1": 0.383
+    },
+    "potentially_relevant": {
+     "precision": 0.043,
+     "recall": 0.031,
+     "support": 32,
+     "f1": 0.036
+    },
+    "irrelevant": {
+     "precision": 0.491,
+     "recall": 0.5,
+     "support": 108,
+     "f1": 0.495
+    },
+    "insufficient_information": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 8,
+     "f1": 0.0
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 27,
+     "potentially_relevant": 13,
+     "irrelevant": 23,
+     "insufficient_information": 0
+    },
+    "potentially_relevant": {
+     "directly_relevant": 2,
+     "potentially_relevant": 1,
+     "irrelevant": 29,
+     "insufficient_information": 0
+    },
+    "irrelevant": {
+     "directly_relevant": 45,
+     "potentially_relevant": 9,
+     "irrelevant": 54,
+     "insufficient_information": 0
+    },
+    "insufficient_information": {
+     "directly_relevant": 4,
+     "potentially_relevant": 0,
+     "irrelevant": 4,
+     "insufficient_information": 0
+    }
+   },
+   "accuracy_95ci": [
+    0.299,
+    0.468
+   ],
+   "test_split": {
+    "n": 107,
+    "accuracy": 0.393,
+    "macro_f1": 0.234,
+    "missed_disruptions": 0.532,
+    "irrelevant_alerts": 0.5,
+    "per_class": {
+     "directly_relevant": {
+      "precision": 0.317,
+      "recall": 0.406,
+      "support": 32,
+      "f1": 0.356
+     },
+     "potentially_relevant": {
+      "precision": 0.091,
+      "recall": 0.067,
+      "support": 15,
+      "f1": 0.077
+     },
+     "irrelevant": {
+      "precision": 0.509,
+      "recall": 0.5,
+      "support": 56,
+      "f1": 0.505
+     },
+     "insufficient_information": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 4,
+      "f1": 0.0
+     }
+    },
+    "confusion": {
+     "directly_relevant": {
+      "directly_relevant": 13,
+      "potentially_relevant": 7,
+      "irrelevant": 12,
+      "insufficient_information": 0
+     },
+     "potentially_relevant": {
+      "directly_relevant": 1,
+      "potentially_relevant": 1,
+      "irrelevant": 13,
+      "insufficient_information": 0
+     },
+     "irrelevant": {
+      "directly_relevant": 25,
+      "potentially_relevant": 3,
+      "irrelevant": 28,
+      "insufficient_information": 0
+     },
+     "insufficient_information": {
+      "directly_relevant": 2,
+      "potentially_relevant": 0,
+      "irrelevant": 2,
+      "insufficient_information": 0
+     }
+    }
+   },
+   "citation_precision": 0.22,
+   "failed_calls": 0,
+   "latency_p50_ms": 2586,
+   "latency_p95_ms": 6618,
+   "tokens_in_per_request": 440,
+   "tokens_out_per_request": 47,
+   "rows": [
+    {
+     "id": "kent-lift/0",
+     "family": "kent-lift",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "kent-lift-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "kent-lift/1",
+     "family": "kent-lift",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "kent-lift-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "kent-lift/2",
+     "family": "kent-lift",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "carman-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "kent-lift/3",
+     "family": "kent-lift",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "wien-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "pupin-lift/0",
+     "family": "pupin-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-1",
+      "heyman-moved-0",
+      "pupin-lift-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "pupin-lift/1",
+     "family": "pupin-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "avery-door-0",
+      "buell-past-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "pupin-lift/2",
+     "family": "pupin-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "pupin-lift-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "pupin-lift/3",
+     "family": "pupin-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/0",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "mudd-lift-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/1",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "mudd-lift-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/2",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "mudd-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/3",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "mudd-lift-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/4",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "mta-el515-202612282200"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "avery-door/0",
+     "family": "avery-door",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "avery-door-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "avery-door/1",
+     "family": "avery-door",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "avery-door-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "avery-door/2",
+     "family": "avery-door",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "avery-door-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "avery-door/3",
+     "family": "avery-door",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "carman-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/0",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "butler-ramp-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/1",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "butler-ramp-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/2",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "butler-ramp-0",
+      "heyman-moved-1",
+      "math-planned-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/3",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "butler-ramp-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/4",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "carman-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/0",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "wallach-lift-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/1",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "wallach-lift-0",
+      "buell-past-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/2",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "wallach-lift-0",
+      "nwc-planned-0",
+      "lewisohn-entry-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/3",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "buell-past-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/4",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "lewisohn-entry/0",
+     "family": "lewisohn-entry",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "lewisohn-entry-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "lewisohn-entry/1",
+     "family": "lewisohn-entry",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "lewisohn-entry-0",
+      "heyman-moved-0",
+      "avery-door-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "lewisohn-entry/2",
+     "family": "lewisohn-entry",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "lewisohn-entry/3",
+     "family": "lewisohn-entry",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/0",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "havemeyer-lift-0",
+      "heyman-moved-1",
+      "avery-door-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/1",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "havemeyer-lift-0",
+      "carman-planned-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/2",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "havemeyer-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/3",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "havemeyer-lift-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/4",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "carman-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "uris-path/0",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "uris-path-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "uris-path/1",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "uris-path-0",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "uris-path/2",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "uris-path-0",
+      "chandler-shortened-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "uris-path/3",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "uris-path-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "uris-path/4",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "jj-lift/0",
+     "family": "jj-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "jj-lift/1",
+     "family": "jj-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "jj-lift-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "jj-lift/2",
+     "family": "jj-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "jj-lift/3",
+     "family": "jj-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fayer-building/0",
+     "family": "fayer-building",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "fayer-building-0",
+      "heyman-moved-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "fayer-building/1",
+     "family": "fayer-building",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "fayer-building-0",
+      "heyman-moved-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "fayer-building/2",
+     "family": "fayer-building",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "fayer-building-0",
+      "heyman-moved-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "fayer-building/3",
+     "family": "fayer-building",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "hartley-ramp/0",
+     "family": "hartley-ramp",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "hartley-ramp-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "hartley-ramp/1",
+     "family": "hartley-ramp",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "hartley-ramp-0",
+      "avery-door-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "hartley-ramp/2",
+     "family": "hartley-ramp",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "hartley-ramp/3",
+     "family": "hartley-ramp",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/0",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "wien-planned-0",
+      "avery-door-0",
+      "hamilton-tour-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/1",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "wien-planned-0",
+      "heyman-moved-1",
+      "fairchild-extended-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/2",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "wien-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/3",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "wien-planned-0",
+      "carman-planned-0",
+      "chandler-shortened-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/4",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "wien-planned-0",
+      "philosophy-planned-0",
+      "carman-planned-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/5",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/0",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-1",
+      "philosophy-planned-0",
+      "carman-planned-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/1",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "philosophy-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/2",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "philosophy-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/3",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "philosophy-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/4",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "philosophy-planned-0",
+      "chandler-shortened-0",
+      "heyman-moved-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/5",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "chandler-shortened-0",
+      "carman-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/0",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "schermerhorn-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/1",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "schermerhorn-planned-0",
+      "mta-el516-202612282200"
+     ],
+     "bad_cites": 1,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/2",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "schermerhorn-planned-0",
+      "heyman-moved-1",
+      "carman-planned-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/3",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "schermerhorn-planned-0",
+      "avery-door-0",
+      "lewisohn-entry-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/4",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-1",
+      "schermerhorn-planned-0",
+      "wien-planned-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/5",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-1",
+      "fairchild-extended-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/0",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/1",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "nwc-planned-0",
+      "heyman-moved-1",
+      "mta-el615-202701192200"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/2",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "nwc-planned-0",
+      "wien-planned-0",
+      "mta-el284-202701062200"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/3",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "nwc-planned-0",
+      "math-planned-0",
+      "mta-el207x-202612160501"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/4",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "nwc-planned-0",
+      "math-planned-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/5",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "carman-planned-0",
+      "heyman-moved-1",
+      "mta-el221-202701082200"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/0",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "carman-planned-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/1",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "carman-planned-0",
+      "heyman-moved-0",
+      "avery-door-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/2",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "carman-planned-0",
+      "wien-planned-0",
+      "nwc-planned-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/3",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "carman-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/4",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "carman-planned-0",
+      "buell-past-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/5",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "mta-el237-202701062200"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "math-planned/0",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "wien-planned-0",
+      "mta-el284-202701062200",
+      "mta-el207x-202612160501"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "math-planned/1",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "math-planned-0",
+      "heyman-moved-1",
+      "mta-el240-202701252200"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "math-planned/2",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "math-planned-0",
+      "heyman-moved-1",
+      "nwc-planned-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "math-planned/3",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "math-planned-0",
+      "mta-el207x-202612160501",
+      "nwc-planned-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "math-planned/4",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "math-planned/5",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "wien-planned-0",
+      "avery-door-0",
+      "lewisohn-entry-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "lerner-fixed/0",
+     "family": "lerner-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "lerner-fixed-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "lerner-fixed/1",
+     "family": "lerner-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "chandler-shortened-0",
+      "lerner-fixed-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "lerner-fixed/2",
+     "family": "lerner-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "lerner-fixed/3",
+     "family": "lerner-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "furnald-fixed/0",
+     "family": "furnald-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "furnald-fixed/1",
+     "family": "furnald-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "carman-planned-0",
+      "heyman-moved-0",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "furnald-fixed/2",
+     "family": "furnald-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "furnald-fixed/3",
+     "family": "furnald-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "avery-door-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "chapel-fixed/0",
+     "family": "chapel-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "chapel-fixed-1",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "chapel-fixed/1",
+     "family": "chapel-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "chapel-fixed-0",
+      "chapel-fixed-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chapel-fixed/2",
+     "family": "chapel-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "chapel-fixed-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "chapel-fixed/3",
+     "family": "chapel-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "uris-path-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "buell-past/0",
+     "family": "buell-past",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "buell-past-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "buell-past/1",
+     "family": "buell-past",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "buell-past-0",
+      "heyman-moved-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "buell-past/2",
+     "family": "buell-past",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "mta-el240-202701252200"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "casa-past/0",
+     "family": "casa-past",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "casa-past-0",
+      "heyman-moved-0",
+      "avery-door-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "casa-past/1",
+     "family": "casa-past",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "casa-past-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "casa-past/2",
+     "family": "casa-past",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "uris-path-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "earl-fixed/0",
+     "family": "earl-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "wien-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "earl-fixed/1",
+     "family": "earl-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "earl-fixed/2",
+     "family": "earl-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-1",
+      "heyman-moved-0",
+      "earl-fixed-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "earl-fixed/3",
+     "family": "earl-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "carman-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/0",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "fairchild-extended-0",
+      "heyman-moved-0",
+      "fairchild-extended-1"
+     ],
+     "bad_cites": 1,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/1",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "fairchild-extended-0",
+      "heyman-moved-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/2",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "carman-planned-0",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/3",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/4",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "mta-el240-202701252200"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "chandler-shortened/0",
+     "family": "chandler-shortened",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-1",
+      "heyman-moved-0",
+      "chandler-shortened-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "chandler-shortened/1",
+     "family": "chandler-shortened",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "chandler-shortened-0",
+      "carman-planned-0",
+      "heyman-moved-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "chandler-shortened/2",
+     "family": "chandler-shortened",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "chandler-shortened-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "chandler-shortened/3",
+     "family": "chandler-shortened",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "greene-relapse/0",
+     "family": "greene-relapse",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "greene-relapse-2"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "greene-relapse/1",
+     "family": "greene-relapse",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "greene-relapse-0",
+      "greene-relapse-2",
+      "greene-relapse-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "greene-relapse/2",
+     "family": "greene-relapse",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "greene-relapse-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "greene-relapse/3",
+     "family": "greene-relapse",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "faculty-delay/0",
+     "family": "faculty-delay",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "faculty-delay-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "faculty-delay/1",
+     "family": "faculty-delay",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "faculty-delay-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "faculty-delay/2",
+     "family": "faculty-delay",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "faculty-delay-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "faculty-delay/3",
+     "family": "faculty-delay",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/0",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 1,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/1",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "math-planned-0"
+     ],
+     "bad_cites": 1,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/2",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "math-planned-0"
+     ],
+     "bad_cites": 1,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/3",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 1,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/4",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "carman-planned-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 1,
+     "failed": false
+    },
+    {
+     "id": "cs-wrong-lift/0",
+     "family": "cs-wrong-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "cs-wrong-lift-1",
+      "cs-wrong-lift-0"
+     ],
+     "bad_cites": 1,
+     "failed": false
+    },
+    {
+     "id": "cs-wrong-lift/1",
+     "family": "cs-wrong-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "cs-wrong-lift-1",
+      "cs-wrong-lift-0"
+     ],
+     "bad_cites": 1,
+     "failed": false
+    },
+    {
+     "id": "cs-wrong-lift/2",
+     "family": "cs-wrong-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "cs-wrong-lift/3",
+     "family": "cs-wrong-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "avery-door-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "lenfest-old/0",
+     "family": "lenfest-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "lenfest-old/1",
+     "family": "lenfest-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "carman-planned-0",
+      "lenfest-old-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "lenfest-old/2",
+     "family": "lenfest-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "buell-past-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "lenfest-old/3",
+     "family": "lenfest-old",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "mta-el240-202701252200"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "socialwork-old/0",
+     "family": "socialwork-old",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-1",
+      "heyman-moved-0",
+      "socialwork-old-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "socialwork-old/1",
+     "family": "socialwork-old",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "carman-planned-0",
+      "heyman-moved-0",
+      "socialwork-old-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "socialwork-old/2",
+     "family": "socialwork-old",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "socialwork-old-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "socialwork-old/3",
+     "family": "socialwork-old",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "pulitzer-undated/0",
+     "family": "pulitzer-undated",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "carman-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "pulitzer-undated/1",
+     "family": "pulitzer-undated",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "carman-planned-0",
+      "heyman-moved-0",
+      "pulitzer-undated-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "pulitzer-undated/2",
+     "family": "pulitzer-undated",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "pulitzer-undated-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "pulitzer-undated/3",
+     "family": "pulitzer-undated",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "schapiro-conflict/0",
+     "family": "schapiro-conflict",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "schapiro-conflict-0",
+      "heyman-moved-0",
+      "schapiro-conflict-1"
+     ],
+     "bad_cites": 1,
+     "failed": false
+    },
+    {
+     "id": "schapiro-conflict/1",
+     "family": "schapiro-conflict",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schapiro-conflict/2",
+     "family": "schapiro-conflict",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schapiro-conflict/3",
+     "family": "schapiro-conflict",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "mta-el123-202701042200"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "warren-old/0",
+     "family": "warren-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "warren-old/1",
+     "family": "warren-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "chandler-shortened-0",
+      "carman-planned-0",
+      "warren-old-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "warren-old/2",
+     "family": "warren-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "warren-old/3",
+     "family": "warren-old",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/0",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "dodge-out-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/1",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "dodge-out-0",
+      "buell-past-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/2",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "buell-past-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/3",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/4",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/5",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "math-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/6",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/7",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "avery-door-0",
+      "lewisohn-entry-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/8",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/9",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "fairchild-extended-0",
+      "buell-past-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/10",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "carman-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/11",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "carman-planned-0",
+      "buell-past-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/0",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "id=dodge-planned-0"
+     ],
+     "bad_cites": 1,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/1",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "dodge-planned-0",
+      "avery-door-0",
+      "carman-planned-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/2",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-planned-0",
+      "carman-planned-0",
+      "wien-planned-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/3",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/4",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "dodge-planned-0",
+      "philosophy-planned-0",
+      "buell-past-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/5",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-1",
+      "carman-planned-0",
+      "fayer-building-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/6",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/7",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-1",
+      "nwc-planned-0",
+      "mta-el240-202701252200"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/8",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "carman-planned-0",
+      "nwc-planned-0",
+      "dodge-planned-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/9",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/10",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "carman-planned-0",
+      "heyman-moved-1",
+      "buell-past-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/11",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/12",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "wien-planned-0",
+      "nwc-planned-0",
+      "carman-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/13",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-planned-0",
+      "heyman-moved-1",
+      "nwc-planned-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/0",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "avery-door-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/1",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "carman-planned-0",
+      "heyman-moved-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/2",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "buell-past-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/3",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/4",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "mta-el610-202701052200"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/5",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "carman-planned-0",
+      "chandler-shortened-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/6",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/7",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "carman-planned-0",
+      "fairchild-extended-0",
+      "heyman-moved-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/8",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/9",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "carman-planned-0",
+      "heyman-moved-0",
+      "buell-past-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/10",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "avery-door-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/11",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "carman-planned-0",
+      "heyman-moved-0",
+      "chandler-shortened-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "low-hours/0",
+     "family": "low-hours",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "low-hours-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "low-hours/1",
+     "family": "low-hours",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "chandler-shortened-0",
+      "heyman-moved-0",
+      "low-hours-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "low-hours/2",
+     "family": "low-hours",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "low-hours-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "low-hours/3",
+     "family": "low-hours",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hamilton-tour/0",
+     "family": "hamilton-tour",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "hamilton-tour-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "hamilton-tour/1",
+     "family": "hamilton-tour",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "carman-planned-0",
+      "hamilton-tour-0",
+      "chandler-shortened-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "hamilton-tour/2",
+     "family": "hamilton-tour",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "hamilton-tour-0"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "hamilton-tour/3",
+     "family": "hamilton-tour",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "avery-door-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "noplace-lift/0",
+     "family": "noplace-lift",
+     "split": "dev",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "fairchild-extended-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "noplace-lift/1",
+     "family": "noplace-lift",
+     "split": "dev",
+     "gold": "insufficient_information",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "buell-past-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "noplace-lift/2",
+     "family": "noplace-lift",
+     "split": "dev",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "chandler-shortened-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "noplace-lift/3",
+     "family": "noplace-lift",
+     "split": "dev",
+     "gold": "insufficient_information",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "wien-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "noplace-ramp/0",
+     "family": "noplace-ramp",
+     "split": "test",
+     "gold": "insufficient_information",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "carman-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "noplace-ramp/1",
+     "family": "noplace-ramp",
+     "split": "test",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "avery-door-0",
+      "buell-past-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "noplace-ramp/2",
+     "family": "noplace-ramp",
+     "split": "test",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "buell-past-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    },
+    {
+     "id": "noplace-ramp/3",
+     "family": "noplace-ramp",
+     "split": "test",
+     "gold": "insufficient_information",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1",
+      "carman-planned-0"
+     ],
+     "bad_cites": 3,
+     "failed": false
+    }
+   ]
+  },
+  "LLM given the right notices": {
+   "n": 211,
+   "accuracy": 0.474,
+   "macro_f1": 0.277,
+   "missed_disruptions": 0.505,
+   "irrelevant_alerts": 0.444,
+   "per_class": {
+    "directly_relevant": {
+     "precision": 0.444,
+     "recall": 0.635,
+     "support": 63,
+     "f1": 0.523
+    },
+    "potentially_relevant": {
+     "precision": 0.2,
+     "recall": 0.031,
+     "support": 32,
+     "f1": 0.054
+    },
+    "irrelevant": {
+     "precision": 0.518,
+     "recall": 0.546,
+     "support": 108,
+     "f1": 0.532
+    },
+    "insufficient_information": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 8,
+     "f1": 0.0
+    }
+   },
+   "confusion": {
+    "directly_relevant": {
+     "directly_relevant": 40,
+     "potentially_relevant": 0,
+     "irrelevant": 23,
+     "insufficient_information": 0
+    },
+    "potentially_relevant": {
+     "directly_relevant": 5,
+     "potentially_relevant": 1,
+     "irrelevant": 25,
+     "insufficient_information": 1
+    },
+    "irrelevant": {
+     "directly_relevant": 44,
+     "potentially_relevant": 4,
+     "irrelevant": 59,
+     "insufficient_information": 1
+    },
+    "insufficient_information": {
+     "directly_relevant": 1,
+     "potentially_relevant": 0,
+     "irrelevant": 7,
+     "insufficient_information": 0
+    }
+   },
+   "accuracy_95ci": [
+    0.405,
+    0.541
+   ],
+   "test_split": {
+    "n": 107,
+    "accuracy": 0.495,
+    "macro_f1": 0.276,
+    "missed_disruptions": 0.511,
+    "irrelevant_alerts": 0.411,
+    "per_class": {
+     "directly_relevant": {
+      "precision": 0.477,
+      "recall": 0.656,
+      "support": 32,
+      "f1": 0.553
+     },
+     "potentially_relevant": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 15,
+      "f1": 0.0
+     },
+     "irrelevant": {
+      "precision": 0.533,
+      "recall": 0.571,
+      "support": 56,
+      "f1": 0.552
+     },
+     "insufficient_information": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 4,
+      "f1": 0.0
+     }
+    },
+    "confusion": {
+     "directly_relevant": {
+      "directly_relevant": 21,
+      "potentially_relevant": 0,
+      "irrelevant": 11,
+      "insufficient_information": 0
+     },
+     "potentially_relevant": {
+      "directly_relevant": 1,
+      "potentially_relevant": 0,
+      "irrelevant": 13,
+      "insufficient_information": 1
+     },
+     "irrelevant": {
+      "directly_relevant": 22,
+      "potentially_relevant": 1,
+      "irrelevant": 32,
+      "insufficient_information": 1
+     },
+     "insufficient_information": {
+      "directly_relevant": 0,
+      "potentially_relevant": 0,
+      "irrelevant": 4,
+      "insufficient_information": 0
+     }
+    }
+   },
+   "citation_precision": 0.9,
+   "failed_calls": 2,
+   "latency_p50_ms": 1249,
+   "latency_p95_ms": 2388,
+   "tokens_in_per_request": 247,
+   "tokens_out_per_request": 23,
+   "rows": [
+    {
+     "id": "kent-lift/0",
+     "family": "kent-lift",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "kent-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "kent-lift/1",
+     "family": "kent-lift",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "kent-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "kent-lift/2",
+     "family": "kent-lift",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "kent-lift/3",
+     "family": "kent-lift",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "kent-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pupin-lift/0",
+     "family": "pupin-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "pupin-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pupin-lift/1",
+     "family": "pupin-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pupin-lift/2",
+     "family": "pupin-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pupin-lift/3",
+     "family": "pupin-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "pupin-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/0",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "mudd-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/1",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "mudd-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/2",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "mudd-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/3",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "mudd-lift/4",
+     "family": "mudd-lift",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "mudd-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "avery-door/0",
+     "family": "avery-door",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "avery-door-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "avery-door/1",
+     "family": "avery-door",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "avery-door-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "avery-door/2",
+     "family": "avery-door",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "avery-door/3",
+     "family": "avery-door",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/0",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/1",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "butler-ramp-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/2",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "butler-ramp-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/3",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "butler-ramp/4",
+     "family": "butler-ramp",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "butler-ramp-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/0",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/1",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "wallach-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/2",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/3",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wallach-lift/4",
+     "family": "wallach-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "wallach-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lewisohn-entry/0",
+     "family": "lewisohn-entry",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "lewisohn-entry-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lewisohn-entry/1",
+     "family": "lewisohn-entry",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "lewisohn-entry-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lewisohn-entry/2",
+     "family": "lewisohn-entry",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lewisohn-entry/3",
+     "family": "lewisohn-entry",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "lewisohn-entry-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/0",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/1",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "havemeyer-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/2",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/3",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "havemeyer-lift/4",
+     "family": "havemeyer-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "havemeyer-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "uris-path/0",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "uris-path-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "uris-path/1",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "uris-path/2",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "uris-path-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "uris-path/3",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "uris-path/4",
+     "family": "uris-path",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "jj-lift/0",
+     "family": "jj-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "jj-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "jj-lift/1",
+     "family": "jj-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "jj-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "jj-lift/2",
+     "family": "jj-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "jj-lift/3",
+     "family": "jj-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "jj-lift-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fayer-building/0",
+     "family": "fayer-building",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "fayer-building-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fayer-building/1",
+     "family": "fayer-building",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "fayer-building-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fayer-building/2",
+     "family": "fayer-building",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fayer-building/3",
+     "family": "fayer-building",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "fayer-building-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hartley-ramp/0",
+     "family": "hartley-ramp",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "hartley-ramp-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hartley-ramp/1",
+     "family": "hartley-ramp",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hartley-ramp/2",
+     "family": "hartley-ramp",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hartley-ramp/3",
+     "family": "hartley-ramp",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/0",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/1",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "wien-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/2",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/3",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "wien-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/4",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "wien-planned/5",
+     "family": "wien-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/0",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "philosophy-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/1",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/2",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "philosophy-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/3",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "philosophy-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/4",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "philosophy-planned/5",
+     "family": "philosophy-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "philosophy-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/0",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/1",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "schermerhorn-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/2",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/3",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/4",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schermerhorn-planned/5",
+     "family": "schermerhorn-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/0",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "nwc-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/1",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "nwc-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/2",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/3",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "nwc-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/4",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "nwc-planned/5",
+     "family": "nwc-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/0",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "carman-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/1",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/2",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "carman-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/3",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "carman-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/4",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "carman-planned/5",
+     "family": "carman-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "carman-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "math-planned/0",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "math-planned/1",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "math-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "math-planned/2",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "math-planned/3",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "math-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "math-planned/4",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "math-planned/5",
+     "family": "math-planned",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lerner-fixed/0",
+     "family": "lerner-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "lerner-fixed-0",
+      "lerner-fixed-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lerner-fixed/1",
+     "family": "lerner-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "lerner-fixed-0",
+      "lerner-fixed-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lerner-fixed/2",
+     "family": "lerner-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lerner-fixed/3",
+     "family": "lerner-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "furnald-fixed/0",
+     "family": "furnald-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "furnald-fixed-0",
+      "furnald-fixed-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "furnald-fixed/1",
+     "family": "furnald-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "furnald-fixed-0",
+      "furnald-fixed-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "furnald-fixed/2",
+     "family": "furnald-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "furnald-fixed/3",
+     "family": "furnald-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chapel-fixed/0",
+     "family": "chapel-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chapel-fixed/1",
+     "family": "chapel-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "chapel-fixed-0",
+      "chapel-fixed-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chapel-fixed/2",
+     "family": "chapel-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chapel-fixed/3",
+     "family": "chapel-fixed",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "chapel-fixed-0",
+      "chapel-fixed-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "buell-past/0",
+     "family": "buell-past",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "buell-past-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "buell-past/1",
+     "family": "buell-past",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "buell-past/2",
+     "family": "buell-past",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "buell-past-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "casa-past/0",
+     "family": "casa-past",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "casa-past-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "casa-past/1",
+     "family": "casa-past",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "casa-past-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "casa-past/2",
+     "family": "casa-past",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "casa-past-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "earl-fixed/0",
+     "family": "earl-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "earl-fixed-0",
+      "earl-fixed-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "earl-fixed/1",
+     "family": "earl-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "earl-fixed/2",
+     "family": "earl-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "earl-fixed/3",
+     "family": "earl-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/0",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "fairchild-extended-0",
+      "fairchild-extended-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/1",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/2",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "fairchild-extended-0",
+      "fairchild-extended-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/3",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "fairchild-extended/4",
+     "family": "fairchild-extended",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "fairchild-extended-0",
+      "fairchild-extended-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chandler-shortened/0",
+     "family": "chandler-shortened",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chandler-shortened/1",
+     "family": "chandler-shortened",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "chandler-shortened-0",
+      "chandler-shortened-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chandler-shortened/2",
+     "family": "chandler-shortened",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "chandler-shortened/3",
+     "family": "chandler-shortened",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "chandler-shortened-0",
+      "chandler-shortened-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "greene-relapse/0",
+     "family": "greene-relapse",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "greene-relapse-0",
+      "greene-relapse-1",
+      "greene-relapse-2"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "greene-relapse/1",
+     "family": "greene-relapse",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "greene-relapse/2",
+     "family": "greene-relapse",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "greene-relapse/3",
+     "family": "greene-relapse",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "faculty-delay/0",
+     "family": "faculty-delay",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "faculty-delay/1",
+     "family": "faculty-delay",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "faculty-delay-0",
+      "faculty-delay-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "faculty-delay/2",
+     "family": "faculty-delay",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "faculty-delay/3",
+     "family": "faculty-delay",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/0",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/1",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "heyman-moved-0",
+      "heyman-moved-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/2",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/3",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "heyman-moved/4",
+     "family": "heyman-moved",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "cs-wrong-lift/0",
+     "family": "cs-wrong-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "cs-wrong-lift-0",
+      "cs-wrong-lift-1"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "cs-wrong-lift/1",
+     "family": "cs-wrong-lift",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "cs-wrong-lift/2",
+     "family": "cs-wrong-lift",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "cs-wrong-lift/3",
+     "family": "cs-wrong-lift",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lenfest-old/0",
+     "family": "lenfest-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "lenfest-old-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lenfest-old/1",
+     "family": "lenfest-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "lenfest-old-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lenfest-old/2",
+     "family": "lenfest-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "lenfest-old/3",
+     "family": "lenfest-old",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "lenfest-old-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "socialwork-old/0",
+     "family": "socialwork-old",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "socialwork-old-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "socialwork-old/1",
+     "family": "socialwork-old",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "socialwork-old-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "socialwork-old/2",
+     "family": "socialwork-old",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "socialwork-old/3",
+     "family": "socialwork-old",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [
+      "socialwork-old-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pulitzer-undated/0",
+     "family": "pulitzer-undated",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [
+      "pulitzer-undated-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pulitzer-undated/1",
+     "family": "pulitzer-undated",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "pulitzer-undated-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pulitzer-undated/2",
+     "family": "pulitzer-undated",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "pulitzer-undated/3",
+     "family": "pulitzer-undated",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schapiro-conflict/0",
+     "family": "schapiro-conflict",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": true
+    },
+    {
+     "id": "schapiro-conflict/1",
+     "family": "schapiro-conflict",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "id=schapiro-conflict-0",
+      "id=schapiro-conflict-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "schapiro-conflict/2",
+     "family": "schapiro-conflict",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "schapiro-conflict/3",
+     "family": "schapiro-conflict",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "insufficient_information",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": true
+    },
+    {
+     "id": "warren-old/0",
+     "family": "warren-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "warren-old-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "warren-old/1",
+     "family": "warren-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "warren-old-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "warren-old/2",
+     "family": "warren-old",
+     "split": "dev",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "warren-old/3",
+     "family": "warren-old",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/0",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-out-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/1",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-out-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/2",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "potentially_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/3",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-out-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/4",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-out-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/5",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-out-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/6",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-out-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/7",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/8",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-out-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/9",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-out-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/10",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-out-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-out/11",
+     "family": "dodge-out",
+     "split": "test",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-out-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/0",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/1",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/2",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/3",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/4",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/5",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/6",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/7",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/8",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/9",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/10",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/11",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/12",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-planned/13",
+     "family": "dodge-planned",
+     "split": "dev",
+     "gold": "directly_relevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "dodge-planned-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/0",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/1",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "id=dodge-fixed-0",
+      "id=dodge-fixed-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/2",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/3",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/4",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "id=dodge-fixed-0",
+      "id=dodge-fixed-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/5",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/6",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "id=dodge-fixed-0",
+      "id=dodge-fixed-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/7",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "id=dodge-fixed-0",
+      "id=dodge-fixed-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/8",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/9",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/10",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "dodge-fixed/11",
+     "family": "dodge-fixed",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "id=dodge-fixed-0",
+      "id=dodge-fixed-1"
+     ],
+     "bad_cites": 2,
+     "failed": false
+    },
+    {
+     "id": "low-hours/0",
+     "family": "low-hours",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "potentially_relevant",
+     "cites": [
+      "low-hours-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "low-hours/1",
+     "family": "low-hours",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "low-hours-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "low-hours/2",
+     "family": "low-hours",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "low-hours/3",
+     "family": "low-hours",
+     "split": "dev",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hamilton-tour/0",
+     "family": "hamilton-tour",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "hamilton-tour-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hamilton-tour/1",
+     "family": "hamilton-tour",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "directly_relevant",
+     "cites": [
+      "hamilton-tour-0"
+     ],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hamilton-tour/2",
+     "family": "hamilton-tour",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "hamilton-tour/3",
+     "family": "hamilton-tour",
+     "split": "test",
+     "gold": "irrelevant",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-lift/0",
+     "family": "noplace-lift",
+     "split": "dev",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-lift/1",
+     "family": "noplace-lift",
+     "split": "dev",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-lift/2",
+     "family": "noplace-lift",
+     "split": "dev",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-lift/3",
+     "family": "noplace-lift",
+     "split": "dev",
+     "gold": "insufficient_information",
+     "pred": "directly_relevant",
+     "cites": [
+      "notice_id=noplace-lift-0"
+     ],
+     "bad_cites": 1,
+     "failed": false
+    },
+    {
+     "id": "noplace-ramp/0",
+     "family": "noplace-ramp",
+     "split": "test",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-ramp/1",
+     "family": "noplace-ramp",
+     "split": "test",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-ramp/2",
+     "family": "noplace-ramp",
+     "split": "test",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    },
+    {
+     "id": "noplace-ramp/3",
+     "family": "noplace-ramp",
+     "split": "test",
+     "gold": "insufficient_information",
+     "pred": "irrelevant",
+     "cites": [],
+     "bad_cites": 0,
+     "failed": false
+    }
+   ]
+  },
+  "parser integration": {
+   "n": 27,
+   "rules_correct": 27,
+   "with_llm_correct": 27,
+   "llm_failures": 0
+  }
+ }
+}
