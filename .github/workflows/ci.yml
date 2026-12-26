@@ -25,7 +25,7 @@ jobs:
       - run: pytest -q
       - name: Migrations match the models
         run: alembic -c server/alembic.ini upgrade head && alembic -c server/alembic.ini check
-        env: { DATABASE_URL: "sqlite:///./ci.db", PYTHONPATH: ".:engine" }
+        env: { DATABASE_URL: "sqlite:///./ci.db" }
 
   web:
     runs-on: ubuntu-latest
