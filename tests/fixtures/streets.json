@@ -1,0 +1,218 @@
+[
+ {
+  "the_geom": {
+   "type": "MultiLineString",
+   "coordinates": [
+    [
+     [
+      -73.96621585049198,
+      40.8048282657543
+     ],
+     [
+      -73.96631999800883,
+      40.804872195532404
+     ]
+    ]
+   ]
+  },
+  "segmentid": "166272",
+  "oft": "135990113610129690",
+  "onstreetname": "WEST  111 STREET",
+  "fromstreetname": "BROADWAY",
+  "tostreetname": "RIVERSIDE DRIVE",
+  "borough_code": "M",
+  "work_start_date": "2026-11-13T00:00:00.000",
+  "work_end_date": "2027-02-11T00:00:00.000",
+  "uniqueid": "309d1b9e757cbace452f4715e3cec34051bff140d835987ae2288c1a3157cb04",
+  "purpose": "DDC CONTRACTOR MAJOR RECONSTRUCTION-PROT"
+ },
+ {
+  "the_geom": {
+   "type": "MultiLineString",
+   "coordinates": [
+    [
+     [
+      -73.96621585049198,
+      40.8048282657543
+     ],
+     [
+      -73.96631999800883,
+      40.804872195532404
+     ]
+    ]
+   ]
+  },
+  "segmentid": "166272",
+  "oft": "135990113610129690",
+  "onstreetname": "WEST  111 STREET",
+  "fromstreetname": "BROADWAY",
+  "tostreetname": "RIVERSIDE DRIVE",
+  "borough_code": "M",
+  "work_start_date": "2026-12-01T00:00:00.000",
+  "work_end_date": "2026-12-25T00:00:00.000",
+  "uniqueid": "b226aae7cd98f907a28294a85214074cd66b0e2f36b064e79092b34bc021f6ea",
+  "purpose": "DDC CONTRACTOR MAJOR RECONSTRUCTION-PROT"
+ },
+ {
+  "the_geom": {
+   "type": "MultiLineString",
+   "coordinates": [
+    [
+     [
+      -73.96247493565726,
+      40.8048853800022
+     ],
+     [
+      -73.96520341054297,
+      40.80603607333008
+     ]
+    ]
+   ]
+  },
+  "segmentid": "166300",
+  "oft": "136030111710113610",
+  "onstreetname": "WEST  113 STREET",
+  "fromstreetname": "AMSTERDAM AVENUE",
+  "tostreetname": "BROADWAY",
+  "borough_code": "M",
+  "work_start_date": "2026-12-15T00:00:00.000",
+  "work_end_date": "2026-12-24T00:00:00.000",
+  "uniqueid": "6bd8e12916c80d8a6196a15a31ed4005bf7b3b800c6ef0d4b43b0632e36fec7c",
+  "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
+ },
+ {
+  "the_geom": {
+   "type": "MultiLineString",
+   "coordinates": [
+    [
+     [
+      -73.96247493565726,
+      40.8048853800022
+     ],
+     [
+      -73.96520341054297,
+      40.80603607333008
+     ]
+    ]
+   ]
+  },
+  "segmentid": "166300",
+  "oft": "136030111710113610",
+  "onstreetname": "WEST  113 STREET",
+  "fromstreetname": "AMSTERDAM AVENUE",
+  "tostreetname": "BROADWAY",
+  "borough_code": "M",
+  "work_start_date": "2026-12-15T00:00:00.000",
+  "work_end_date": "2026-12-24T00:00:00.000",
+  "uniqueid": "4b93a0b2bc568cf7152ea47449d463be5f5d97e61ab3620f7e3cd842cad10779",
+  "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
+ },
+ {
+  "the_geom": {
+   "type": "MultiLineString",
+   "coordinates": [
+    [
+     [
+      -73.96576398985388,
+      40.80545300636205
+     ],
+     [
+      -73.96585316067846,
+      40.805490349464975
+     ]
+    ]
+   ]
+  },
+  "segmentid": "166274",
+  "oft": "136010113610129690",
+  "onstreetname": "WEST  112 STREET",
+  "fromstreetname": "BROADWAY",
+  "tostreetname": "RIVERSIDE DRIVE",
+  "borough_code": "M",
+  "work_start_date": "2026-11-13T00:00:00.000",
+  "work_end_date": "2027-02-11T00:00:00.000",
+  "uniqueid": "6f25275cd53f27afe1250b9377965d55eef2f6e6f1fded7f6e8baf71f5601b0d",
+  "purpose": "DDC CONTRACTOR MAJOR RECONSTRUCTION-PROT"
+ },
+ {
+  "the_geom": {
+   "type": "MultiLineString",
+   "coordinates": [
+    [
+     [
+      -73.96576398985388,
+      40.80545300636205
+     ],
+     [
+      -73.96585316067846,
+      40.805490349464975
+     ]
+    ]
+   ]
+  },
+  "segmentid": "166274",
+  "oft": "136010113610129690",
+  "onstreetname": "WEST  112 STREET",
+  "fromstreetname": "BROADWAY",
+  "tostreetname": "RIVERSIDE DRIVE",
+  "borough_code": "M",
+  "work_start_date": "2026-12-01T00:00:00.000",
+  "work_end_date": "2026-12-25T00:00:00.000",
+  "uniqueid": "f955020b310c870e82af3dea9fec5185670b2e33528d3213ca908ddbda82dc0c",
+  "purpose": "DDC CONTRACTOR MAJOR RECONSTRUCTION-PROT"
+ },
+ {
+  "the_geom": {
+   "type": "MultiLineString",
+   "coordinates": [
+    [
+     [
+      -73.96520341054297,
+      40.80603607333008
+     ],
+     [
+      -73.96530851663766,
+      40.80608040052172
+     ]
+    ]
+   ]
+  },
+  "segmentid": "166301",
+  "oft": "136030111710113610",
+  "onstreetname": "WEST  113 STREET",
+  "fromstreetname": "AMSTERDAM AVENUE",
+  "tostreetname": "BROADWAY",
+  "borough_code": "M",
+  "work_start_date": "2026-12-15T00:00:00.000",
+  "work_end_date": "2026-12-24T00:00:00.000",
+  "uniqueid": "d21dff0b4c15ec7135adc800c882a7037502b56982013b7ebe5e27236ca46fd6",
+  "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
+ },
+ {
+  "the_geom": {
+   "type": "MultiLineString",
+   "coordinates": [
+    [
+     [
+      -73.96520341054297,
+      40.80603607333008
+     ],
+     [
+      -73.96530851663766,
+      40.80608040052172
+     ]
+    ]
+   ]
+  },
+  "segmentid": "166301",
+  "oft": "136030111710113610",
+  "onstreetname": "WEST  113 STREET",
+  "fromstreetname": "AMSTERDAM AVENUE",
+  "tostreetname": "BROADWAY",
+  "borough_code": "M",
+  "work_start_date": "2026-12-15T00:00:00.000",
+  "work_end_date": "2026-12-24T00:00:00.000",
+  "uniqueid": "82095e455124c83340747c9e29bb56ce23412509911615217e622db455b42e9b",
+  "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
+ }
+]

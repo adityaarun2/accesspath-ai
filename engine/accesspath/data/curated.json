@@ -1,0 +1,60 @@
+{
+  "about": "Statements quoted from official Columbia pages, as returned by a public search index on 2026-12-26. The pages refuse automated requests, so they were not opened and could have changed.",
+  "notices": [
+    {
+      "id": "cu-map-dodge-elevator", "source": "Columbia accessibility map",
+      "title": "Dodge elevator, College Walk to upper campus",
+      "text": "From 116th Street and Broadway, use Dodge elevator located on College Walk, west of Low Plaza.",
+      "entities": ["building:dodge-hall"], "feature": "dodge-elevator", "category": "access"
+    },
+    {
+      "id": "cu-map-dodge-entrance", "source": "Columbia accessibility map",
+      "title": "Dodge Hall access",
+      "text": "LeRoy Neiman Center for Print Services & Photography Labs/Dodge Hall: accessible via College Walk entrance with assistance from Public Safety.",
+      "entities": ["building:dodge-hall"], "feature": "college-walk-entrance", "category": "access"
+    },
+    {
+      "id": "cu-map-low-entrance", "source": "Columbia accessibility map",
+      "title": "Low Library access",
+      "text": "Low Rotunda (2nd floor Low Library) and Visitors Center (213 Low Library): accessible via northeast entrance of Low Library.",
+      "entities": ["building:low-library"], "feature": "northeast-entrance", "category": "access"
+    },
+    {
+      "id": "cu-map-lower-ramps", "source": "Columbia accessibility map",
+      "title": "Ramps from College Walk to lower campus",
+      "text": "From College Walk, use ramp adjacent to Pulitzer (Journalism) or ramp adjacent to Hamilton Hall.",
+      "entities": ["building:pulitzer-hall", "building:hamilton-hall"], "feature": "lower-campus-ramps", "category": "access"
+    },
+    {
+      "id": "cu-alert-hamilton-ramp", "source": "Columbia Facilities alerts archive",
+      "url": "https://operations.cufo.columbia.edu/accessibility-alerts",
+      "title": "Archived alert: ramp adjacent to Hamilton Hall closed",
+      "text": "The ramp adjacent to Hamilton Hall providing access between College Walk and lower campus will be temporarily closed to accommodate installation of scaffolding in the area. For access between College Walk and lower campus, please use the ramp adjacent to Pulitzer Hall.",
+      "entities": ["building:hamilton-hall"], "feature": "hamilton-ramp", "category": "ramp",
+      "published": null,
+      "note": "Listed in the archive among alerts from 2021 to 2023. History only, not a current closure."
+    },
+    {
+      "id": "cu-contact-facilities", "source": "Columbia Facilities",
+      "url": "https://operations.cufo.columbia.edu/",
+      "title": "Report an elevator, door opener or snow problem",
+      "text": "To report an elevator outage, nonoperating automatic door opener, or the need for snow removal, please contact Columbia University Facilities Management at 212-854-2222.",
+      "entities": [], "feature": "contact-facilities", "category": "access",
+      "published": null
+    },
+    {
+      "id": "cu-contact-alerts", "source": "Columbia Facilities",
+      "url": "https://operations.cufo.columbia.edu/accessibility-alerts",
+      "title": "Where Columbia posts access alerts",
+      "text": "Campus Operations and Disability Services provide access service alerts for issues impacting campus accessible routes, including elevator/lift outages and ramp closures for administrative or academic buildings on the Morningside campus and undergraduate residence halls.",
+      "entities": [], "feature": "contact-alerts", "category": "access",
+      "published": null
+    }
+  ],
+  "defaults": {
+    "url": "https://visit.columbia.edu/sites/default/files/content/Columbia%20Univ_Morningside_Accessibility%20Map_05-2019.pdf",
+    "published": "2019-05-01T00:00:00-04:00",
+    "retrieved": "2026-12-26T16:40:00-05:00",
+    "authority": 2, "status": "info", "origin": "curated"
+  }
+}

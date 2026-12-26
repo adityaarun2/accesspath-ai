@@ -1,0 +1,11 @@
+{
+  "about": "Invented notices for demonstration mode. None of these describe real conditions.",
+  "notices": [
+    {"text": "Dodge elevator on College Walk out of service\nThe Dodge elevator on College Walk is out of service while a part is replaced. We will post an update when it is back in service.", "days": {"published": -1, "starts": -1}},
+    {"text": "Butler Library main entrance ramp closed\nThe ramp at the Butler Library main entrance is closed for resurfacing. Please use the staffed side entrance; security will open the door.", "days": {"published": -3, "starts": -2, "ends": 4}},
+    {"text": "Lerner Hall elevator out of service\nThe Lerner Hall elevator is out of service.", "days": {"published": -9, "starts": -9}},
+    {"text": "Lerner Hall elevator back in service\nThe Lerner Hall elevator has been repaired and is back in service.", "days": {"published": -7, "starts": -7}},
+    {"text": "Wien Hall elevator maintenance\nThe Wien Hall elevator will be out of service for scheduled maintenance.", "days": {"published": -1, "starts": 6, "ends": 7}},
+    {"text": "Philosophy Hall entrance closed\nThe north entrance of Philosophy Hall is closed until further notice.", "days": {"published": -90, "starts": -90}}
+  ]
+}

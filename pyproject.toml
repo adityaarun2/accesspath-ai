@@ -1,0 +1,45 @@
+[project]
+name = "accesspath"
+version = "0.1.0"
+description = "Accessibility agent for Columbia's Morningside campus and the New York City subway"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["pydantic>=2.7", "numpy>=1.26", "tzdata"]
+
+[project.optional-dependencies]
+server = ["fastapi>=0.115", "uvicorn[standard]>=0.30", "httpx>=0.27", "sqlalchemy>=2.0", "alembic>=1.13", "psycopg[binary]>=3.2"]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11"]
+eval = ["scikit-learn>=1.5", "sentence-transformers>=3", "matplotlib>=3.9", "httpx>=0.27"]
+
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["engine"]
+
+[tool.setuptools.package-data]
+accesspath = ["data/*.json", "data/embedding/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["engine", "."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["engine", "."]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "S", "SIM", "RUF"]
+ignore = ["E501", "RUF001", "RUF002", "RUF003", "S311", "B008"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S105", "S106"]
+"evaluation/*" = ["S101", "S603", "S607"]
+
+[tool.mypy]
+python_version = "3.12"
+mypy_path = "engine"
+packages = ["accesspath"]
+ignore_missing_imports = true
