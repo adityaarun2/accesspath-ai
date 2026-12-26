@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f8f9f6;
+  --color-ink: #15231d;
+  --color-muted: #50615a;
+  --color-accent: #176b50;
+  --color-accent-deep: #0f4e3a;
+  --color-mist: #e4f1e9;
+  --color-line: #cdd6cf;
+  --color-field: #7c8c84;
+  --color-warn: #8a4d00;
+  --color-stop: #a42d2d;
+  --font-sans: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Instrument Serif", ui-serif, Georgia, serif;
+}
+
+html {
+  color-scheme: light;
+  scroll-padding-top: 1.5rem;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+::placeholder {
+  color: #66756d;
+  opacity: 1;
+}
+
+h1,
+h2 {
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-12 cursor-pointer items-center justify-center rounded-lg bg-accent px-6 font-semibold text-white hover:bg-accent-deep;
+  }
+  .btn-quiet {
+    @apply inline-flex min-h-12 cursor-pointer items-center justify-center rounded-lg border border-field bg-white px-5 font-semibold text-ink hover:border-accent hover:text-accent-deep;
+  }
+  .link {
+    @apply cursor-pointer font-semibold text-accent-deep underline decoration-line decoration-2 underline-offset-4 hover:decoration-accent;
+  }
+  .field {
+    @apply min-h-12 w-full rounded-lg border border-field bg-white px-4 text-base text-ink;
+  }
+  .label {
+    @apply mb-1.5 block font-semibold;
+  }
+}
+
+.route {
+  stroke-dasharray: 1;
+  animation: draw 1.8s ease-out both;
+}
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .btn,
+  .btn-quiet {
+    border: 1px solid ButtonText;
+  }
+}
