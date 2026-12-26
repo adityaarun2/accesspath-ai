@@ -173,12 +173,14 @@ def route(
         fail.reason = ("No step-free path to this building is mapped from there"
                        f"{' within your walking limit' if max_metres else ''}.")  # fmt: skip
         return fail
-    metres, path = hit
+    _, path = hit
     edges = [g.edge(a, b) for a, b in itertools.pairwise(path)]
     features = [e.feature for e in edges if e.feature]
+    # The elevator link's length is a routing cost, not a distance anyone walks.
+    walked = sum(e.metres for e in edges if not e.feature)
     door = next(d for d in doors if d["node"] == path[-1])
     return RouteResult(
-        found=True, origin=origin, destination=place.name, distance_m=round(metres / 10) * 10,
+        found=True, origin=origin, destination=place.name, distance_m=walked,
         entrance=_door_name(door), uses=features, steps=_describe(origin, place.name, _door_name(door), edges),
         entrance_confirmed=door["wheelchair"] in {"yes", "designated"},
         line=[g.pos[n] for n in path],

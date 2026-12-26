@@ -139,7 +139,7 @@ class RouteResult(BaseModel):
     found: bool
     origin: str
     destination: str
-    distance_m: int | None = None
+    distance_m: float | None = None
     entrance: str | None = None
     entrance_confirmed: bool = False
     uses: list[str] = Field(default_factory=list)
