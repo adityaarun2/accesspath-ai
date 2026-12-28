@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T06:29:19.371253-05:00",
+ "generated": "2026-12-28T17:27:49.344908-05:00",
  "sources": [
   {
    "id": "mta",
    "name": "MTA elevator status",
    "url": "https://www.mta.info/elevator-escalator-status",
    "status": "ok",
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "detail": null
   },
   {
@@ -14,7 +14,7 @@
    "name": "NYC street closures",
    "url": "https://data.cityofnewyork.us/Transportation/Street-Closures-due-to-construction-activities-by-/i6b5-j7bu",
    "status": "ok",
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "detail": null
   },
   {
@@ -45,7 +45,7 @@
    "ends": "2027-01-27T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "All elevators at this station are out of service for replacement. For F, take a Jamaica-bound Q43 bus to Sutphin Blvd/91 Av for the Sutphin Blvd/Archer Av/JFK Airport E/J/Z station. Take a Manhattan-bound E and transfer to F at Kew Gardens-Union Tpke or at Lexington Av-53 St.",
    "note": null
@@ -68,7 +68,7 @@
    "ends": "2027-01-27T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the platform: Exit station into the LIRR concourse and take the elevator to street. Then proceed to the SE corner of Pacific St and 4th Ave to re-enter station and see a station agent to enter through the faregate if you wish to transfer to D/N/R/4/5. \n\nOr, take a Manhattan-bound 2 or 3 to Fulton St and transfer across the platform to a Brooklyn-bound 2 or 3 to Atlantic Av-Barclays Ctr. \n\nIf you are on the mezzanine: \nTo exit to street, proceed to elevators toward Flatbush Av-bound 2 and New Lots Av bound 3. Follow signs to exit at Pacific St and 4 Av. \nTo transfer to a Manhattan-bound 2 or 3, take a Manhattan-bound 4 or 5 to Borough Hall and transfer to the 2 or 3 via passageway.",
    "note": "Another elevator covers the same path."
@@ -91,7 +91,7 @@
    "ends": "2027-01-27T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "To exit the platform: Take a Manhattan-bound B or Q to DeKalb Av. Transfer to a 95 St-bound R to Atlantic Av-Barclays Ctr where stair-free transfers are available to D, N, Flatbush Av-bound 2, New Lots Av-bound 3, and 4/5. For Manhattan-bound 2/3, take a Manhattan-bound 4/5 to Borough Hall and transfer for 2/3. \n\nIf you are in the mezzanine: For B/Q, take a Manhattan-bound R to DeKalb Av and transfer to B/Q.",
    "note": null
@@ -114,7 +114,7 @@
    "ends": "2027-01-26T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Take a Bay Ridge-bound B16 bus to Caton Av/St. Pauls Pl. Proceed south along E 18 St for the Church Av B/Q station.\n\nIf you are on the platform: Take a Coney Island-bound Q or Brighton Beach-bound B to Church Av. Exit the station and proceed north along E 18 St to Caton Av/St. Pauls Pl. Take a Lefferts Gardens-bound B16 bus to Ocean Av/Lincoln Rd.",
    "note": null
@@ -137,7 +137,7 @@
    "ends": "2027-01-26T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Proceed south along Broadway to 66 St – Lincoln Center for downtown 1 service. Transfer at Times Sq – 42 St for 2/3. \n\nIf you are on the platform: Take a downtown 1 to 66 St – Lincoln Center. Exit the station and proceed north along Broadway to 72 St.",
    "note": null
@@ -160,7 +160,7 @@
    "ends": "2027-01-26T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Take a Bay Ridge-bound B16 bus to Caton Av/St. Pauls Pl. Proceed south along E 18 St for the Church Av B/Q station. For S, take a Manhattan-bound B or Q and transfer at Prospect Park.\n\n\nIf you are on the platform: Take a Manhattan-bound B or Q to Atlantic Av-Barclays Center and then transfer to a Brighton Beach-bound B or Coney Island-bound Q to Church Av. Exit the station and proceed north along E 18 St to Caton Av/St. Pauls Pl. Take a Lefferts Gardens-bound B16 bus to Ocean Av/Lincoln Rd.",
    "note": null
@@ -183,7 +183,7 @@
    "ends": "2027-01-26T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Proceed south along Broadway to 66 St – Lincoln Center for uptown 1 service. Transfer at 72 St for 2/3.\n\nIf you are on the platform: Take an uptown 1/2/3 to 96 St and take a downtown 1 to 66 St – Lincoln Center. Exit the station and proceed north along Broadway to 72 St.",
    "note": null
@@ -207,7 +207,7 @@
    "ends": "2027-01-23T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "For Manhattan-bound E/F/M/R service from the mezzanine: Take a Queens-bound E/F/M/R to Forest Hills-71 Av and then transfer to a Manhattan-bound E/F/M/R. \n\nOr, take a Manhattan-bound 7 to Queensboro Plaza and proceed east along Queens Plaza S to the Queens Plaza E/F/R station. \n\nTo exit the platform: Take a Manhattan-bound E/F/R to Queens Plaza and then transfer to a Queens-bound E/F/R to Jackson Hts-Roosevelt Av.",
    "note": null
@@ -230,7 +230,7 @@
    "ends": "2027-01-23T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "All elevators at this station are out of service for replacement. To exit, take a Manhattan-bound F to Kew Gardens-Union Tpke and transfer to a Jamaica Center-bound E to Sutphin Blvd/Archer Av/JFK Airport. Exit the station and proceed north to the SW corner of Archer Av/Sutphin Blvd. Take a Floral Park-bound Q43 bus to Hillside Av/180 St.",
    "note": null
@@ -254,7 +254,7 @@
    "ends": "2027-01-23T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "For Queens-bound E/F/M/R service from the mezzanine: Take a Manhattan-bound E, F or R to Queens Plaza and then transfer to a Queens-bound E, F, or R. \n\nTo exit: Take an E/F/M/R to Forest Hills-71 Av and transfer to a Manhattan-bound E/F/M/R to Jackson Hts-Roosevelt Av.",
    "note": null
@@ -277,7 +277,7 @@
    "ends": "2027-01-23T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "All elevators at this station are out of service for replacement. To exit, see conductor in the accessible boarding area for assistance. Confirm with conductor that the F train will remain in service and return to Manhattan. Take a Manhattan-bound F to Kew Gardens-Union Tpke and transfer to a Jamaica Center-bound E to Sutphin Blvd/Archer Av/JFK Airport. Exit the station and proceed north to the SW corner of Archer Av/Sutphin Blvd. Take a Floral Park-bound Q43 bus to Hillside Av/180 St.",
    "note": null
@@ -300,7 +300,7 @@
    "ends": "2027-01-22T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "Both elevators at this station are out of service for replacement. \n\nIf you are on the Manhattan-bound platform: Take a Manhattan-bound 3 to Eastern Pkwy. Proceed north along Washington Av to St. Johns Pl and take a Crown Heights-bound B45 bus to St. Johns Pl/Utica Av. Proceed south along Utica Av to Eastern Pkwy. \n\nIf you are on the New Lots Av-bound platform: See conductor in accessible boarding area for assistance. Take a Manhattan-bound 4 to Atlantic Av-Barclays Ctr and then take a New Lots Av-bound 3 or a Flatbush Av-bound 2 to Eastern Pkwy. Proceed north along Washington Av to St. Johns Pl and take a Crown Heights-bound B45 bus to St. Johns Pl/Utica Av. Proceed south along Utica Av to Eastern Pkwy.",
    "note": null
@@ -323,7 +323,7 @@
    "ends": "2027-01-22T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the uptown A/C/E platform: For B, D, F or M, use ramps to access downtown A, C, E platform. Then take the elevator to the lower level to take a downtown B, D, F or M to Broadway-Lafayette St. For uptown B, D, F or M, use elevators at B’way-Lafayette St to transfer for uptown service.  \n\nIf you are on the transfer mezzanine: For uptown B, D, F, M, take a downtown B, D, F or M to B’way-Lafayette St and use elevators to transfer to an uptown B, D, F or M. For uptown A, C, take a downtown A or C to Fulton St, cross platform, and transfer to an uptown A or C. For uptown E, take a downtown E to World Trade Center, cross platform, and transfer to an uptown E. \n\nIf you are on the uptown B/D/F/M platform: To exit to street, take an uptown B, D, F or M to 34 St-Herald Sq. Use elevators to transfer to a downtown B, D, F or M to W 4 St or exit station and take a downtown M1, M2, M3, or M55 bus (33 St and 5 Av) to 8 St and 5 Av. To transfer to A or C, take an uptown B or D to 59 St-Columbus Circle.",
    "note": null
@@ -346,7 +346,7 @@
    "ends": "2027-01-22T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "Both elevators at this station are out of service for replacement. For 3/4 service, take a Downtown Brooklyn-bound B45 bus (NE corner of St Johns Pl/Utica Av) to Sterling Pl/Washington Av. Proceed south to Eastern Parkway for Manhattan-bound 2/3 service. For 4, transfer at Borough Hall.",
    "note": null
@@ -369,7 +369,7 @@
    "ends": "2027-01-22T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Cross Nostrand Av and use elevator to take a Manhattan-bound 2 to Eastern Parkway. Then, use elevators to transfer to a Flatbush Av-bound 2. Or, take a Sheepshead Bay-bound B44 bus or B44 SBS (Church Av and Nostrand Av) to Flatbush Av. If you are on the platform: Take a Brooklyn-bound 2 or 5 to Flatbush Av, then either: Remain on the train or proceed to the opposite platform to transfer to a Manhattan-bound 2 or 5 to Church Av. Or, use the elevator to exit the station and take a Williamsburg-bound B44 bus or B44 SBS (Nostrand Av and Flatbush Av) to Church Av (at Rogers Av on B44 SBS; at New York Av on B44). Then proceed to Nostrand Av and Church Av.",
    "note": null
@@ -392,7 +392,7 @@
    "ends": "2027-01-21T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: \nFor Bay Ridge-95 St-bound R service:\nTake a Downtown Brooklyn-bound B41, B45, B67 bus to Livingston St & Jay St. Proceed north along Jay St and enter the Jay St – MetroTech station for Bay Ridge-95 St-bound R.\nAlternatively, proceed to Nevins St and Livingston St and take a Canarsie-bound B103 bus to 4 Av / Dean St. Enter the Atlantic Av-Barclays Center station via EL301 and take a Bay Ridge-95 St-bound R. \nFor Brighton Beach/Coney Island B/Q service: \nTake a Downtown Brooklyn-bound B41, B45, B67 bus to Livingston St & Jay St. Proceed north along Jay St and enter the Jay St – MetroTech station. Take a Bay Ridge – 95 St-bound R to DeKalb Av and transfer cross platform for onward B, Q service.\n\nFor northbound service:\nFor Manhattan-bound B: \nTake a Downtown Brooklyn-bound B41, B45, B67 bus to Livingston St & Jay St. Proceed north along Jay St and enter the Jay St – MetroTech station. Take a Bay Ridge – 95 St-bound R to DeKalb Av and transfer to a Brighton Beach-bound B or Coney Island-bound Q. Transfer at Atlantic Av to a Manhattan-bound B or Q. \n\nFor Manhattan-bound R/Q: \nTake a Downtown Brooklyn-bound B41, B45, B67 bus to Livingston St & Jay St. Proceed north along Jay St and enter the Jay St – MetroTech station for Manhattan-bound R. Transfer at 14 St – Union Sq for onward Q service. \n\nIf you are on the mezzanine: Take a Bay Riddge-95 St-bound R to Atlantic Av-Barclays Ctr. Exit the station and proceed north along 4 Av and then north along Flatbush Av to DeKalb Av.",
    "note": null
@@ -415,7 +415,7 @@
    "ends": "2027-01-21T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "To exit the Manhattan-bound platform, take a Manhattan-bound R to Jay St – MetroTech. Exit the station and proceed south to the SW corner of Fulton St and Jay St. Take a Ridgewood-bound B38 or B52 to Fulton St/Bond St. \nAlternatively, take a Manhattan-bound B to Broadway-Lafayette and transfer to a Brooklyn-bound D to Atlantic Av-Barclays Center. Exit the station and take a downtown Brooklyn/Cadman Plaza-bound B41 bus to Livingston St/Nevins St. \n\nIf you are on the mezzanine: Take a Bay Ridge-bound R to Atlantic Av-Barclays Ctr and then transfer to a Manhattan-bound R.",
    "note": null
@@ -438,7 +438,7 @@
    "ends": "2027-01-21T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "This elevator is out of service for replacement. \n\nFor L service from the mezzanine: \nFollow signs to take an uptown N/Q/R/W to 34 St-Herald Sq. Transfer to a downtown F or M to 14 St and use elevator & OMNY transfer validators to transfer to L.\n\nTo exit from the platform: \nTake an 8 Av-bound L to 6 Av and use elevators to exit the station. Then, take a LES-bound M14A or M14D to 4 Av.\nFor access to N/Q/R/W, transfer at 14 St/6 Av to an uptown F or M to 34 St-Herald Sq and use elevators to transfer to the N/Q/R/W in either direction.",
    "note": null
@@ -461,7 +461,7 @@
    "ends": "2027-01-21T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "To exit from Bay Ridge/Coney Island-bound platform:\nTake a Bay Ridge-95 St-bound R to Atlantic Av-Barclays Ctr and transfer to a Manhattan-bound R to DeKalb Av. \n\nIf you are on the mezzanine: Take a Manhattan-bound R to Jay St-MetroTech and transfer to a Bay Ridge-bound R.",
    "note": null
@@ -485,7 +485,7 @@
    "ends": "2027-01-20T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the platform: Take a downtown F/M to W 4 St - Washington Sq and transfer to an uptown F/M to 14 St.\n\nIf you are on the F/M downtown mezzanine: Exit the station. Cross 6 Av and re-enter the station via EL611 for L, uptown F/M, and 1/2/3.  For downtown F/M, take an uptown F/M to 34 St - Herald Sq and transfer to downtown service.",
    "note": null
@@ -509,7 +509,7 @@
    "ends": "2027-01-20T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the F/M uptown mezzanine: Exit the station. Then, proceed to 16 St and take a Harlem 147 St-bound M7 to 34 St to access the 34 St - Herald Sq station.\n\nIf you are on the F/M uptown platform: Take an uptown F/M to Herald Sq and transfer to a downtown F/M to 14 St.",
    "note": null
@@ -533,7 +533,7 @@
    "ends": "2027-01-20T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Proceed one avenue east to 6 Av and re-enter the station using EL612 (NW corner of 14 St and 6 Av). Use passageway for access to 1/2/3. \n\nIf you are in the mezzanine: Use passageway towards L/F/M to exit via EL612. Proceed one avenue west to 7 Av.",
    "note": null
@@ -557,7 +557,7 @@
    "ends": "2027-01-20T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the lower mezzanine: Use nearby EL610 to access L platform. Then, use EL609 (follow signage for uptown F/M) and EL611 to exit the station. For downtown F/M, take an uptown F/M to 34 St - Herald Sq and transfer to downtown service.\n\nOr, use the passageway towards the 1/2/3 and exit the station via EL615.\n\nIf you are on the F/M downtown mezzanine: Take a downtown F/M to W 4 St - Washington Sq and transfer to an  uptown F/M to 14 St.\n\nIf you are on the street: Cross 6 Av and re-enter the station via EL611 for  L, uptown F/M, and 1/2/3. For downtown F/M, take an uptown F/M to 34 St - Herald Sq and transfer to downtown service.",
    "note": null
@@ -581,7 +581,7 @@
    "ends": "2027-01-19T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: \nUse the elevator at the other side of the station booth to exit the station. Then take a Lower East Side-bound M14A bus or M14D bus to 6 Av for the 14 St - 6 Av L station.\n \nIf you are on the L platform: \nTake a Brooklyn-bound L to 6 Av. Use elevators to exit the station and take an Abingdon Sq-bound M14A bus or Chelsea Piers-bound M14D bus (NW corner of 14 St and 6 Av) to 8 Av.",
    "note": null
@@ -605,7 +605,7 @@
    "ends": "2027-01-19T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "Elevators at this station are out of service for replacement. Read on for alternatives:\n\nIf you are on the mezzanine:\nExit through the faregates and use the elevator to exit the station. Then take a Lincoln Center-bound M20 bus to 34 St-Penn Station for downtown A, C or E service. \n\nIf you are on the downtown A/C/E platform:\nTake a downtown A, C or E to W 4 St and transfer to a 44 St-bound M55 bus (6 Av/Waverly Pl) to 16 St, then transfer to an Abingdon Sq-bound M14A bus or Chelsea Piers-bound M14D bus (14 St and Irving Pl) to 8 Av.",
    "note": null
@@ -628,7 +628,7 @@
    "ends": "2027-01-19T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "This elevator is out of service for replacement. Read on for alternatives: \nIf you are on the mezzanine: Take an uptown N, Q, R or W to 34 St-Herald Sq and use elevators to transfer to a downtown N, Q, R or W. Or, exit station and take a westbound M14A or M14D bus to 14 St and 6 Av and transfer to a northbound M7 or M55 bus to 34 St-Herald Sq. If you are on the platform: Take a downtown R or W to City Hall, see agent to cross the platform and transfer to an uptown R or W to 14 St-Union Sq.",
    "note": null
@@ -651,7 +651,7 @@
    "ends": "2027-01-19T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Proceed north along 6 Av or take an uptown M55 bus (across 3rd St) to 12 St for the 14 St F/M/L station. For downtown F/M, enter at the NW corner of 14 St & 6 Av. For uptown F/M, enter at the NE corner of 14 St & 6 Av. For A/C/E, take a downtown F/M to W 4 St and transfer to A/C/E. \n\nIf you are on the mezzanine: See a station agent to re-enter through the faregate and take a downtown C/E to Spring St. Exit the station and proceed north along 6 Av to W 4 St.",
    "note": null
@@ -674,7 +674,7 @@
    "ends": "2027-01-16T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "This elevator is out of service for replacement.\n\nFor N/Q/R/W/L:\nTake a Chelsea Piers-bound M14D or Abingdon Sq-bound M14A to 6 Av for 14 St F/M and 6 Av L station. For N/Q/R/W service, take an uptown F or M train to 34 St-Herald Sq and use elevators to transfer to the N/Q/R/W in either direction.\n\nTo exit from the mezzanine:\nSee a station agent to re-enter through faregate and take an uptown N/Q/R/W to 34 St-Herald Sq. Use elevators to exit the station, travel to 36 St and 5 Av and take a Soho-bound M1 or East Village-bound M2 or M3 to 14 St.",
    "note": null
@@ -698,7 +698,7 @@
    "ends": "2027-01-16T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: \nTake an uptown Q to 72 St and transfer across the platform to a downtown Q to Times Sq-42 St. Or, exit station and take a downtown M7 or M20 bus to 34 St/7 Av. 34 St-Herald Sq is one block east. \n\nIf you are on the platform: \nTake a downtown N,Q,R or W to 34 St-Herald Sq then either: Use elevators to transfer to an uptown N, Q, R or W to Times Sq-42 St. Or, exit station and take the M5, M7, or M55 (6 Av between 34 St and 35 St) to 42 St. Times Sq-42 St is one block west.",
    "note": null
@@ -722,7 +722,7 @@
    "ends": "2027-01-16T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "This elevator is out of service for replacement. Read on for alternatives:\nIf you are on the mezzanine: Take a downtown A, C or E to W 4 St and use ramps to transfer to an uptown A, C or E. \nIf you are on the uptown A/C/E platform: Take an uptown A to 34 St-Penn Station and transfer across the platform to a downtown A to 14 St.",
    "note": null
@@ -746,7 +746,7 @@
    "ends": "2027-01-16T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: \nFor F, take a West Side-bound M50 bus (E 49 St at Lexington Av) to 6 Av for the 47-50 Sts Rockefeller Ctr B/D/F/M station. \nFor E, take a West Side-bound M50 bus (E 49 St at Lexington Av) to 8 Av for the 50 St C E station (accessible downtown only). For uptown E, take a downtown C or E and transfer at 42 St/Port Authority. \n\nIf you are on the E/F platform: \nTake a downtown F to 47-50 Sts-Rockefeller Ctr. Exit station and take an East Side-bound M50 bus (50 St at 6 Av) to Lexington Av. Or, take a downtown E to 50 St. Exit station and take an East Side-bound M50 bus (50 St at 8 Av) to Lexington Av.",
    "note": null
@@ -769,7 +769,7 @@
    "ends": "2027-01-15T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the platform: \nProceed down the passageway to exit through the faregate and use elevator to exit the station. Then, proceed north on 4 Av and turn right on Atlantic Av and use elevator to re-enter the station near Barclays Center. Or, take a Brooklyn-bound 2 or 3 to Eastern Parkway and use elevators to transfer to an Manhattan-bound 2 or 3 to Atlantic Av. \n\nIf you are on the mezzanine: \nFor Brooklyn-bound 2/3 service, use the elevator in this passageway that serves the Manhattan-bound 2 or 3. Then either: \nExit station into the LIRR concourse and take the elevator to street and proceed to the SE corner of Pacific St and 4th Ave to re-enter station. See a station agent to enter through faregate and proceed up ramp at the other end of the mezzanine to the Brooklyn-bound 2/3 platform. \nOr, take a Manhattan-bound 2 or 3 to Fulton St and transfer across the platform for Brooklyn-bound 2/3 service.",
    "note": "Another elevator covers the same path."
@@ -792,7 +792,7 @@
    "ends": "2027-01-15T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the platform: \nTake a Manhattan-bound 4 or 5 to Fulton St and use elevators to transfer to a Brooklyn-bound 2 or 3 to Atlantic Av-Barclays Ctr. \n\nIf you are on the mezzanine: \nFor Manhattan-bound 4/5 service, use the elevator in this passageway to take a Manhattan-bound 2 or 3 to Borough Hall, and use the passageway to transfer to a Manhattan-bound 4 or 5. \nFor Utica Av-bound and Flatbush Av-bound service, use the elevator in this passageway to take a New Lots Av-bound 3 for service to Utica Av, or a Flatbush Av-bound 2 for service to Church Av and Flatbush Av.",
    "note": null
@@ -815,7 +815,7 @@
    "ends": "2027-01-15T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the D platform: Take a Manhattan-bound D to Bay Pkwy and use the elevator to exit the station. Then take a Coney Island-bound B82 bus (Bay Pkwy and 86 St) to Mermaid Av and Stillwell Av. If you are on the overpass: Take the elevator at the other end of the overpass to the N platform and exit the station via the ramp. Then take a Spring Creek Towers-bound B82 bus (Stillwell Terminal Bus Loop) to Bay Pkwy and 86 St for the D at Bay Pkwy.",
    "note": null
@@ -838,7 +838,7 @@
    "ends": "2027-01-15T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the N platform: Exit the station via the ramp and take a Spring Creek Towers-bound B82 bus (Stillwell Terminal Bus Loop) to Bay Pkwy and 86 St for the D at Bay Pkwy. If you are on the overpass: Take a Manhattan-bound D to Bay Pkwy and use the elevator to exit the station. Then take a Coney Island-bound B82 bus (Bay Pkwy and 86 St) to Mermaid Av and Stillwell Av.",
    "note": null
@@ -861,7 +861,7 @@
    "ends": "2027-01-14T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "All elevators at this station are out of service for replacement.\n\nFor 4 train service: Take a Mott Haven-bound Bx32 to Morris Av and 170 St. Transfer to a George Washington Bridge-bound Bx11 to the 170 St (4) station for Manhattan-bound 4 service.\n \nFor access to Yankee Stadium-161 St: Proceed east to Grand Concourse and Fordham Rd. Take a Mott Haven-bound Bx1 or Bx2 to Grand Concourse / E 161 St. Note that elevators at this station are also out of service for replacement. \n\nReduced Fare Customers Only: Take a Bay Plaza-bound Bx12 SBS to East Fordham Rd / 3 Av to access the Fordham Metro-North station and board a Grand-Central bound train. Transfer at either 125 St or Grand Central for onward 4, 5, 6 service. You must present your Reduced Fare OMNY or MetroCard to use this service.",
    "note": null
@@ -884,7 +884,7 @@
    "ends": "2027-01-14T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "This elevator is out of service for replacement. Read on for travel alternatives. \n\nIf you are on the mezzanine: Take a downtown A, C, B or D to 59 St-Columbus Circle and use elevators to transfer to an uptown A, C, B or D.\n\nIf you are on the platform: Take an uptown A or C to 168 St, and then: Use elevators to transfer to a downtown A or C to 125 St. Or, use elevators to exit the station and take an East Village-bound M3 bus (Broadway and 168 St) to St. Nicholas Av and 125 St or Manhattanville-bound M100 (Broadway and W 168 St) to St. Nicholas Av and 124 St.",
    "note": null
@@ -907,7 +907,7 @@
    "ends": "2027-01-14T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "All elevators at this station are out of service for replacement. If you are on the platform, take a Manhattan-bound train to 170 St. Then, proceed to E 170 St and Morris Av and transfer to a Kingsbridge V A Hospital-bound Bx32 to Jerome Av/E Fordham Rd.",
    "note": null
@@ -930,7 +930,7 @@
    "ends": "2027-01-14T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "All elevators at this station are out of service for replacement. If you are on the platform, take a Woodlawn-bound 4 to Woodlawn. Take a Manhattan-bound (train becomes Manhattan-bound after Woodlawn) train to 170 St. Then, proceed to E 170 St and Morris Av and transfer to a Kingsbridge V A Hospital-bound Bx32 to Jerome Av/E Fordham Rd.",
    "note": null
@@ -953,7 +953,7 @@
    "ends": "2027-01-13T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: \nUse the nearby elevators to take a Manhattan-bound R to Jay St-MetroTech and transfer across the platform to a 95 St-Bay Ridge-bound R to Atlantic Av-Barclays Ctr. \n\nIf you are on the platform: \nTake a Brooklyn-bound N or R to 59 St and use elevators to transfer to an Manhattan-bound N or R to Atlantic Av-Barclays Ctr.",
    "note": null
@@ -976,7 +976,7 @@
    "ends": "2027-01-13T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: \nTo Manhattan, proceed down the passageway and take the B, Q, 2, 3, 4 or 5 instead. \n\nIf you are on the platform: \nTake an Manhattan-bound R to Jay St-MetroTech and transfer across the platform to a Bay Ridge-95 St-bound R to Atlantic Av-Barclays Ctr. Or, exit at Jay St and take a Canarsie-bound B103 bus (Livingston St and Nevins St) to 4 Av and Pacific St, or a B41, B45, B67 or B103 LTD bus to Atlantic Av-Barclays Ctr.",
    "note": null
@@ -999,7 +999,7 @@
    "ends": "2027-01-13T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Take a downtown M55 bus (Broadway and Walker St) to Warren St. Then proceed east to Brooklyn Bridge-City Hall 4/5/6 station. If you are at the platform:  Contact a station agent to re-enter through the faregate and take a downtown 6 to Brooklyn Bridge-City Hall. Then use elevators to transfer to an uptown 6 to Canal St.",
    "note": null
@@ -1022,7 +1022,7 @@
    "ends": "2027-01-12T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street, either:\nCross Broadway and take an uptown 1 train to 72 St. Then, use elevators to transfer to a downtown 1 train. \nOr, take an uptown M5/M5 LTD, M7, or M104 bus (66 & Broadway) to 72 St. Enter the 72 St 1/2/3 station at Broadway and 72 St for uptown 1 service. \n\nIf you are on the mezzanine/platform:\nUse a Help Point or ask a Station Agent to re-enter the station via the AutoGate. Take a downtown 1 to the 59 St-Columbus Circle A/B/C/D/1 station and use elevators to transfer to an uptown 1 to 66 St.",
    "note": null
@@ -1046,7 +1046,7 @@
    "ends": "2027-01-12T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the Manhattan-bound platform: \nTake a Manhattan-bound 7 to 61 St-Woodside then either: \nTransfer to a Flushing-Main St-bound 7 to 74 St-Broadway. \nOr, exit station and take LaGuardia Airport-bound Q70 SBS bus or Rockaway Park-bound Q53 SBS bus (Roosevelt Av at 62 St) to Jackson Hts-Roosevelt Av/74 St-Broadway. \n\nIf you are on the Manhattan-bound 7 Mezzanine: \nExit the station and take a Woodside-bound Q70 SBS or Q53 SBS bus to 61 St/Roosevelt Av for the 61 St-Woodside 7 station.",
    "note": null
@@ -1070,7 +1070,7 @@
    "ends": "2027-01-12T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: Take an uptown 1/2/3 to 34 St - Penn Station and transfer to a downtown 1/2/3 to 14 St.\n\nIf you are on the platform: Take a downtown 1/2/3 train to Chambers St and transfer to an uptown 1/2/3 to 14 St.",
    "note": null
@@ -1094,7 +1094,7 @@
    "ends": "2027-01-12T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: Take a downtown 1/2/3 to Chambers St and transfer to an uptown 1/2/3. \n\nIf you are on the platform: Take an uptown 1/2/3 to 34 St - Penn Station and transfer to a downtown 1/2/3 to 14 St.",
    "note": null
@@ -1117,7 +1117,7 @@
    "ends": "2027-01-09T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Take an uptown M1 bus (Centre St and Broome St) to E Houston St for Bleecker St 6 Station. If you are at the platform:  See a station agent to re-enter through the faregate and take a downtown 6 to Brooklyn Bridge-City Hall. Then use elevators to transfer to an uptown 6 to Canal St.",
    "note": null
@@ -1140,7 +1140,7 @@
    "ends": "2027-01-09T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the platform: \nTake an uptown N,Q, R, or W to 34 St-Herald Sq and use elevators to transfer to a downtown F or M to 14 St. Use elevators to transfer to a downtown F or M to 14 St. Use elevators to exit the station and take an LES-bound M14A or M14D to 4 Av.  \n\nIf you are on the mezzanine: \nTake a downtown R or W (N overnight) to City Hall, see agent to cross the platform and transfer to an uptown R or W (N overnight).Transfer to N or Q at 14 St-Union Sq.",
    "note": null
@@ -1163,7 +1163,7 @@
    "ends": "2027-01-09T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "For B, D, F, M, use ramps to access uptown A, C, E platform.\nUse the elevator to transfer to an uptown B,D,F, or M to 34 St-Herald Sq. For downtown B, D, F, M, use the elevators at 34 St-Herald Sq to transfer to downtown service. For downtown B, D, F, M, take an uptown B, D, F, M to 34 St-Herald Sq and use elevators to transfer to a downtown B, D, F, M.\nFor downtown A, C, or E, take an uptown A,C, or E to 14 St and use elevators to transfer to a downtown A, C, or E. To exit the station, take a downtown B,D,F, or M to B’way-Lafayette St. Then use elevators and transfer to uptown B,D,F, or M to W 4 St, or exit the B’way-Lafayette St station and take a westbound M21 bus (Houston St and Crosby St) to Houston St and 6 Av. Transfer to an uptown M55 bus to 3 St and 6 Av.\nFor the A or C, take a downtown F to Jay St-MetroTech and transfer across the platform for Brooklyn-bound service.",
    "note": null
@@ -1187,7 +1187,7 @@
    "ends": "2027-01-09T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are at street level: Take a Lower East Side-bound M14A bus or M14D bus to 6 Av for L and F/M service. For A/C/E, take a downtown F/M to W 4 St and transfer to A/C/E.\n\nIf you are in the mezzanine: Take a Brooklyn-bound L to 6 Av. Exit the station and take an Abingdon Sq-bound M14A bus or Chelsea Piers-bound M14D bus (NW corner of 14 St and 6 Av) to 8 Av.",
    "note": null
@@ -1211,7 +1211,7 @@
    "ends": "2027-01-08T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: \nFor Manhattan-bound E/F/R, take a Penn Station-bound Q32 bus (Roosevelt Av at 74 St) to Queens Plaza. \nFor Manhattan-bound M/R, take a Penn Station-bound Q32 bus (Roosevelt Av at 74 St) to 58 St. Travel north on 58 St, east (left) on 38 Av, and north (right) on 56 St to Broadway for Manhattan-bound access at Northern Blvd M/R station. \nFor E, F, M, R to Forest Hills/Jamaica, take a Rockaway Park-bound Q53 SBS (Broadway at 75 St) to Woodhaven Blvd. Transfer to a Jamaica-bound Q60 bus. \nFor 7, proceed to bus terminal and take LaGuardia Link Q70 SBS to 61 St-Woodside. \n\nIf you are on the Manhattan-bound 7 mezzanine: \nFor street access, take a Manhattan-bound 7 to 61 St-Woodside. Exit station and take LaGuardia Airport-bound Q70 SBS bus or Rockaway Park-bound Q53 SBS bus (Roosevelt Av at 62 St) to Jackson Hts-Roosevelt Av/74 St-Broadway. \nFor E/F/R, take a Manhattan-bound 7 to Queensboro Plaza. Use elevators to exit the station and proceed east along Queens Plaza S to the Queens Plaza E/F/R station.\nFor M/R, take a Manhattan-bound 7 to 61 St-Woodside. Use elevators to exit the station and take an Astoria-bound Q18 (Woodside Av at 61st St) to 54 St and Northern Blvd for Northern Blvd M/R station. For Forest Hills-bound service, elevator on SE corner of 54 St and Broadway. For Manhattan-bound service, elevator on NW corner of 56 St and Broadway.\n\nIf you are on the transfer mezzanine: \nTake an E, F or R to Queens Plaza. \nFor 7, use elevators to exit the station proceed west along Queens Plaza S to the Queensboro Plaza station. \nTo return to Jackson Heights-Roosevelt Av from Queens Plaza, take a Jackson Heights-bound Q32 bus (Queens Plaza S at 28 St) to 76 St and Roosevelt Av. \n\nIf you are on the Queens-bound 7 platform: \nFor street access, take a Flushing-Main St-bound 7 to Junction Blvd and transfer to a Manhattan-bound 7 to 61 St-Woodside. Exit station and take LaGuardia Airport-bound Q70 SBS bus or Rockaway Park-bound Q53 SBS bus (Roosevelt Av at 62 St) to Jackson Hts-Roosevelt Av/74 St-Broadway. \nFor E/F/M/R, take a Flushing-Main St-bound 7 to Junction Blvd and transfer to a Manhattan-bound 7 to Queensboro Plaza. Proceed east along Queens Plaza S to the Queens Plaza E/F/R station.",
    "note": null
@@ -1234,7 +1234,7 @@
    "ends": "2027-01-08T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: \nTake a Manhattan-bound E or F to Lexington Av/53 St. Then transfer across the platform to a Queens-bound E or F to Queens Plaza. \n\nIf you are on the Queens-bound platform:  \nTake a Jamaica-bound E or F or Forest Hills-bound R to Jackson Hts-Roosevelt Av and transfer to a Manhattan-bound E, F or R to Queens Plaza. \nOr, take a Forest Hills-bound R to Northern Blvd and transfer to a Manhattan-bound R to Queens Plaza.",
    "note": null
@@ -1257,7 +1257,7 @@
    "ends": "2027-01-08T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: \nTake a Jamaica-bound F or E or Forest Hills-bound R to Jackson Hts-Roosevelt Av and transfer to a Manhattan-bound E, F or R. \nOr, take a Forest Hills-bound R to Northern Blvd and transfer to a Manhattan-bound R. Transfer to E/F at Queens Plaza.\n\nIf you are on the Manhattan-bound platform: \nTake a Manhattan-bound E or F to Lexington Av/53 St. Transfer across the platform to a Queens-bound E or F to Queens Plaza.",
    "note": null
@@ -1280,7 +1280,7 @@
    "ends": "2027-01-08T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: \nTake a Flushing-bound Q63 bus to Northern Blvd/54 St for the Northern Blvd M/R station. Transfer at Queens Plaza for Manhattan-bound E/F and at Jackson Hts-Roosevelt Av for Jamaica-bound E/F.\n\nIf you are on the mezzanine: \nSee station agent to re-enter faregate and take a Manhattan-bound E or F to Court Sq - 23 St. Exit the station and proceed east along 44 Dr and then north along Jackson Av to Queens Blvd.",
    "note": null
@@ -1303,7 +1303,7 @@
    "ends": "2027-01-07T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street, either: \nIf you are on the street, either: \nCross Broadway and take a downtown 1 train to the 59 St-Columbus Circle A/B/C/D/1 station and follow signs to transfer to an uptown 1. \nOr,  take an uptown M5/M5 LTD, M7, or M104 bus (66 & Broadway) to 72 St. Enter the 72 St 1/2/3 station at Broadway and 72 St.\n\nIf you are on the mezzanine: use the help point or ask the station agent for assistance re-entering via the AutoGate. Then, take an uptown 1 train to 72 St station and use elevators to exit the station and take a downtown M5/M5 LTD or M104 bus (72 St & Broadway) to 65 St. \nOr,  take an uptown M5/M5 LTD, M7, or M104 bus (66 & Broadway) to 72 St. Enter the 72 St 1/2/3 station at Broadway and 72 St.\n\nIf you are on the mezzanine: use the help point or ask the station agent for assistance re-entering via the AutoGate. Then, take an uptown 1 train to 72 St station and use elevators to exit the station and take a 41 St -bound M104 or 31 St-bound M5 from 72 St and Broadway to 65 St and Broadway.",
    "note": null
@@ -1326,7 +1326,7 @@
    "ends": "2027-01-07T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Take a City Hall-bound M103 or East Village-bound M102 bus to Lexington Av and E 52 St. Then, proceed to 51 St Station for 6 service. Note: The elevator is located on the northeast corner of 52 St and Lexington Av.\nIf you are on the mezzanine: Take a Bronx-bound 6 to 86 St. Then, exit the station and take a City Hall-bound M103 or East Village-bound M101/M102 bus to Lexington Av and E 68 St.",
    "note": null
@@ -1349,7 +1349,7 @@
    "ends": "2027-01-07T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Exit the station and take a City Hall-bound M103 or East Village-bound M102 bus to Lexington Av and E 52 St. Then, proceed to 51 St Station for 6 service. Note: The elevator is located on the northeast corner of 52 St and Lexington Av.\nIf you are on the platform: Take a Brooklyn Bridge-City Hall-bound 6 to 51 St. Then, transfer to a Bronx-bound 6 to 68 St-Hunter College.",
    "note": null
@@ -1372,7 +1372,7 @@
    "ends": "2027-01-07T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: Take a Brooklyn Bridge-City Hall-bound 6 to 51 St. Then, transfer to a Bronx-bound 6.\nIf you are on the platform: Take a Bronx-bound 6 to 86 St. Then, exit the station and take a City Hall-bound M103 or East Village-bound M101/M102 bus to Lexington Av and E 68 St.",
    "note": null
@@ -1396,7 +1396,7 @@
    "ends": "2027-01-06T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the lower mezzanine: Exit the station. Cross 6 Av and use EL612 to re-enter the station for L service.\nIf you are on the L platform: Use EL610 (follow signage for 1/2/3 and downtown F/M) and EL612 to exit the station. For     uptown F/M, take a downtown F/M to W 4 St - Washington Sq and transfer to an uptown F/M.",
    "note": "Another elevator covers the same path."
@@ -1420,7 +1420,7 @@
    "ends": "2027-01-06T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the L platform: Use EL609 (follow signage for uptown F/M) and EL611 to exit the station. For 1/2/3 and downtown F/M, cross 6 Av and re-enter the station using EL612.\n\nIf you are on the lower mezzanine: Exit the station. Cross 6 Av and use EL611 to re-enter the station for L service.",
    "note": "Another elevator covers the same path."
@@ -1444,7 +1444,7 @@
    "ends": "2027-01-06T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Cross 6 Av and re-enter the station via EL612 for L, 1/2/3, and downtown F/M.  For uptown F/M service, proceed to 16 St and take a Harlem 147 St-bound M7 to 34 St to access the 34 St - Herald Sq station.\n\nIf you are on the F/M uptown mezzanine: Take an uptown F/M to 34 St-Herald Sq station. Then, transfer to a downtown F/M to 14 St. \n\nIf you are on the L lower mezzanine: Use nearby EL609 to access L platform. Then, use EL610 (follow signage for 1/2/3 and downtown F/M) and EL612 to exit the station. For uptown F/M, proceed to 16 St and take a Harlem 147 St-bound M7 to 34 St to access the 34 St - Herald Sq station.",
    "note": null
@@ -1468,7 +1468,7 @@
    "ends": "2027-01-06T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: \nExit the station and take a downtown M7 or M20 bus to 34 St/7 Av. Proceed one block east to 34 St-Herald Sq for N/Q/R/W service. \n\nIf you are on the platform: \nTake an uptown N, R or W to 49 St. Exit station and take a M7, M20, or M104 bus (7 Av between 49 St and 50 St) to 41 St. To transfer to 1/2/3/7/S service, see agent to re-enter the Times Sq - 42 St station.",
    "note": null
@@ -1491,7 +1491,7 @@
    "ends": "2027-01-05T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: At 176 St and Broadway, take a downtown Bx7, M5 or M100 (176 St and Broadway) to 168 St station for A service.\nIf you are on the platform: Take a downtown A to 168 St. Then use elevators to exit station and take an uptown M5 (167 St and Broadway), uptown M100, or Riverdale-bound Bx7 (167 St and St. Nicholas Av.) to 175 St and Broadway. Proceed one block west to Ft Washington Av.",
    "note": null
@@ -1514,7 +1514,7 @@
    "ends": "2027-01-05T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Take a Fort George-bound M3 bus (St Nicholas Av and 124 St) to 167 St for 168 St A/C Station.\nFor B/D, take a downtown A or C from 168 St to 125 St and transfer. If you're on the platform: Take an uptown A or C to 168 St. Use elevators to exit the station and take an East Village-bound M3 bus (Broadway and 168 St) to St. Nicholas Av and 125 St.",
    "note": null
@@ -1537,7 +1537,7 @@
    "ends": "2027-01-05T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: For A/C, take an uptown A or C to 168 St and use elevators to transfer to a downtown A or C. For B/D, take an uptown B or D to 161 St-Yankee Stadium and use elevators to transfer to a downtown B or D.\nIf you are on the platform: Take a downtown A, C, B or D to 59 St-Columbus Circle and use elevators to transfer to an uptown A, C, B or D to 125 St. Or, take a downtown A, C, B or D to 59 St-Columbus Circle. Use elevators to exit the station and take a Harlem-bound M10 bus (Central Park West and Columbus Circle) to Fredrick Douglass Blvd and 125 St. Proceed one block west to St. Nicholas Av.",
    "note": null
@@ -1560,7 +1560,7 @@
    "ends": "2027-01-05T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "Proceed to 176 St and Broadway. Then take a downtown Bx7, M5 or M100 (176 St and Broadway) to 168 St station, where A service is available. Take an A train to 168 St, then use elevators to exit station and take an uptown M5 (167 St and Broadway), uptown M100, or Riverdale-bound Bx7 (167 St and St Nicholas Av) to 175 St and Broadway. Proceed one block west to Ft Washington Av.",
    "note": null
@@ -1583,9 +1583,55 @@
    "ends": "2026-12-31T00:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: \nTake a Manhattan-bound B or Q to Prospect Park. Transfer to a Brighton Beach-bound B or Coney Island-bound Q.\n\nIf you are on the platform: \nTake a Coney Island-bound Q to Avenue H. Use underpass to transfer to a Manhattan-bound Q to Church Av.",
+   "note": null
+  },
+  {
+   "id": "mta-el284-202612302200",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL284 at 68 St-Hunter College (6)",
+   "text": "Elevator EL284 at 68 St-Hunter College is scheduled to be out of service. It serves: Mezzanine to downtown platform.. Reason: Maintenance.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:399-628"
+   ],
+   "feature": "EL284",
+   "starts": "2026-12-30T22:00:00-05:00",
+   "ends": "2026-12-31T06:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-28T17:27:49.344908-05:00",
+   "alternative": "If you are on the street: Exit the station and take a City Hall-bound M103 or East Village-bound M102 bus to Lexington Av and E 52 St. Then, proceed to 51 St Station for 6 service. Note: The elevator is located on the northeast corner of 52 St and Lexington Av.\nIf you are on the platform: Take a Brooklyn Bridge-City Hall-bound 6 to 51 St. Then, transfer to a Bronx-bound 6 to 68 St-Hunter College.",
+   "note": null
+  },
+  {
+   "id": "mta-el286-202612302200",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL286 at 68 St-Hunter College (6)",
+   "text": "Elevator EL286 at 68 St-Hunter College is scheduled to be out of service. It serves: Street (NE corner of 68 St & Lexington Av) to mezzanine.. Reason: Maintenance.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:399-628"
+   ],
+   "feature": "EL286",
+   "starts": "2026-12-30T22:00:00-05:00",
+   "ends": "2026-12-31T06:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-28T17:27:49.344908-05:00",
+   "alternative": "If you are on the street: Take a City Hall-bound M103 or East Village-bound M102 bus to Lexington Av and E 52 St. Then, proceed to 51 St Station for 6 service. Note: The elevator is located on the northeast corner of 52 St and Lexington Av.\nIf you are on the mezzanine: Take a Bronx-bound 6 to 86 St. Then, exit the station and take a City Hall-bound M103 or East Village-bound M101/M102 bus to Lexington Av and E 68 St.",
    "note": null
   },
   {
@@ -1606,9 +1652,55 @@
    "ends": "2026-12-31T00:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Take a Coney Island-Stillwell Av-bound B82 bus to Mermaid Av/Stillwell Av for the Coney Island-Stillwell Av D/F/N/Q station.  \n\nIf you are in the mezzanine: See agent to re-enter the station and take a Coney Island-Stillwell Av-bound F to Coney Island-Stillwell Av. Then, transfer to a Spring Creek Towers-bound B82 bus to Kings Highway/McDonald Av.",
+   "note": null
+  },
+  {
+   "id": "mta-el285-202612302200",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL285 at 68 St-Hunter College (6)",
+   "text": "Elevator EL285 at 68 St-Hunter College is scheduled to be out of service. It serves: Mezzanine to uptown and Bronx-bound platform.. Reason: Maintenance.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:399-628"
+   ],
+   "feature": "EL285",
+   "starts": "2026-12-30T22:00:00-05:00",
+   "ends": "2026-12-31T06:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-28T17:27:49.344908-05:00",
+   "alternative": "If you are on the mezzanine: Take a Brooklyn Bridge-City Hall-bound 6 to 51 St. Then, transfer to a Bronx-bound 6.\nIf you are on the platform: Take a Bronx-bound 6 to 86 St. Then, exit the station and take a City Hall-bound M103 or East Village-bound M101/M102 bus to Lexington Av and E 68 St.",
+   "note": null
+  },
+  {
+   "id": "mta-el237-202612302200",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL237 at 66 St-Lincoln Center (1)",
+   "text": "Elevator EL237 at 66 St-Lincoln Center is scheduled to be out of service. It serves: East side of Broadway (between 65 St & 66 St) to uptown platform. Reason: Maintenance.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:314-124"
+   ],
+   "feature": "EL237",
+   "starts": "2026-12-30T22:00:00-05:00",
+   "ends": "2026-12-31T06:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-28T17:27:49.344908-05:00",
+   "alternative": "If you are on the street, either: \nIf you are on the street, either: \nCross Broadway and take a downtown 1 train to the 59 St-Columbus Circle A/B/C/D/1 station and follow signs to transfer to an uptown 1. \nOr,  take an uptown M5/M5 LTD, M7, or M104 bus (66 & Broadway) to 72 St. Enter the 72 St 1/2/3 station at Broadway and 72 St.\n\nIf you are on the mezzanine: use the help point or ask the station agent for assistance re-entering via the AutoGate. Then, take an uptown 1 train to 72 St station and use elevators to exit the station and take a downtown M5/M5 LTD or M104 bus (72 St & Broadway) to 65 St. \nOr,  take an uptown M5/M5 LTD, M7, or M104 bus (66 & Broadway) to 72 St. Enter the 72 St 1/2/3 station at Broadway and 72 St.\n\nIf you are on the mezzanine: use the help point or ask the station agent for assistance re-entering via the AutoGate. Then, take an uptown 1 train to 72 St station and use elevators to exit the station and take a 41 St -bound M104 or 31 St-bound M5 from 72 St and Broadway to 65 St and Broadway.",
    "note": null
   },
   {
@@ -1629,7 +1721,7 @@
    "ends": "2026-12-30T22:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: \nTake a Coney Island-bound Q to Avenue H and use  underpass to transfer to a Manhattan-bound Q. Transfer at Church Av for Manhattan-bound B. \n\nIf you are on the platform: \nTake a Manhattan-bound B or Q to Prospect Park. Transfer to a Brighton Beach-bound B or Coney Island-bound Q to Church Av.",
    "note": null
@@ -1652,7 +1744,7 @@
    "ends": "2026-12-30T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are in the mezzanine: Exit the station and transfer to a Coney Island-Stillwell Av-bound B82 bus to Mermaid Av/Stillwell Av for the Coney Island-Stillwell Av D/F/N/Q station.  \n\nIf you are on the platform: Take a Coney Island-Stillwell Av-bound F to Coney Island-Stillwell Av and then transfer to a Manhattan-bound F to Kings Highway.",
    "note": null
@@ -1675,32 +1767,79 @@
    "ends": "2026-12-30T02:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are in the mezzanine: Take a Coney Island-Stillwell Av-bound F to Coney Island-Stillwell Av and transfer to a Manhattan-bound F.  \n\nIf you are on the platform: Take a Manhattan-bound F to Church Av and then transfer to a Coney Island-Stillwell Av-bound F to Kings Highway.",
    "note": null
   },
   {
-   "id": "mta-el787-202612292200",
+   "id": "mta-el702-202612292200",
    "source": "MTA elevator status",
    "url": "https://www.mta.info/elevator-escalator-status",
-   "title": "Elevator EL787 at New Dorp ()",
-   "text": "Elevator EL787 at New Dorp is scheduled to be out of service. It serves: Near SE corner of New Dorp Ln and New Dorp Plaza for access to Tottenville-bound platform.. Reason: Inspection.",
+   "title": "Elevator EL702 at Coney Island-Stillwell Av (D/F/N/Q)",
+   "text": "Elevator EL702 at Coney Island-Stillwell Av is scheduled to be out of service. It serves: D platform to overpass for access to mezzanine via N platform. Reason: Inspection.",
    "origin": "live",
    "authority": 3,
    "category": "elevator",
    "status": "outage",
    "entities": [
-    "station:510-s22"
+    "station:58-d43"
    ],
-   "feature": "EL787",
+   "feature": "EL702",
    "starts": "2026-12-29T22:00:00-05:00",
    "ends": "2026-12-30T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-28T17:27:49.344908-05:00",
+   "alternative": "If you are on the D platform: Take a Manhattan-bound D to Bay Pkwy and use the elevator to exit the station. Then take a Coney Island-bound B82 bus (Bay Pkwy and 86 St) to Mermaid Av and Stillwell Av. If you are on the overpass: Take the elevator at the other end of the overpass to the N platform and exit the station via the ramp. Then take a Spring Creek Towers-bound B82 bus (Stillwell Terminal Bus Loop) to Bay Pkwy and 86 St for the D at Bay Pkwy.",
+   "note": null
+  },
+  {
+   "id": "mta-el422-202612292200",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL422 at Jackson Hts-Roosevelt Av (E/F/M/R/7)",
+   "text": "Elevator EL422 at Jackson Hts-Roosevelt Av is scheduled to be out of service. It serves: mezzanine to Forest Hills and Jamaica-bound E/F/M/R platform. Reason: Inspection.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:616-710",
+    "station:616-g14"
+   ],
+   "feature": "EL422",
+   "starts": "2026-12-29T22:00:00-05:00",
+   "ends": "2026-12-30T06:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-28T17:27:49.344908-05:00",
+   "alternative": "For Queens-bound E/F/M/R service from the mezzanine: Take a Manhattan-bound E, F or R to Queens Plaza and then transfer to a Queens-bound E, F, or R. \n\nTo exit: Take an E/F/M/R to Forest Hills-71 Av and transfer to a Manhattan-bound E/F/M/R to Jackson Hts-Roosevelt Av.",
+   "note": null
+  },
+  {
+   "id": "mta-el431-202612292200",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL431 at Jamaica-179 St (F)",
+   "text": "Elevator EL431 at Jamaica-179 St is scheduled to be out of service. It serves: 179 Pl & Hillside Ave (SE corner) to mezzanine for Manhattan-bound service. Reason: Maintenance.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:254-f01"
+   ],
+   "feature": "EL431",
+   "starts": "2026-12-29T22:00:00-05:00",
+   "ends": "2026-12-30T06:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
-   "alternative": "If you are on the street:\nFollow New Dorp Ln to use EL 788 to take a St. George-bound SIR train to Dongan Hills station. Use ramps to transfer to a Tottenville-bound SIR train. \nIf you are on the platform: \nTake a Tottenville-bound SIR train to Great Kills station and use ramps to transfer to a St. George-bound SIR train to New Dorp station.",
+   "alternative": "All elevators at this station are out of service for replacement. For F, take a Jamaica-bound Q43 bus to Sutphin Blvd/91 Av for the Sutphin Blvd/Archer Av/JFK Airport E/J/Z station. Take a Manhattan-bound E and transfer to F at Kew Gardens-Union Tpke or at Lexington Av-53 St.",
    "note": null
   },
   {
@@ -1721,7 +1860,7 @@
    "ends": "2026-12-30T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "To exit the platform: Take a Manhattan-bound B or Q to DeKalb Av. Transfer to a 95 St-bound R to Atlantic Av-Barclays Ctr where stair-free transfers are available to D, N, Flatbush Av-bound 2, New Lots Av-bound 3, and 4/5. For Manhattan-bound 2/3, take a Manhattan-bound 4/5 to Borough Hall and transfer for 2/3. \n\nIf you are in the mezzanine: For B/Q, take a Manhattan-bound R to DeKalb Av and transfer to B/Q.",
    "note": null
@@ -1744,32 +1883,56 @@
    "ends": "2026-12-30T00:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Proceed east to the SW corner of Liberty Av & 95 St and take a Jamaica Parsons-Hillside-bound Q112 bus to Lefferts Blvd for the Ozone Park-Lefferts Blvd A station. Then, take a Manhattan-bound A. For The Rockaways and Howard Beach-JFK Airport, transfer at Euclid Av for a Far Rockaway-Mott Av or Rockaway Park-Beach 116 St-bound A.  \n\nIf you are on the mezzanine: Take an Ozone Park-Lefferts Blvd A to Ozone Park-Lefferts Blvd. Then, transfer to an East New York-bound Q112 bus to Cross Bay Blvd/Liberty Av.  \n\nIf you are on the platform:  To exit the station, take a Manhattan-bound A to Euclid Av and transfer to an Ozone Park-Lefferts Blvd-bound A to Ozone Park-Lefferts Blvd. Then, transfer to an East New York-bound Q112 bus to Cross Bay Blvd/Liberty Av.  For The Rockaways and Howard Beach-JFK Airport, transfer at Euclid Av A/C to a Far Rockaway-Mott Av or Rockaway Park-Beach 116 St-bound A.",
    "note": null
   },
   {
-   "id": "mta-el431-202612292200",
+   "id": "mta-el228-202612292200",
    "source": "MTA elevator status",
    "url": "https://www.mta.info/elevator-escalator-status",
-   "title": "Elevator EL431 at Jamaica-179 St (F)",
-   "text": "Elevator EL431 at Jamaica-179 St is scheduled to be out of service. It serves: 179 Pl & Hillside Ave (SE corner) to mezzanine for Manhattan-bound service. Reason: Maintenance.",
+   "title": "Elevator EL228 at 34 St-Penn Station (A/C/E)",
+   "text": "Elevator EL228 at 34 St-Penn Station is scheduled to be out of service. It serves: Penn Station concourse to downtown C/E platform. Reason: Inspection.",
    "origin": "live",
    "authority": 3,
    "category": "elevator",
    "status": "outage",
    "entities": [
-    "station:254-f01"
+    "station:164-a28"
    ],
-   "feature": "EL431",
+   "feature": "EL228",
+   "starts": "2026-12-29T22:00:00-05:00",
+   "ends": "2026-12-30T00:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-26T09:40:59.678360-05:00",
+   "alternative": "If you are on the platform: Take a downtown A to 14 St and transfer to an uptown local C or E to 34 St-Penn Station. If you are on the mezzanine:  Take an uptown C or E to 42 St/Port Authority Bus Terminal and transfer across the platform for an uptown A or use ramps\nto transfer to a downtown A. Or, use elevators to exit the station and take an uptown M20 bus to 34 St.",
+   "note": null
+  },
+  {
+   "id": "mta-el421-202612292200",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL421 at Jackson Hts-Roosevelt Av (E/F/M/R/7)",
+   "text": "Elevator EL421 at Jackson Hts-Roosevelt Av is scheduled to be out of service. It serves: transfer mezzanine to Manhattan-bound E/F/M/R platform and mezzanine for access to Queens-bound E/F/M/R service. Reason: Inspection.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:616-710",
+    "station:616-g14"
+   ],
+   "feature": "EL421",
    "starts": "2026-12-29T22:00:00-05:00",
    "ends": "2026-12-30T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
-   "first_seen": "2026-12-26T09:40:59.678360-05:00",
-   "alternative": "All elevators at this station are out of service for replacement. For F, take a Jamaica-bound Q43 bus to Sutphin Blvd/91 Av for the Sutphin Blvd/Archer Av/JFK Airport E/J/Z station. Take a Manhattan-bound E and transfer to F at Kew Gardens-Union Tpke or at Lexington Av-53 St.",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-28T17:27:49.344908-05:00",
+   "alternative": "For Manhattan-bound E/F/M/R service from the mezzanine: Take a Queens-bound E/F/M/R to Forest Hills-71 Av and then transfer to a Manhattan-bound E/F/M/R. \n\nOr, take a Manhattan-bound 7 to Queensboro Plaza and proceed east along Queens Plaza S to the Queens Plaza E/F/R station. \n\nTo exit the platform: Take a Manhattan-bound E/F/R to Queens Plaza and then transfer to a Queens-bound E/F/R to Jackson Hts-Roosevelt Av.",
    "note": null
   },
   {
@@ -1790,32 +1953,32 @@
    "ends": "2026-12-30T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the platform: Exit station into the LIRR concourse and take the elevator to street. Then proceed to the SE corner of Pacific St and 4th Ave to re-enter station and see a station agent to enter through the faregate if you wish to transfer to D/N/R/4/5. \n\nOr, take a Manhattan-bound 2 or 3 to Fulton St and transfer across the platform to a Brooklyn-bound 2 or 3 to Atlantic Av-Barclays Ctr. \n\nIf you are on the mezzanine: \nTo exit to street, proceed to elevators toward Flatbush Av-bound 2 and New Lots Av bound 3. Follow signs to exit at Pacific St and 4 Av. \nTo transfer to a Manhattan-bound 2 or 3, take a Manhattan-bound 4 or 5 to Borough Hall and transfer to the 2 or 3 via passageway.",
    "note": "Another elevator covers the same path."
   },
   {
-   "id": "mta-el228-202612292200",
+   "id": "mta-el787-202612292200",
    "source": "MTA elevator status",
    "url": "https://www.mta.info/elevator-escalator-status",
-   "title": "Elevator EL228 at 34 St-Penn Station (A/C/E)",
-   "text": "Elevator EL228 at 34 St-Penn Station is scheduled to be out of service. It serves: Penn Station concourse to downtown C/E platform. Reason: Inspection.",
+   "title": "Elevator EL787 at New Dorp ()",
+   "text": "Elevator EL787 at New Dorp is scheduled to be out of service. It serves: Near SE corner of New Dorp Ln and New Dorp Plaza for access to Tottenville-bound platform.. Reason: Inspection.",
    "origin": "live",
    "authority": 3,
    "category": "elevator",
    "status": "outage",
    "entities": [
-    "station:164-a28"
+    "station:510-s22"
    ],
-   "feature": "EL228",
+   "feature": "EL787",
    "starts": "2026-12-29T22:00:00-05:00",
-   "ends": "2026-12-30T00:00:00-05:00",
+   "ends": "2026-12-30T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
-   "alternative": "If you are on the platform: Take a downtown A to 14 St and transfer to an uptown local C or E to 34 St-Penn Station. If you are on the mezzanine:  Take an uptown C or E to 42 St/Port Authority Bus Terminal and transfer across the platform for an uptown A or use ramps\nto transfer to a downtown A. Or, use elevators to exit the station and take an uptown M20 bus to 34 St.",
+   "alternative": "If you are on the street:\nFollow New Dorp Ln to use EL 788 to take a St. George-bound SIR train to Dongan Hills station. Use ramps to transfer to a Tottenville-bound SIR train. \nIf you are on the platform: \nTake a Tottenville-bound SIR train to Great Kills station and use ramps to transfer to a St. George-bound SIR train to New Dorp station.",
    "note": null
   },
   {
@@ -1836,7 +1999,7 @@
    "ends": "2026-12-29T22:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: Take an uptown C or E to 42 St/Port Authority Bus Terminal and transfer across the platform for an uptown A or use ramps to transfer to a downtown A.\nIf you are on the A platform and Penn Station is your destination, take a downtown A train to 14 St and transfer to an uptown C/E train to 34 St – Penn Station, then use the elevators to exit the station.",
    "note": null
@@ -1859,32 +2022,9 @@
    "ends": "2026-12-29T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the mezzanine: For Ozone Park-Lefferts Blvd, exit the station and proceed east to the SW corner of Liberty Av & 95 St. Then, take a Jamaica Parsons-Hillside-bound Q112 bus to Lefferts Blvd.  For The Rockaways and Howard Beach-JFK Airport, take a Manhattan-bound A to Euclid Av and transfer to a Far Rockaway-Mott Av or Rockaway Park-Beach 116 St-bound A.  \n\nIf you are on the platform: Take an Ozone Park-Lefferts Blvd-bound A to Ozone Park-Lefferts Blvd. Then, transfer to an East New York-bound Q112 bus to Cross Bay Blvd/Liberty Av.",
-   "note": null
-  },
-  {
-   "id": "mta-el382-202612282200",
-   "source": "MTA elevator status",
-   "url": "https://www.mta.info/elevator-escalator-status",
-   "title": "Elevator EL382 at Prospect Park (B/Q/S)",
-   "text": "Elevator EL382 at Prospect Park is scheduled to be out of service. It serves: Lincoln Rd & Ocean Ave (NE corner) to platform for Manhattan-bound B/Q service and Franklin Shuttle. Reason: Maintenance.",
-   "origin": "live",
-   "authority": 3,
-   "category": "elevator",
-   "status": "outage",
-   "entities": [
-    "station:42-d26"
-   ],
-   "feature": "EL382",
-   "starts": "2026-12-28T22:00:00-05:00",
-   "ends": "2026-12-29T06:00:00-05:00",
-   "daily": null,
-   "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
-   "first_seen": "2026-12-26T09:40:59.678360-05:00",
-   "alternative": "If you are on the street: Take a Bay Ridge-bound B16 bus to Caton Av/St. Pauls Pl. Proceed south along E 18 St for the Church Av B/Q station. For S, take a Manhattan-bound B or Q and transfer at Prospect Park.\n\n\nIf you are on the platform: Take a Manhattan-bound B or Q to Atlantic Av-Barclays Center and then transfer to a Brighton Beach-bound B or Coney Island-bound Q to Church Av. Exit the station and proceed north along E 18 St to Caton Av/St. Pauls Pl. Take a Lefferts Gardens-bound B16 bus to Ocean Av/Lincoln Rd.",
    "note": null
   },
   {
@@ -1905,79 +2045,9 @@
    "ends": "2026-12-29T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Take a Bay Ridge-bound B16 bus to Caton Av/St. Pauls Pl. Proceed south along E 18 St for the Church Av B/Q station.\n\nIf you are on the platform: Take a Coney Island-bound Q or Brighton Beach-bound B to Church Av. Exit the station and proceed north along E 18 St to Caton Av/St. Pauls Pl. Take a Lefferts Gardens-bound B16 bus to Ocean Av/Lincoln Rd.",
-   "note": null
-  },
-  {
-   "id": "mta-el516-202612282200",
-   "source": "MTA elevator status",
-   "url": "https://www.mta.info/elevator-escalator-status",
-   "title": "Elevator EL516 at E 149 St (6)",
-   "text": "Elevator EL516 at E 149 St is scheduled to be out of service. It serves: NE corner of Southern Blvd and E 149 St for Manhattan-bound service.. Reason: Inspection.",
-   "origin": "live",
-   "authority": 3,
-   "category": "elevator",
-   "status": "outage",
-   "entities": [
-    "station:373-615"
-   ],
-   "feature": "EL516",
-   "starts": "2026-12-28T22:00:00-05:00",
-   "ends": "2026-12-29T06:00:00-05:00",
-   "daily": null,
-   "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
-   "first_seen": "2026-12-26T09:40:59.678360-05:00",
-   "alternative": "If you are on the street:  \n\nTake a NY Botanical Garden-bound Bx19 bus to Hunts Point Ave for access Hunts Point Av station and use elevators to access the Manhattan-bound platform.  \n\nIf you are on the on the platform:  \n\nTake a Manhattan-bound 6 train to 125 St. Then, transfer to a Pelham Bay Park-bound 6 to Hunts Point Av station. Use elevators to exit the station and take a Riverbank Park-bound Bx19 bus (Southern Blvd & E 163 St) to E 149 St.",
-   "note": null
-  },
-  {
-   "id": "mta-el780-202612282200",
-   "source": "MTA elevator status",
-   "url": "https://www.mta.info/elevator-escalator-status",
-   "title": "Elevator EL780 at Metropolitan Av (G/L)",
-   "text": "Elevator EL780 at Metropolitan Av is scheduled to be out of service. It serves: Mezzanine to Queens-bound platform.. Reason: Maintenance.",
-   "origin": "live",
-   "authority": 3,
-   "category": "elevator",
-   "status": "outage",
-   "entities": [
-    "station:629-l10",
-    "station:629-g29"
-   ],
-   "feature": "EL780",
-   "starts": "2026-12-28T22:00:00-05:00",
-   "ends": "2026-12-29T06:00:00-05:00",
-   "daily": null,
-   "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
-   "first_seen": "2026-12-26T09:40:59.678360-05:00",
-   "alternative": "If you are on the mezzanine: \nUse elevator EL779 to exit the station. Then, either: \nTravel east on Metropolitan Av to Graham Av and take a Greenpoint-bound B43 bus to Manhattan Av and Greenpoint Av. Use the elevator (EL763) to access Greenpoint Av (G) station.\nOr, travel one block west to Lorimer St and take a Manhattan-bound L to Bedford Av. Then, transfer to a Long Island City-bound B62 bus (Bedford Av and North 5 St) to Manhattan Av and Greenpoint Av. Use the elevator (EL763) to access Greenpoint Av (G) station. \nIf you are on the platform: \nTake a Court Sq-bound G to Greenpoint Av. \nThen, either: \nTransfer to a Church Av-bound G back to Metropolitan Av and use elevators to exit the station. \nOr, use elevators to exit the station and take a Lefferts Gardens-bound B43 bus (Manhattan Av and Calyer St) to Graham Av and Metropolitan Av. Travel west on Metropolitan Av to Union Av.",
-   "note": null
-  },
-  {
-   "id": "mta-el239-202612282200",
-   "source": "MTA elevator status",
-   "url": "https://www.mta.info/elevator-escalator-status",
-   "title": "Elevator EL239 at 72 St (1/2/3)",
-   "text": "Elevator EL239 at 72 St is scheduled to be out of service. It serves: Broadway (between 72 St & 73 St) to uptown platform. Reason: Maintenance.",
-   "origin": "live",
-   "authority": 3,
-   "category": "elevator",
-   "status": "outage",
-   "entities": [
-    "station:313-123"
-   ],
-   "feature": "EL239",
-   "starts": "2026-12-28T22:00:00-05:00",
-   "ends": "2026-12-29T06:00:00-05:00",
-   "daily": null,
-   "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
-   "first_seen": "2026-12-26T09:40:59.678360-05:00",
-   "alternative": "If you are on the street: Proceed south along Broadway to 66 St – Lincoln Center for uptown 1 service. Transfer at 72 St for 2/3.\n\nIf you are on the platform: Take an uptown 1/2/3 to 96 St and take a downtown 1 to 66 St – Lincoln Center. Exit the station and proceed north along Broadway to 72 St.",
    "note": null
   },
   {
@@ -1998,56 +2068,9 @@
    "ends": "2026-12-29T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street:  \n\nCross E 149 street and take a NY Botanical Garden-bound Bx19 bus to Hunts Point Avenue for access Hunts Point Av station.  \n\nIf you are on the on the platform:  \n\nTake a Pelham Bay Park-bound 6 train to Hunts Point Av station. Then, use elevators to exit the station and take a Riverbank Park-bound Bx19 bus (Southern Blvd & E 163 St) to E 149 St.",
-   "note": null
-  },
-  {
-   "id": "mta-el240-202612282200",
-   "source": "MTA elevator status",
-   "url": "https://www.mta.info/elevator-escalator-status",
-   "title": "Elevator EL240 at 72 St (1/2/3)",
-   "text": "Elevator EL240 at 72 St is scheduled to be out of service. It serves: Broadway (between 72 St & 73 St) to downtown platform. Reason: Maintenance.",
-   "origin": "live",
-   "authority": 3,
-   "category": "elevator",
-   "status": "outage",
-   "entities": [
-    "station:313-123"
-   ],
-   "feature": "EL240",
-   "starts": "2026-12-28T22:00:00-05:00",
-   "ends": "2026-12-29T06:00:00-05:00",
-   "daily": null,
-   "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
-   "first_seen": "2026-12-26T09:40:59.678360-05:00",
-   "alternative": "If you are on the street: Proceed south along Broadway to 66 St – Lincoln Center for downtown 1 service. Transfer at Times Sq – 42 St for 2/3. \n\nIf you are on the platform: Take a downtown 1 to 66 St – Lincoln Center. Exit the station and proceed north along Broadway to 72 St.",
-   "note": null
-  },
-  {
-   "id": "mta-el781-202612282200",
-   "source": "MTA elevator status",
-   "url": "https://www.mta.info/elevator-escalator-status",
-   "title": "Elevator EL781 at Metropolitan Av (G/L)",
-   "text": "Elevator EL781 at Metropolitan Av is scheduled to be out of service. It serves: Mezzanine to Church Av-bound platform.. Reason: Maintenance.",
-   "origin": "live",
-   "authority": 3,
-   "category": "elevator",
-   "status": "outage",
-   "entities": [
-    "station:629-l10",
-    "station:629-g29"
-   ],
-   "feature": "EL781",
-   "starts": "2026-12-28T22:00:00-05:00",
-   "ends": "2026-12-29T06:00:00-05:00",
-   "daily": null,
-   "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
-   "first_seen": "2026-12-26T09:40:59.678360-05:00",
-   "alternative": "If you are on the mezzanine: \nUse nearby elevator EL780 to take a Court Sq-bound G to Greenpoint Av. Use elevators to transfer to a Church Av-bound G. \nIf you are on the platform: \nTake a Church Av-bound G to 7 Av station. Then, use elevators to transfer to a Court Sq-bound G back to Metropolitan Av station.",
    "note": null
   },
   {
@@ -2069,17 +2092,249 @@
    "ends": "2026-12-29T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: \nTravel east on Metropolitan Av to Graham Av and take a Greenpoint-bound B43 bus to Manhattan Av and Greenpoint Av. Use the elevator (EL763) to access Greenpoint Av (G) station.\nOr, travel one block west to Lorimer St and take a Manhattan-bound L to Bedford Av. Then, transfer to a Long Island City-bound B62 bus (Bedford Av and North 5 St) to Manhattan Av and Greenpoint Av. Use the elevator (EL763) to access Greenpoint Av (G) station. \nIf you are in the mezzanine: \nTake a Court Sq-bound G to Greenpoint Av. Then, exit the station and take a Lefferts Gardens-bound B43 bus (Manhattan Av and Calyer St) to Graham Av and Metropolitan Av. Travel west on Metropolitan Av to Union Av.",
    "note": null
   },
   {
-   "id": "mta-el450x-202612270954",
+   "id": "mta-el781-202612282200",
    "source": "MTA elevator status",
    "url": "https://www.mta.info/elevator-escalator-status",
-   "title": "Elevator EL450X at Sutphin Blvd-Archer Av-JFK Airport (E/J/Z/LIRR)",
-   "text": "Elevator EL450X at Sutphin Blvd-Archer Av-JFK Airport is out of service. It serves: Sutphin Blvd & Archer Ave (SW intersection) to mezzanine for service in both directions. Reason: Repair.",
+   "title": "Elevator EL781 at Metropolitan Av (G/L)",
+   "text": "Elevator EL781 at Metropolitan Av is scheduled to be out of service. It serves: Mezzanine to Church Av-bound platform.. Reason: Maintenance.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:629-l10",
+    "station:629-g29"
+   ],
+   "feature": "EL781",
+   "starts": "2026-12-28T22:00:00-05:00",
+   "ends": "2026-12-29T06:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-26T09:40:59.678360-05:00",
+   "alternative": "If you are on the mezzanine: \nUse nearby elevator EL780 to take a Court Sq-bound G to Greenpoint Av. Use elevators to transfer to a Church Av-bound G. \nIf you are on the platform: \nTake a Church Av-bound G to 7 Av station. Then, use elevators to transfer to a Court Sq-bound G back to Metropolitan Av station.",
+   "note": null
+  },
+  {
+   "id": "mta-el240-202612282200",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL240 at 72 St (1/2/3)",
+   "text": "Elevator EL240 at 72 St is scheduled to be out of service. It serves: Broadway (between 72 St & 73 St) to downtown platform. Reason: Maintenance.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:313-123"
+   ],
+   "feature": "EL240",
+   "starts": "2026-12-28T22:00:00-05:00",
+   "ends": "2026-12-29T06:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-26T09:40:59.678360-05:00",
+   "alternative": "If you are on the street: Proceed south along Broadway to 66 St – Lincoln Center for downtown 1 service. Transfer at Times Sq – 42 St for 2/3. \n\nIf you are on the platform: Take a downtown 1 to 66 St – Lincoln Center. Exit the station and proceed north along Broadway to 72 St.",
+   "note": null
+  },
+  {
+   "id": "mta-el382-202612282200",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL382 at Prospect Park (B/Q/S)",
+   "text": "Elevator EL382 at Prospect Park is scheduled to be out of service. It serves: Lincoln Rd & Ocean Ave (NE corner) to platform for Manhattan-bound B/Q service and Franklin Shuttle. Reason: Maintenance.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:42-d26"
+   ],
+   "feature": "EL382",
+   "starts": "2026-12-28T22:00:00-05:00",
+   "ends": "2026-12-29T06:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-26T09:40:59.678360-05:00",
+   "alternative": "If you are on the street: Take a Bay Ridge-bound B16 bus to Caton Av/St. Pauls Pl. Proceed south along E 18 St for the Church Av B/Q station. For S, take a Manhattan-bound B or Q and transfer at Prospect Park.\n\n\nIf you are on the platform: Take a Manhattan-bound B or Q to Atlantic Av-Barclays Center and then transfer to a Brighton Beach-bound B or Coney Island-bound Q to Church Av. Exit the station and proceed north along E 18 St to Caton Av/St. Pauls Pl. Take a Lefferts Gardens-bound B16 bus to Ocean Av/Lincoln Rd.",
+   "note": null
+  },
+  {
+   "id": "mta-el780-202612282200",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL780 at Metropolitan Av (G/L)",
+   "text": "Elevator EL780 at Metropolitan Av is scheduled to be out of service. It serves: Mezzanine to Queens-bound platform.. Reason: Maintenance.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:629-l10",
+    "station:629-g29"
+   ],
+   "feature": "EL780",
+   "starts": "2026-12-28T22:00:00-05:00",
+   "ends": "2026-12-29T06:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-26T09:40:59.678360-05:00",
+   "alternative": "If you are on the mezzanine: \nUse elevator EL779 to exit the station. Then, either: \nTravel east on Metropolitan Av to Graham Av and take a Greenpoint-bound B43 bus to Manhattan Av and Greenpoint Av. Use the elevator (EL763) to access Greenpoint Av (G) station.\nOr, travel one block west to Lorimer St and take a Manhattan-bound L to Bedford Av. Then, transfer to a Long Island City-bound B62 bus (Bedford Av and North 5 St) to Manhattan Av and Greenpoint Av. Use the elevator (EL763) to access Greenpoint Av (G) station. \nIf you are on the platform: \nTake a Court Sq-bound G to Greenpoint Av. \nThen, either: \nTransfer to a Church Av-bound G back to Metropolitan Av and use elevators to exit the station. \nOr, use elevators to exit the station and take a Lefferts Gardens-bound B43 bus (Manhattan Av and Calyer St) to Graham Av and Metropolitan Av. Travel west on Metropolitan Av to Union Av.",
+   "note": null
+  },
+  {
+   "id": "mta-el516-202612282200",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL516 at E 149 St (6)",
+   "text": "Elevator EL516 at E 149 St is scheduled to be out of service. It serves: NE corner of Southern Blvd and E 149 St for Manhattan-bound service.. Reason: Inspection.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:373-615"
+   ],
+   "feature": "EL516",
+   "starts": "2026-12-28T22:00:00-05:00",
+   "ends": "2026-12-29T06:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-26T09:40:59.678360-05:00",
+   "alternative": "If you are on the street:  \n\nTake a NY Botanical Garden-bound Bx19 bus to Hunts Point Ave for access Hunts Point Av station and use elevators to access the Manhattan-bound platform.  \n\nIf you are on the on the platform:  \n\nTake a Manhattan-bound 6 train to 125 St. Then, transfer to a Pelham Bay Park-bound 6 to Hunts Point Av station. Use elevators to exit the station and take a Riverbank Park-bound Bx19 bus (Southern Blvd & E 163 St) to E 149 St.",
+   "note": null
+  },
+  {
+   "id": "mta-el239-202612282200",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL239 at 72 St (1/2/3)",
+   "text": "Elevator EL239 at 72 St is scheduled to be out of service. It serves: Broadway (between 72 St & 73 St) to uptown platform. Reason: Maintenance.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:313-123"
+   ],
+   "feature": "EL239",
+   "starts": "2026-12-28T22:00:00-05:00",
+   "ends": "2026-12-29T06:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-26T09:40:59.678360-05:00",
+   "alternative": "If you are on the street: Proceed south along Broadway to 66 St – Lincoln Center for uptown 1 service. Transfer at 72 St for 2/3.\n\nIf you are on the platform: Take an uptown 1/2/3 to 96 St and take a downtown 1 to 66 St – Lincoln Center. Exit the station and proceed north along Broadway to 72 St.",
+   "note": null
+  },
+  {
+   "id": "mta-el293-202612281651",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL293 at 1 Av (L)",
+   "text": "Elevator EL293 at 1 Av is out of service. It serves: E 14 St and Avenue A (SW corner) to Canarsie-bound platform. Reason: Under Investigation.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:119-l06"
+   ],
+   "feature": "EL293",
+   "starts": "2026-12-28T16:51:00-05:00",
+   "ends": "2026-12-29T01:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-28T17:27:49.344908-05:00",
+   "alternative": "If you are on the street: Take a westbound M14A SBS or M14D SBS (E 14 St and 1 Av) to 4 Av for Union Sq-14 St station. Then use elevators for Canarsie-bound L service. If you are on the platform: Take a Canarsie-bound L to Bedford Av. Then transfer across the platform to an 8 Av-bound L to 1 Av.",
+   "note": null
+  },
+  {
+   "id": "mta-el405-202612281614",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL405 at 21 St-Queensbridge (F/M)",
+   "text": "Elevator EL405 at 21 St-Queensbridge is out of service. It serves: 21 St & 41 Ave (NE corner) to mezzanine for service in both directions. Reason: Under Investigation.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:221-b04"
+   ],
+   "feature": "EL405",
+   "starts": "2026-12-28T16:14:00-05:00",
+   "ends": "2026-12-29T01:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-28T17:27:49.344908-05:00",
+   "alternative": "If you are on the street: \nTake an East Elmhurst-bound Q69 bus or Flushing-bound Q66 to 21 St/36 Av and then take a Roosevelt Island-bound Q102 bus to Main St for the Roosevelt Island M station. Note: F runs via Roosevelt Island during Nights and Weekends. \n\nIf you are on the mezzanine: \nTake a Manhattan-bound train to Roosevelt Island and then take a Court Sq-bound Q102 to 21 St/36 Av. Transfer to a Queens Plaza-bound Q69 or Q66 to 21 St/41 Av.",
+   "note": null
+  },
+  {
+   "id": "mta-el444-202612281607",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL444 at Lexington Av/63 St (F/M/Q)",
+   "text": "Elevator EL444 at Lexington Av/63 St is out of service. It serves: 3rd Ave & 63 St (NW corner) to mezzanine for service in both directions. Reason: Under Investigation.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:223-b08"
+   ],
+   "feature": "EL444",
+   "starts": "2026-12-28T16:07:00-05:00",
+   "ends": "2026-12-29T01:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-28T17:27:49.344908-05:00",
+   "alternative": "If you are on the street: \nProceed to the other entrance at 63 St and Lexington Av. \n\nIf you are on the mezzanine:  \nSee a station agent or use Help Point to re-enter fare gate and take elevator to uptown M/Q platform. Proceed to other end of the uptown M/Q platform and take elevators to the street.",
+   "note": "Another elevator covers the same path."
+  },
+  {
+   "id": "mta-el145-202612281542",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL145 at 96 St (1/2/3)",
+   "text": "Elevator EL145 at 96 St is out of service. It serves: Broadway (between 95 & 96 St) to downtown platform. Reason: Under Investigation.",
+   "origin": "live",
+   "authority": 3,
+   "category": "elevator",
+   "status": "outage",
+   "entities": [
+    "station:310-120"
+   ],
+   "feature": "EL145",
+   "starts": "2026-12-28T15:42:00-05:00",
+   "ends": "2026-12-29T00:00:00-05:00",
+   "daily": null,
+   "published": null,
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-28T17:27:49.344908-05:00",
+   "alternative": "If you are on the street:  Take an uptown 2 or 3 to 135 St. Use the elevator to exit the station and cross Lenox Av. Re-enter the station using the elevator and take a downtown 2 or 3. Or, take an uptown 3 to the terminal at Harlem-148 St. Remain on the train or wait at the platform for a downtown 3. Or, take a downtown M104 bus to 72 St for 1/2/3 service. If you are on the platform: Take a downtown 1, 2 or 3 to 72 St. Then either: Use elevators to transfer to an uptown 1, 2 or 3 to 96 St. Or, use the elevator to exit the station and take an uptown M104 bus (Broadway and W 73 St) to 96 St.",
+   "note": null
+  },
+  {
+   "id": "mta-el411-202612280826",
+   "source": "MTA elevator status",
+   "url": "https://www.mta.info/elevator-escalator-status",
+   "title": "Elevator EL411 at Sutphin Blvd-Archer Av-JFK Airport (E/J/Z/LIRR)",
+   "text": "Elevator EL411 at Sutphin Blvd-Archer Av-JFK Airport is out of service. It serves: mezzanine to platforms for E/J/Z service in both directions. Reason: Planned Work.",
    "origin": "live",
    "authority": 3,
    "category": "elevator",
@@ -2087,15 +2342,15 @@
    "entities": [
     "station:279-g06"
    ],
-   "feature": "EL450X",
-   "starts": "2026-12-27T09:54:00-05:00",
-   "ends": "2026-12-29T10:00:00-05:00",
+   "feature": "EL411",
+   "starts": "2026-12-28T08:26:00-05:00",
+   "ends": "2026-12-28T23:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
-   "first_seen": "2026-12-27T13:29:57.223839-05:00",
-   "alternative": "Use an adjacent elevator.",
-   "note": "Another elevator covers the same path."
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
+   "first_seen": "2026-12-28T17:27:49.344908-05:00",
+   "alternative": "If you are on the mezzanine:  Use the nearby elevator to exit the station. Then take a Jamaica-bound Q24 bus (Archer Av and Sutphin Blvd) to Jamaica Center-Parsons/Archer E/J/Z station (Archer Av and 158 St).  If you are on the E platform:  Take a Jamaica-bound E to Jamaica Center-Parsons/Archer, then either:  Use the elevator to exit the station and take a Bushwick-bound Q24, Jamaica-bound Q30 or Q31, Williamsburg-bound Q54, or Broadway Junction-bound Q56 bus (Jamaica Av/Parsons Blvd) to Sutphin Blvd.  Or for J/Z, use the elevator to the lower level and board a Manhattan-bound J or Z.  If you are on the J/Z platform: Take a Jamaica-bound J or Z to Jamaica Center-Parsons/Archer, then either:  Use the elevator to exit the station and take a Bushwick-bound Q24, Jamaica-bound Q30 or Q31, Williamsburg-bound Q54, or Broadway Junction-bound Q56 bus (Jamaica Av/Parsons Blvd) to Sutphin Blvd.  Or for E, use the elevator to the upper level and board a Manhattan-bound E.",
+   "note": null
   },
   {
    "id": "mta-el132-202612261750",
@@ -2115,7 +2370,7 @@
    "ends": "2026-12-28T23:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T18:40:36.122500-05:00",
    "alternative": "To access street level: Take a Woodlawn-bound 4 to 170 St. Exit station and proceed east to Grand Concourse. Then, take a Mott Haven-bound Bx1 or Bx2 bus to Grand Concourse and E 161 St.\n\nTo access B/D service: Take a Woodlawn-bound 4 to 170 St. Exit station and proceed east to Grand Concourse. Then, take a Riverdale-bound Bx1 or Kingsbridge Heights-bound Bx2 to Tremont Av for access to BD service.\n\nTo access 4 service: Go 3 blocks east along 161 St to Grand Concourse. Take a Mott Haven-bound Bx1 or Bx2 from Grand Concourse/E 161 St (in front of Bronx Borough Hall) to Grand Concourse/E 149 St. Then, take the 4 train at 149 St-Hostos station.",
    "note": null
@@ -2135,10 +2390,10 @@
    ],
    "feature": "EL702",
    "starts": "2026-12-26T04:27:00-05:00",
-   "ends": "2026-12-28T15:00:00-05:00",
+   "ends": "2026-12-29T15:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the D platform: Take a Manhattan-bound D to Bay Pkwy and use the elevator to exit the station. Then take a Coney Island-bound B82 bus (Bay Pkwy and 86 St) to Mermaid Av and Stillwell Av. If you are on the overpass: Take the elevator at the other end of the overpass to the N platform and exit the station via the ramp. Then take a Spring Creek Towers-bound B82 bus (Stillwell Terminal Bus Loop) to Bay Pkwy and 86 St for the D at Bay Pkwy.",
    "note": null
@@ -2158,10 +2413,10 @@
    ],
    "feature": "EL207X",
    "starts": "2026-12-16T05:01:00-05:00",
-   "ends": "2026-12-29T06:00:00-05:00",
+   "ends": "2026-12-30T06:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Take an uptown M20 or M104 (8 Av and 49 St) to Central Park West and Columbus Circle. Use elevator to enter 59 St-Columbus Circle station for C service. Transfer available to E across the platform at 42 St/Port Authority. If you are at the platform:  See a station agent to re-enter faregates and take a downtown C to 42 St/Port Authority Bus Terminal. Use elevators to exit station and take an uptown M20 or M104 (8 Av and 43 St ) to 49 St.",
    "note": null
@@ -2182,10 +2437,10 @@
    ],
    "feature": "EL445X",
    "starts": "2026-12-14T07:43:00-05:00",
-   "ends": "2026-12-29T08:00:00-05:00",
+   "ends": "2026-12-30T08:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the 7 mezzanine:  \nTake a Manhattan-bound 7 to Grand Central-42 St. Use elevators to transfer to a Flushing-bound 7.  \n\nIf you are on the platform:  \nTake Flushing-bound 7 to 61 St-Woodside. \nThen either:  Use elevators to transfer to a Manhattan-bound 7 to Court Sq.  \nOr, use elevators to exit station and take a Manhattan-bound Q32 (Roosevelt Av and 61 St) to Queens Plaza North and 29 St.  Then transfer to a Brooklyn-bound B62 (Jackson Av and 42 Rd) to Jackson Av and 45 Av.\n\nIf you are on the lower landing  E/ F/G mezzanine: \nTake a Church Av-bound G to Greenpoint Av, then either:\nFor Court Sq-23 St, take an Astoria-bound B62 bus to 21 St / 44 Dr. \nFor 7, take an Astoria-bound B62 bus to 21 St / Queens Plaza S. Proceed east along Queens Plaza S to Crescent St for the Queensboro Plaza 7 station.",
    "note": null
@@ -2205,10 +2460,10 @@
    ],
    "feature": "EL700X",
    "starts": "2026-12-10T06:50:00-05:00",
-   "ends": "2026-12-29T07:00:00-05:00",
+   "ends": "2026-12-30T07:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: \nCross Atlantic Av and continue north on Flatbush Av to LIRR complex. Then take the elevator to the mezzanine and proceed to the subway entrance. \n\nIf you are on the mezzanine: \nUse green button on help point next to AutoGate to re-enter the station and take the ramp to uptown 2, 3. Then exit the station into the concourse of the LIRR complex and take the elevator to the street.",
    "note": "Another elevator covers the same path."
@@ -2231,7 +2486,7 @@
    "ends": "2027-02-02T17:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the street: Proceed to 7 Av and take a downtown M7, M20, or M104 bus to Times Sq-42 St. If you are at the platform: Contact a station agent to re-enter through the faregate then either: Take a Queens-bound R to Queens Plaza and use elevators to transfer to a Manhattan-bound E to 50 St. Use elevators to exit the station.  Or, take a Queens-bound R to Queens Plaza and use elevators to exit the station. Take a Penn Station-bound Q32 bus (Queens Blvd at Queens Plaza E) to 5 Av and 49 St. Transfer to a westbound M50 bus to 7 Av. Or, take an uptown N, R or W to 57 St and transfer across the platform to the Q.  Take the Q to 72 St and use elevators to exit the station. Take a downtown M15 bus to E 49 St and 2 Av and transfer to a westbound M50 bus to Broadway.",
    "note": null
@@ -2254,7 +2509,7 @@
    "ends": "2027-01-08T02:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the downtown 4/5 platform: To transfer, exit through the faregates and take the elevator to street level or Lower Concourse. Then re-enter through the faregates to complete your trMP. If you are on the lower concourse: Exit through the faregates and take the elevator near the passageway to PATH to downtown 4/5 and re-enter through the faregates.",
    "note": "Another elevator covers the same path."
@@ -2278,7 +2533,7 @@
    "ends": "2026-12-31T23:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": "If you are on the intermediate landing: Take elevator to street level and proceed down 8 Av to Port Authority Bus Terminal for access to subway. If you are on the A/C/E mezzanine: Contact a station agent to re-enter through the faregate and follow signs to exit via Port Authority Bus Terminal.",
    "note": "Another elevator covers the same path."
@@ -2299,52 +2554,7 @@
    "ends": "2027-02-12T00:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
-   "first_seen": "2026-12-26T09:40:59.678360-05:00",
-   "alternative": null,
-   "note": null
-  },
-  {
-   "id": "nyc-ba96b4af4c",
-   "source": "NYC street closures",
-   "url": "https://data.cityofnewyork.us/Transportation/Street-Closures-due-to-construction-activities-by-/i6b5-j7bu",
-   "title": "Street work on West 111th Street between Broadway and Riverside Drive",
-   "text": "Permitted street work on West 111th Street between Broadway and Riverside Drive, Tuesday, December 1 to Friday, December 25. The city lists the roadway; it does not say whether the sidewalk or curb ramps are blocked.",
-   "origin": "live",
-   "authority": 3,
-   "category": "street",
-   "status": "outage",
-   "entities": [],
-   "feature": "street-west 111th street between broadway and riverside drive",
-   "starts": "2026-12-01T00:00:00-05:00",
-   "ends": "2026-12-26T00:00:00-05:00",
-   "daily": null,
-   "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
-   "first_seen": "2026-12-26T09:40:59.678360-05:00",
-   "alternative": null,
-   "note": null
-  },
-  {
-   "id": "nyc-3f33e7aeec",
-   "source": "NYC street closures",
-   "url": "https://data.cityofnewyork.us/Transportation/Street-Closures-due-to-construction-activities-by-/i6b5-j7bu",
-   "title": "Street work on West 113th Street between Amsterdam Avenue and Broadway",
-   "text": "Permitted street work on West 113th Street between Amsterdam Avenue and Broadway, Tuesday, December 15 to Thursday, December 24. The city lists the roadway; it does not say whether the sidewalk or curb ramps are blocked.",
-   "origin": "live",
-   "authority": 3,
-   "category": "street",
-   "status": "outage",
-   "entities": [
-    "building:butler-library",
-    "building:lerner-hall"
-   ],
-   "feature": "street-west 113th street between amsterdam avenue and broadway",
-   "starts": "2026-12-15T00:00:00-05:00",
-   "ends": "2026-12-25T00:00:00-05:00",
-   "daily": null,
-   "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": null,
    "note": null
@@ -2365,28 +2575,7 @@
    "ends": "2027-02-12T00:00:00-05:00",
    "daily": null,
    "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
-   "first_seen": "2026-12-26T09:40:59.678360-05:00",
-   "alternative": null,
-   "note": null
-  },
-  {
-   "id": "nyc-86a2a11624",
-   "source": "NYC street closures",
-   "url": "https://data.cityofnewyork.us/Transportation/Street-Closures-due-to-construction-activities-by-/i6b5-j7bu",
-   "title": "Street work on West 112th Street between Broadway and Riverside Drive",
-   "text": "Permitted street work on West 112th Street between Broadway and Riverside Drive, Tuesday, December 1 to Friday, December 25. The city lists the roadway; it does not say whether the sidewalk or curb ramps are blocked.",
-   "origin": "live",
-   "authority": 3,
-   "category": "street",
-   "status": "outage",
-   "entities": [],
-   "feature": "street-west 112th street between broadway and riverside drive",
-   "starts": "2026-12-01T00:00:00-05:00",
-   "ends": "2026-12-26T00:00:00-05:00",
-   "daily": null,
-   "published": null,
-   "retrieved": "2026-12-28T06:29:19.371253-05:00",
+   "retrieved": "2026-12-28T17:27:49.344908-05:00",
    "first_seen": "2026-12-26T09:40:59.678360-05:00",
    "alternative": null,
    "note": null
@@ -2942,6 +3131,107 @@
     "note": null
    },
    "last_seen": "2026-12-27T21:51:46.139231-05:00"
+  },
+  {
+   "notice": {
+    "id": "mta-el450x-202612270954",
+    "source": "MTA elevator status",
+    "url": "https://www.mta.info/elevator-escalator-status",
+    "title": "Elevator EL450X at Sutphin Blvd-Archer Av-JFK Airport (E/J/Z/LIRR)",
+    "text": "Elevator EL450X at Sutphin Blvd-Archer Av-JFK Airport is out of service. It serves: Sutphin Blvd & Archer Ave (SW intersection) to mezzanine for service in both directions. Reason: Repair.",
+    "origin": "live",
+    "authority": 3,
+    "category": "elevator",
+    "status": "outage",
+    "entities": [
+     "station:279-g06"
+    ],
+    "feature": "EL450X",
+    "starts": "2026-12-27T09:54:00-05:00",
+    "ends": "2026-12-29T10:00:00-05:00",
+    "daily": null,
+    "published": null,
+    "retrieved": "2026-12-28T06:29:19.371253-05:00",
+    "first_seen": "2026-12-27T13:29:57.223839-05:00",
+    "alternative": "Use an adjacent elevator.",
+    "note": "Another elevator covers the same path."
+   },
+   "last_seen": "2026-12-28T06:29:19.371253-05:00"
+  },
+  {
+   "notice": {
+    "id": "nyc-ba96b4af4c",
+    "source": "NYC street closures",
+    "url": "https://data.cityofnewyork.us/Transportation/Street-Closures-due-to-construction-activities-by-/i6b5-j7bu",
+    "title": "Street work on West 111th Street between Broadway and Riverside Drive",
+    "text": "Permitted street work on West 111th Street between Broadway and Riverside Drive, Tuesday, December 1 to Friday, December 25. The city lists the roadway; it does not say whether the sidewalk or curb ramps are blocked.",
+    "origin": "live",
+    "authority": 3,
+    "category": "street",
+    "status": "outage",
+    "entities": [],
+    "feature": "street-west 111th street between broadway and riverside drive",
+    "starts": "2026-12-01T00:00:00-05:00",
+    "ends": "2026-12-26T00:00:00-05:00",
+    "daily": null,
+    "published": null,
+    "retrieved": "2026-12-28T06:29:19.371253-05:00",
+    "first_seen": "2026-12-26T09:40:59.678360-05:00",
+    "alternative": null,
+    "note": null
+   },
+   "last_seen": "2026-12-28T06:29:19.371253-05:00"
+  },
+  {
+   "notice": {
+    "id": "nyc-3f33e7aeec",
+    "source": "NYC street closures",
+    "url": "https://data.cityofnewyork.us/Transportation/Street-Closures-due-to-construction-activities-by-/i6b5-j7bu",
+    "title": "Street work on West 113th Street between Amsterdam Avenue and Broadway",
+    "text": "Permitted street work on West 113th Street between Amsterdam Avenue and Broadway, Tuesday, December 15 to Thursday, December 24. The city lists the roadway; it does not say whether the sidewalk or curb ramps are blocked.",
+    "origin": "live",
+    "authority": 3,
+    "category": "street",
+    "status": "outage",
+    "entities": [
+     "building:butler-library",
+     "building:lerner-hall"
+    ],
+    "feature": "street-west 113th street between amsterdam avenue and broadway",
+    "starts": "2026-12-15T00:00:00-05:00",
+    "ends": "2026-12-25T00:00:00-05:00",
+    "daily": null,
+    "published": null,
+    "retrieved": "2026-12-28T06:29:19.371253-05:00",
+    "first_seen": "2026-12-26T09:40:59.678360-05:00",
+    "alternative": null,
+    "note": null
+   },
+   "last_seen": "2026-12-28T06:29:19.371253-05:00"
+  },
+  {
+   "notice": {
+    "id": "nyc-86a2a11624",
+    "source": "NYC street closures",
+    "url": "https://data.cityofnewyork.us/Transportation/Street-Closures-due-to-construction-activities-by-/i6b5-j7bu",
+    "title": "Street work on West 112th Street between Broadway and Riverside Drive",
+    "text": "Permitted street work on West 112th Street between Broadway and Riverside Drive, Tuesday, December 1 to Friday, December 25. The city lists the roadway; it does not say whether the sidewalk or curb ramps are blocked.",
+    "origin": "live",
+    "authority": 3,
+    "category": "street",
+    "status": "outage",
+    "entities": [],
+    "feature": "street-west 112th street between broadway and riverside drive",
+    "starts": "2026-12-01T00:00:00-05:00",
+    "ends": "2026-12-26T00:00:00-05:00",
+    "daily": null,
+    "published": null,
+    "retrieved": "2026-12-28T06:29:19.371253-05:00",
+    "first_seen": "2026-12-26T09:40:59.678360-05:00",
+    "alternative": null,
+    "note": null
+   },
+   "last_seen": "2026-12-28T06:29:19.371253-05:00"
   }
  ],
  "demo": false
